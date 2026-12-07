@@ -1389,7 +1389,7 @@
  },
  {
   "slug": "gibson-les-paul-custom-wr-wine-red-1986",
-  "status": "ativo",
+  "status": "vendido",
   "categoria": "guitarras",
   "marca": "Gibson",
   "modelo": "Les Paul Custom",
@@ -1537,11 +1537,12 @@
    "pos": 17
   },
   "criadoEm": "099983",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "atualizadoEm": "2026-12-07T22:06:45.788Z"
  },
  {
   "slug": "fender-american-professional-dark-night-2022",
-  "status": "ativo",
+  "status": "vendido",
   "categoria": "guitarras",
   "marca": "Fender",
   "modelo": "American Professional II",
@@ -1715,7 +1716,8 @@
    "pos": 16
   },
   "criadoEm": "099984",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "atualizadoEm": "2026-12-07T22:06:45.788Z"
  },
  {
   "slug": "washburn-mg-142fr-natural-1995-u-s-a",
@@ -2075,7 +2077,7 @@
  },
  {
   "slug": "nash-guitars-t52-mary-kay-white-heavy-relic-made-in-u-s-a-2012",
-  "status": "ativo",
+  "status": "vendido",
   "categoria": "guitarras",
   "marca": "Nash",
   "modelo": "T52",
@@ -2264,11 +2266,12 @@
    "pos": 13
   },
   "criadoEm": "099987",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "atualizadoEm": "2026-12-07T22:06:45.788Z"
  },
  {
   "slug": "gibson-les-paul-standard-high-performance-mojave-fade-2018",
-  "status": "ativo",
+  "status": "vendido",
   "categoria": "guitarras",
   "marca": "Gibson",
   "modelo": "Les Paul Standard HP",
@@ -2449,7 +2452,8 @@
    "pos": 12
   },
   "criadoEm": "099988",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "atualizadoEm": "2026-12-07T22:06:45.788Z"
  },
  {
   "slug": "fender-custom-shop-1956-stratocaster-nos-white-blonde-2006",
@@ -2645,7 +2649,7 @@
  },
  {
   "slug": "fender-custom-shop-1960-stratocaster-relic-olympic-white-2011-time-machine",
-  "status": "ativo",
+  "status": "vendido",
   "categoria": "guitarras",
   "marca": "Fender",
   "modelo": "1960 Stratocaster Relic",
@@ -2834,11 +2838,12 @@
    "pos": 10
   },
   "criadoEm": "099990",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "atualizadoEm": "2026-12-07T22:06:45.788Z"
  },
  {
   "slug": "fender-american-standard-stratocaster-3-color-sunburst-1991",
-  "status": "ativo",
+  "status": "vendido",
   "categoria": "guitarras",
   "marca": "Fender",
   "modelo": "American Standard Stratocaster",
@@ -3014,7 +3019,8 @@
    "pos": 9
   },
   "criadoEm": "099991",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "atualizadoEm": "2026-12-07T22:06:45.788Z"
  },
  {
   "slug": "gretsch-fsr-g5420tg-white-electromatic-hollowbody-singlecut-made-in-korea-2016",
@@ -3376,7 +3382,7 @@
  },
  {
   "slug": "fender-custom-shop-custom-deluxe-telecaster-cherry-sunburst-2012",
-  "status": "ativo",
+  "status": "vendido",
   "categoria": "guitarras",
   "marca": "Fender",
   "modelo": "Custom Deluxe Telecaster",
@@ -3545,7 +3551,8 @@
    "pos": 6
   },
   "criadoEm": "099994",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "atualizadoEm": "2026-12-07T22:06:45.788Z"
  },
  {
   "slug": "washburn-nuno-bettencourt-n4xx-aniverssary-limited-edition-production-run-29100",
@@ -4073,7 +4080,7 @@
  },
  {
   "slug": "fender-mustang-1978-mocha-brown",
-  "status": "ativo",
+  "status": "vendido",
   "categoria": "guitarras",
   "marca": "Fender",
   "modelo": "Mustang",
@@ -4243,7 +4250,8 @@
    "pos": 2
   },
   "criadoEm": "099998",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "atualizadoEm": "2026-12-07T22:06:45.788Z"
  },
  {
   "slug": "ibanez-rg652ahm-prestige-made-in-japan",
