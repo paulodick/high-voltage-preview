@@ -142,6 +142,32 @@ export function criarApp(cfg) {
       r.json({ ok: true, commit: sha });
     } catch (e) { r.status(e.status && e.status < 500 && e.status !== 422 ? e.status : 502).json({ erro: e.message }); }
   });
+
+  // destaques da home: peça da vez, Raio-X e carrossel (vazio = rodízio automático)
+  const ARQ_DEST = 'data/destaques.json';
+  const MAX_CARROSSEL = 10;
+  app.get('/api/destaques', auth, async (_q, r) => {
+    try {
+      const d = JSON.parse((await gh.lerTexto(ARQ_DEST)) || '{}');
+      r.json({ peca: d.peca || '', raiox: d.raiox || '', carrossel: Array.isArray(d.carrossel) ? d.carrossel : [], max: MAX_CARROSSEL });
+    } catch (e) { r.status(502).json({ erro: e.message }); }
+  });
+  app.post('/api/destaques', auth, async (q, r) => {
+    try {
+      const b = q.body || {};
+      const peca = txt(b.peca, 160), raiox = txt(b.raiox, 160);
+      const carrossel = Array.isArray(b.carrossel) ? [...new Set(b.carrossel.map((x) => txt(x, 160)).filter(Boolean))] : [];
+      if (carrossel.length > MAX_CARROSSEL) return r.status(400).json({ erro: `O carrossel aceita no máximo ${MAX_CARROSSEL} guitarras.` });
+      const sha = await gh.commitar('Admin: atualiza os destaques da home', async () => {
+        const lista = await lerLista();
+        const ativa = (s) => lista.find((x) => x.slug === s && (x.status || 'ativo') === 'ativo');
+        for (const [rot, s] of [['Peça da vez', peca], ['Raio-X', raiox]]) if (s && !ativa(s)) { const e = new Error(`${rot}: a peça escolhida não está ativa no site.`); e.status = 400; throw e; }
+        for (const s of carrossel) { const p = ativa(s); if (!p || p.categoria !== 'guitarras') { const e = new Error('O carrossel só aceita guitarras ativas no site.'); e.status = 400; throw e; } }
+        return [{ caminho: ARQ_DEST, conteudo: JSON.stringify({ peca, raiox, carrossel }, null, 1) + '\n' }];
+      });
+      r.json({ ok: true, commit: sha });
+    } catch (e) { r.status(e.status && e.status < 500 && e.status !== 422 ? e.status : 502).json({ erro: e.message }); }
+  });
   return app;
 }
 

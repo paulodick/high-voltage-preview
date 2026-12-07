@@ -3,7 +3,9 @@ name: Publicar peças no site
 on:
   push:
     branches: [main]
-    paths: ['data/produtos.json']
+    paths: ['data/produtos.json', 'data/destaques.json']
+  schedule:
+    - cron: '15 8 * * *'   # todo dia (05h15 em Brasília): gira os destaques que não foram escolhidos no painel
   workflow_dispatch:
 permissions:
   contents: write

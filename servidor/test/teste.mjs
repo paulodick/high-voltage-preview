@@ -89,6 +89,15 @@ lista = JSON.parse(arvoreAtual().get('data/produtos.json')); assert.equal(lista.
 assert.equal((await api('POST', '/api/produtos/nao-existe/status', { status: 'vendido' }, token)).s, 404);
 console.log('✓ vendido, remover (apaga fotos) e 404');
 assert.equal((await api('GET', '/api/produtos', null, token)).j.length, 1);
+// ---- destaques da home ----
+const guit = JSON.parse(arvoreAtual().get('data/produtos.json'))[0];
+r = await api('GET', '/api/destaques', null, token); assert.equal(r.s, 200); assert.deepEqual(r.j.carrossel, []); assert.equal(r.j.max, 10);
+await api('POST', `/api/produtos/${guit.slug}/status`, { status: 'ativo' }, token);
+r = await api('POST', '/api/destaques', { peca: guit.slug, raiox: '', carrossel: [guit.slug, guit.slug] }, token); assert.equal(r.s, 200);
+assert.deepEqual(JSON.parse(arvoreAtual().get('data/destaques.json')), { peca: guit.slug, raiox: '', carrossel: [guit.slug] });
+assert.equal((await api('POST', '/api/destaques', { peca: 'nao-existe' }, token)).s, 400);
+assert.equal((await api('POST', '/api/destaques', { carrossel: Array.from({ length: 11 }, (_, i) => 'x' + i) }, token)).s, 400);
+console.log('✓ destaques: grava, tira repetidos, barra peça inexistente e mais de 10 no carrossel');
 srv.close(); gh.close(); console.log('\nTODOS OS TESTES PASSARAM');
 
 // exporta o estado final para o teste do gerador
