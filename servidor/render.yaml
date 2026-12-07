@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: high-voltage-admin-api
+    runtime: node
+    rootDir: servidor
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/saude
+    envVars:
+      - key: ADMIN_USUARIO
+        sync: false
+      - key: ADMIN_SENHA
+        sync: false
+      - key: JWT_SEGREDO
+        generateValue: true
+      - key: GITHUB_TOKEN
+        sync: false
+      - key: GITHUB_REPO
+        value: paulodick/high-voltage-preview
+      - key: GITHUB_BRANCH
+        value: main
+      - key: ORIGENS_PERMITIDAS
+        sync: false

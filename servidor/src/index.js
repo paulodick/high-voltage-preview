@@ -1,0 +1,165 @@
+import express from 'express';
+import cors from 'cors';
+import jwt from 'jsonwebtoken';
+import crypto from 'node:crypto';
+import { criarGithub } from './github.js';
+
+const ARQ_PRODUTOS = 'data/produtos.json';
+const CATEGORIAS = ['guitarras', 'amplificadores', 'pedais', 'acessorios'];
+
+export const slugify = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const igual = (a, b) => { const x = Buffer.from(String(a)); const y = Buffer.from(String(b)); return x.length === y.length && crypto.timingSafeEqual(x, y); };
+const txt = (v, n = 400) => String(v ?? '').trim().slice(0, n);
+
+function validarProduto(b) {
+  const p = {
+    categoria: txt(b.categoria, 20), marca: txt(b.marca, 80), modelo: txt(b.modelo, 120), sub: txt(b.sub, 160),
+    ano: txt(b.ano, 4), origem: txt(b.origem, 60), preco: Number(b.preco),
+    linhas: (Array.isArray(b.linhas) ? b.linhas : []).map((x) => txt(x, 40)).filter(Boolean).slice(0, 6),
+    acabamento: txt(b.acabamento, 120), acabamentoRotulo: txt(b.acabamentoRotulo, 30),
+    prazoDias: Math.max(0, Math.min(30, Number(b.prazoDias) || 0)),
+    lojaUrl: txt(b.lojaUrl, 500), historia: txt(b.historia, 6000),
+    geral: (Array.isArray(b.geral) ? b.geral : []).map((i) => ({ k: txt(i.k, 60), v: txt(i.v, 200) })).filter((i) => i.k && i.v).slice(0, 12),
+    specs: (Array.isArray(b.specs) ? b.specs : []).map((g) => ({ grupo: txt(g.grupo, 60), itens: (Array.isArray(g.itens) ? g.itens : []).map((i) => ({ k: txt(i.k, 60), v: txt(i.v, 300) })).filter((i) => i.k && i.v).slice(0, 25) })).filter((g) => g.grupo && g.itens.length).slice(0, 8),
+  };
+  const erros = [];
+  if (!CATEGORIAS.includes(p.categoria)) erros.push('Escolha a categoria.');
+  if (!p.marca) erros.push('Informe a marca.');
+  if (!p.modelo) erros.push('Informe o modelo.');
+  if (!(p.preco > 0) || p.preco > 5000000) erros.push('Informe um preço válido.');
+  if (p.ano && !/^\d{4}$/.test(p.ano)) erros.push('O ano deve ter 4 dígitos.');
+  if (p.lojaUrl && !/^https:\/\/[^\s]+$/.test(p.lojaUrl)) erros.push('O link da loja virtual deve começar com https://');
+  p.preco = Math.round(p.preco * 100) / 100;
+  if (p.lojaUrl === '') delete p.lojaUrl;
+  p.nomeCompleto = [p.marca, p.modelo, p.sub, p.ano].filter(Boolean).join(' ').replace(/\s+/g, ' ');
+  return { p, erros };
+}
+
+function dataUrlParaBuffer(s) {
+  const m = String(s || '').match(/^data:image\/jpeg;base64,([A-Za-z0-9+/=]+)$/);
+  if (!m) return null;
+  const b = Buffer.from(m[1], 'base64');
+  return b.length > 200 && b[0] === 0xff && b[1] === 0xd8 ? b : null; // confere o cabeçalho JPEG
+}
+
+export function criarApp(cfg) {
+  const gh = cfg.github || criarGithub({ api: cfg.githubApi, token: cfg.githubToken, repo: cfg.repo, branch: cfg.branch });
+  const app = express();
+  app.disable('x-powered-by');
+  app.use(cors({ origin: cfg.origens.length ? cfg.origens : true }));
+  app.use(express.json({ limit: '60mb' }));
+
+  const falhas = new Map();
+  const limite = (ip) => { const f = falhas.get(ip); return f && f.n >= 8 && Date.now() - f.t < 15 * 60 * 1000; };
+
+  app.get('/api/saude', (_q, r) => r.json({ ok: true }));
+
+  app.post('/api/login', (q, r) => {
+    if (limite(q.ip)) return r.status(429).json({ erro: 'Muitas tentativas. Aguarde 15 minutos.' });
+    const { usuario, senha } = q.body || {};
+    if (igual(usuario ?? '', cfg.usuario) && igual(senha ?? '', cfg.senha)) {
+      falhas.delete(q.ip);
+      return r.json({ token: jwt.sign({ u: cfg.usuario }, cfg.segredo, { expiresIn: '12h' }) });
+    }
+    const f = falhas.get(q.ip) || { n: 0, t: 0 }; f.n += 1; f.t = Date.now(); falhas.set(q.ip, f);
+    r.status(401).json({ erro: 'Usuário ou senha incorretos.' });
+  });
+
+  const auth = (q, r, next) => {
+    try { jwt.verify((q.headers.authorization || '').replace(/^Bearer /, ''), cfg.segredo); next(); }
+    catch { r.status(401).json({ erro: 'Sessão expirada. Entre de novo.' }); }
+  };
+  const lerLista = async () => JSON.parse((await gh.lerTexto(ARQ_PRODUTOS)) || '[]');
+  const gravaLista = (lista) => JSON.stringify(lista, null, 1) + '\n';
+
+  app.get('/api/produtos', auth, async (_q, r) => {
+    try { r.json(await lerLista()); } catch (e) { r.status(502).json({ erro: e.message }); }
+  });
+
+  app.post('/api/publicar', auth, async (q, r) => {
+    try {
+      const { p, erros } = validarProduto(q.body.produto || {});
+      const edicao = txt(q.body.slug, 120);
+      const novasFotos = Array.isArray(q.body.fotos) ? q.body.fotos : [];
+      if (erros.length) return r.status(400).json({ erro: erros.join(' ') });
+      const arquivosFoto = [];
+      for (const f of novasFotos) {
+        const prod = dataUrlParaBuffer(f.prod), mini = dataUrlParaBuffer(f.mini);
+        if (!prod || !mini) return r.status(400).json({ erro: 'Foto inválida. Use imagens JPG/PNG/WebP.' });
+        arquivosFoto.push({ prod, mini });
+      }
+      let sha;
+      let slugFinal = edicao;
+      sha = await gh.commitar(`Admin: ${edicao ? 'atualiza' : 'publica'} ${p.nomeCompleto}`, async () => {
+        const lista = await lerLista();
+        const antigo = edicao ? lista.find((x) => x.slug === edicao) : null;
+        if (edicao && !antigo) { const e = new Error('Peça não encontrada.'); e.status = 404; throw e; }
+        let slug = edicao;
+        if (!slug) {
+          slug = slugify(p.nomeCompleto); const base = slug; let n = 2;
+          while (lista.some((x) => x.slug === slug)) slug = `${base}-${n++}`;
+        }
+        slugFinal = slug;
+        const arquivos = [];
+        const fotosFinais = [...(antigo?.fotos || [])];
+        const ordem = Array.isArray(q.body.fotosMantidas) ? q.body.fotosMantidas : null; // nomes na ordem desejada
+        let mantidas = ordem ? ordem.map((n) => fotosFinais.find((f) => f.p === n)).filter(Boolean) : fotosFinais;
+        for (const f of fotosFinais) if (!mantidas.includes(f)) { arquivos.push({ caminho: `img/prod/${f.p}`, conteudo: null }, { caminho: `img/mini/${f.m}`, conteudo: null }); }
+        for (const a of arquivosFoto) {
+          const h = crypto.createHash('sha1').update(a.prod).digest('hex').slice(0, 12);
+          const nome = `${slug.replace(/-/g, '_')}_${mantidas.length + 1}_${h}.jpg`;
+          arquivos.push({ caminho: `img/prod/${nome}`, conteudo: a.prod }, { caminho: `img/mini/${nome}`, conteudo: a.mini });
+          mantidas = [...mantidas, { p: nome, m: nome }];
+        }
+        if (!mantidas.length) { const e = new Error('Envie pelo menos uma foto.'); e.status = 400; throw e; }
+        const registro = { ...p, slug, status: antigo?.status || 'ativo', fotos: mantidas, criadoEm: antigo?.criadoEm || new Date().toISOString(), atualizadoEm: new Date().toISOString() };
+        const nova = antigo ? lista.map((x) => (x.slug === slug ? registro : x)) : [...lista, registro];
+        arquivos.push({ caminho: ARQ_PRODUTOS, conteudo: gravaLista(nova) });
+        return arquivos;
+      });
+      r.json({ ok: true, slug: slugFinal, commit: sha });
+    } catch (e) { r.status(e.status && e.status < 500 && e.status !== 422 ? e.status : 502).json({ erro: e.message }); }
+  });
+
+  // marcar como vendida/oculta, reativar ou remover de vez
+  app.post('/api/produtos/:slug/status', auth, async (q, r) => {
+    try {
+      const status = q.body.status;
+      if (!['ativo', 'vendido', 'removido'].includes(status)) return r.status(400).json({ erro: 'Status inválido.' });
+      const sha = await gh.commitar(`Admin: ${q.params.slug} → ${status}`, async () => {
+        const lista = await lerLista();
+        const p = lista.find((x) => x.slug === q.params.slug);
+        if (!p) { const e = new Error('Peça não encontrada.'); e.status = 404; throw e; }
+        const arquivos = [];
+        let nova;
+        if (status === 'removido') {
+          nova = lista.filter((x) => x !== p);
+          for (const f of p.fotos) arquivos.push({ caminho: `img/prod/${f.p}`, conteudo: null }, { caminho: `img/mini/${f.m}`, conteudo: null });
+        } else nova = lista.map((x) => (x === p ? { ...x, status, atualizadoEm: new Date().toISOString() } : x));
+        arquivos.push({ caminho: ARQ_PRODUTOS, conteudo: gravaLista(nova) });
+        return arquivos;
+      });
+      r.json({ ok: true, commit: sha });
+    } catch (e) { r.status(e.status && e.status < 500 && e.status !== 422 ? e.status : 502).json({ erro: e.message }); }
+  });
+  return app;
+}
+
+export function configDoAmbiente(env = process.env) {
+  const falta = ['ADMIN_USUARIO', 'ADMIN_SENHA', 'JWT_SEGREDO', 'GITHUB_TOKEN'].filter((k) => !env[k]);
+  if (falta.length) throw new Error(`Faltam variáveis de ambiente: ${falta.join(', ')}`);
+  if (env.JWT_SEGREDO.length < 24) throw new Error('JWT_SEGREDO precisa ter pelo menos 24 caracteres.');
+  return {
+    usuario: env.ADMIN_USUARIO, senha: env.ADMIN_SENHA, segredo: env.JWT_SEGREDO,
+    githubToken: env.GITHUB_TOKEN, githubApi: env.GITHUB_API || 'https://api.github.com',
+    repo: env.GITHUB_REPO || 'paulodick/high-voltage-preview', branch: env.GITHUB_BRANCH || 'main',
+    origens: (env.ORIGENS_PERMITIDAS || '').split(',').map((s) => s.trim()).filter(Boolean),
+  };
+}
+
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const porta = process.env.PORT || 3000;
+  criarApp(configDoAmbiente()).listen(porta, () => console.log(`API do admin High Voltage na porta ${porta}`));
+}

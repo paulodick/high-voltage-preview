@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel · High Voltage Custom Shop</title>
+<style>
+:root{--bg:#121212;--card:#1c1c1e;--card2:#242427;--fio:#34343a;--tx:#f2f2f2;--mut:#a0a0a8;--verm:#d6202b;--verm2:#ef3b46;--ok:#2fb36d;--aviso:#e8a93a}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+h1,h2,h3{margin:0;line-height:1.15}h2{font-size:1.15rem}h3{font-size:1rem}
+button,input,select,textarea{font:inherit;color:inherit}
+.topo{display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid var(--fio);position:sticky;top:0;background:var(--bg);z-index:5}
+.topo b{letter-spacing:.06em;text-transform:uppercase;font-size:.9rem}.topo b span{color:var(--verm2)}
+.topo .esp{flex:1}
+main{max-width:1060px;margin:0 auto;padding:18px}
+.card{background:var(--card);border:1px solid var(--fio);border-radius:12px;padding:16px;margin-bottom:16px}
+.grid{display:grid;gap:12px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr 1fr}
+@media(max-width:700px){.g2,.g3{grid-template-columns:1fr}}
+label.c{display:block;font-size:.82rem;color:var(--mut);margin-bottom:4px}
+input[type=text],input[type=password],input[type=number],input[type=url],select,textarea{width:100%;background:var(--card2);border:1px solid var(--fio);border-radius:8px;padding:10px 12px;min-height:44px}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid var(--verm2);outline-offset:1px}
+a.btn{color:var(--tx)}
+.btn{background:var(--verm);border:0;border-radius:8px;padding:11px 18px;font-weight:700;cursor:pointer;min-height:44px}
+.btn:hover{background:var(--verm2)}.btn[disabled]{opacity:.5;cursor:wait}
+.btn.sec{background:transparent;border:1px solid var(--fio)}.btn.sec:hover{border-color:var(--mut)}
+.btn.mini{padding:6px 10px;min-height:34px;font-size:.85rem;font-weight:600}
+.cats{display:flex;gap:8px;flex-wrap:wrap}
+.cats label{flex:1;min-width:120px;text-align:center;border:1px solid var(--fio);border-radius:8px;padding:11px 8px;cursor:pointer;background:var(--card2)}
+.cats input{position:absolute;opacity:0}.cats label:has(input:checked){border-color:var(--verm2);background:#2b1517}
+.dica{color:var(--mut);font-size:.85rem;margin:4px 0 0}
+.preco-ao-vivo{margin-top:6px;font-size:.9rem;color:var(--mut)}.preco-ao-vivo b{color:var(--tx)}
+.fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:10px}
+.foto{position:relative;border:1px solid var(--fio);border-radius:8px;overflow:hidden;background:#000;aspect-ratio:5/4}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.foto .capa{position:absolute;left:6px;top:6px;background:var(--verm);font-size:.7rem;font-weight:700;padding:2px 7px;border-radius:4px}
+.foto .ac{position:absolute;right:4px;bottom:4px;display:flex;gap:4px}
+.foto .ac button{background:#000b;border:1px solid #fff3;border-radius:6px;min-width:32px;min-height:32px;cursor:pointer}
+.drop{border:2px dashed var(--fio);border-radius:10px;padding:22px;text-align:center;color:var(--mut);cursor:pointer}
+.drop.sobre{border-color:var(--verm2);color:var(--tx)}
+.linha{display:grid;grid-template-columns:1fr 1.6fr auto;gap:8px;margin-bottom:8px}
+@media(max-width:700px){.linha{grid-template-columns:1fr 1fr auto}}
+.grupo{border:1px solid var(--fio);border-radius:10px;padding:12px;margin-bottom:12px;background:var(--card2)}
+.grupo>header{display:flex;gap:8px;margin-bottom:10px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chips button{border:1px solid var(--fio);background:var(--card2);border-radius:99px;padding:6px 12px;cursor:pointer;min-height:34px}
+.chips button[aria-pressed=true]{border-color:var(--verm2);background:#2b1517}
+.lista{display:grid;gap:10px}
+.item{display:grid;grid-template-columns:80px 1fr auto;gap:12px;align-items:center;border:1px solid var(--fio);border-radius:10px;padding:8px;background:var(--card2)}
+.item img{width:80px;height:64px;object-fit:cover;border-radius:6px;background:#000}
+.item small{color:var(--mut)}.tag{font-size:.72rem;border-radius:99px;padding:2px 8px;border:1px solid var(--fio);margin-left:6px}
+.tag.v{border-color:var(--aviso);color:var(--aviso)}
+.item .acoes{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.msg{padding:12px 14px;border-radius:8px;margin:12px 0}.msg.ok{background:#12301f;border:1px solid var(--ok)}.msg.er{background:#3a1416;border:1px solid var(--verm)}
+.login{max-width:380px;margin:12vh auto}
+.barra{position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 30%);padding:18px 0 6px;display:flex;gap:10px;justify-content:flex-end}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="topo"><b>High Voltage <span>· Painel</span></b><span class="esp"></span><a class="btn sec mini" id="verSite" href="../index.html" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Ver o site</a><button class="btn sec mini" id="sair" hidden>Sair</button></div>
+<main>
+
+<section id="telaLogin" class="login card" hidden>
+  <h2 style="margin-bottom:12px">Entrar</h2>
+  <form id="formLogin" class="grid">
+    <div><label class="c" for="lu">Usuário</label><input id="lu" type="text" autocomplete="username" required></div>
+    <div><label class="c" for="ls">Senha</label><input id="ls" type="password" autocomplete="current-password" required></div>
+    <button class="btn" type="submit">Entrar</button>
+    <div id="msgLogin"></div>
+  </form>
+</section>
+
+<section id="telaLista" hidden>
+  <div style="display:flex;gap:10px;align-items:center;margin-bottom:12px"><h2 style="flex:1">Peças cadastradas pelo painel</h2><button class="btn" id="novo">+ Nova peça</button></div>
+  <div id="msgLista"></div>
+  <div class="lista" id="lista"></div>
+  <p class="dica" id="vazio" hidden>Nenhuma peça cadastrada por aqui ainda. As 32 peças originais do site continuam como estão.</p>
+</section>
+
+<section id="telaForm" hidden>
+  <div style="display:flex;gap:10px;align-items:center;margin-bottom:12px"><button class="btn sec mini" id="voltar">← Voltar</button><h2 id="tituloForm">Nova peça</h2></div>
+  <form id="form" novalidate>
+    <div class="card">
+      <h3 style="margin-bottom:10px">1. Fotos</h3>
+      <div class="drop" id="drop" tabindex="0" role="button">Toque ou arraste as fotos aqui (várias de uma vez)<br><small>A primeira é a capa. Elas são reduzidas automaticamente para o tamanho do site.</small></div>
+      <input id="arq" type="file" accept="image/*" multiple hidden>
+      <div class="fotos" id="fotos"></div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px">2. Identificação</h3>
+      <label class="c">Tipo de peça</label>
+      <div class="cats" id="cats"></div>
+      <div class="grid g3" style="margin-top:12px">
+        <div><label class="c" for="marca">Marca *</label><input id="marca" type="text" list="marcas" placeholder="Fender"></div>
+        <div><label class="c" for="modelo">Modelo *</label><input id="modelo" type="text" placeholder="American Standard Stratocaster"></div>
+        <div><label class="c" for="sub">Versão / cor (opcional)</label><input id="sub" type="text" placeholder="3-Color Sunburst"></div>
+      </div>
+      <datalist id="marcas"></datalist>
+      <div class="grid g3" style="margin-top:12px">
+        <div><label class="c" for="ano">Ano</label><input id="ano" type="text" inputmode="numeric" maxlength="4" placeholder="1991"></div>
+        <div><label class="c" for="origem">Origem</label><input id="origem" type="text" list="origens" placeholder="EUA"></div>
+        <div><label class="c" for="preco">Preço (R$) *</label><input id="preco" type="number" inputmode="decimal" min="0" step="0.01" placeholder="18500"></div>
+      </div>
+      <datalist id="origens"><option>EUA</option><option>Japão</option><option>México</option><option>Brasil</option><option>Coreia</option><option>Alemanha</option><option>Inglaterra</option><option>Dinamarca</option></datalist>
+      <div class="preco-ao-vivo" id="precoVivo"></div>
+      <label class="c" style="margin-top:12px">Selos (aparecem no catálogo e permitem filtrar)</label>
+      <div class="chips" id="selos"></div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px">3. Ficha técnica</h3>
+      <p class="dica" style="margin:0 0 10px">Preencha o que souber. Linhas vazias são ignoradas.</p>
+      <div class="grid g2" style="margin-bottom:12px">
+        <div><label class="c" for="acab">Cor / acabamento</label><input id="acab" type="text" placeholder="Sunburst, High Gloss Urethane"></div>
+        <div><label class="c" for="prazo">Prazo de entrega (dias úteis, 0 = pronta entrega)</label><input id="prazo" type="number" min="0" max="30" value="0"></div>
+      </div>
+      <label class="c">Informações gerais</label>
+      <div id="geral"></div>
+      <button type="button" class="btn sec mini" id="addGeral">+ linha</button>
+      <div style="margin-top:16px" id="grupos"></div>
+      <button type="button" class="btn sec mini" id="addGrupo">+ grupo (Corpo, Braço, Eletrônica…)</button>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-bottom:10px">4. História e venda</h3>
+      <label class="c" for="hist">A história da peça (opcional — separe parágrafos com uma linha em branco)</label>
+      <textarea id="hist"></textarea>
+      <div style="margin-top:12px"><label class="c" for="loja">Link na loja virtual (opcional)</label>
+        <input id="loja" type="url" placeholder="https://highvoltageguitarshop.com/...">
+        <p class="dica">Se colar o link, a ficha mostra também o botão “Comprar na loja virtual”. Se deixar em branco, só o WhatsApp.</p></div>
+    </div>
+
+    <div id="msgForm"></div>
+    <div class="barra"><button type="button" class="btn sec" id="cancelar">Cancelar</button><button type="submit" class="btn" id="publicar">Publicar no site</button></div>
+  </form>
+</section>
+</main>
+
+<script src="config.js"></script>
+<script>
+(function(){
+'use strict';
+var API=(window.HV_CONFIG&&window.HV_CONFIG.API||'').replace(/\/$/,'');
+var $=function(id){return document.getElementById(id)};
+var token=null;try{token=sessionStorage.getItem('hv_tk')}catch(e){}
+var estado={slug:null,fotos:[],cat:'guitarras',selos:[],produtos:[]};
+var CATS=[['guitarras','Guitarra / baixo'],['amplificadores','Amplificador'],['pedais','Pedal'],['acessorios','Acessório']];
+var SELOS=['Vintage','Custom Shop','Boutique','Made in Japan','Signature','Seminova'];
+var MODELOS_FICHA={guitarras:[['Corpo',['Madeira do corpo','Formato']],['Braço',['Madeira do braço','Escala','Trastes','Escala (raio)']],['Eletrônica',['Captadores','Controles','Chave seletora']],['Hardware',['Ponte','Tarraxas']]],amplificadores:[['Elétrica',['Potência','Válvulas','Canais']],['Falantes',['Alto-falante','Configuração']]],pedais:[['Controles',['Controles']],['Alimentação',['Alimentação','Bypass']]],acessorios:[]};
+
+function tela(n){['telaLogin','telaLista','telaForm'].forEach(function(t){$(t).hidden=t!==n});$('sair').hidden=n==='telaLogin';window.scrollTo(0,0)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function msg(el,tipo,t){$(el).innerHTML=t?'<div class="msg '+tipo+'" role="'+(tipo==='er'?'alert':'status')+'">'+esc(t)+'</div>':''}
+function reais(n){return 'R$ '+Number(n).toLocaleString('pt-BR',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2})}
+
+function api(metodo,rota,corpo){
+  return fetch(API+rota,{method:metodo,headers:Object.assign({'Content-Type':'application/json'},token?{Authorization:'Bearer '+token}:{}),body:corpo?JSON.stringify(corpo):undefined})
+   .catch(function(){throw new Error('Não consegui falar com o servidor do painel. Verifique a internet.')})
+   .then(function(r){return r.json().catch(function(){return{}}).then(function(j){
+     if(r.status===401&&token){sair();throw new Error(j.erro||'Sessão expirada. Entre de novo.')}
+     if(!r.ok)throw new Error(j.erro||('Erro '+r.status));return j})});
+}
+function sair(){token=null;try{sessionStorage.removeItem('hv_tk')}catch(e){}tela('telaLogin')}
+$('sair').onclick=sair;
+
+/* ---- login ---- */
+$('formLogin').onsubmit=function(e){e.preventDefault();msg('msgLogin','','');
+  api('POST','/api/login',{usuario:$('lu').value.trim(),senha:$('ls').value}).then(function(j){token=j.token;try{sessionStorage.setItem('hv_tk',token)}catch(e){}$('ls').value='';abrirLista()}).catch(function(er){msg('msgLogin','er',er.message)})};
+
+/* ---- lista ---- */
+function abrirLista(){tela('telaLista');msg('msgLista','','');
+  api('GET','/api/produtos').then(function(l){estado.produtos=l;desenharLista();sugerirMarcas()}).catch(function(er){msg('msgLista','er',er.message)})}
+function desenharLista(){var l=$('lista');l.innerHTML='';$('vazio').hidden=estado.produtos.length>0;
+  estado.produtos.slice().reverse().forEach(function(p){
+    var d=document.createElement('div');d.className='item';
+    d.innerHTML='<img alt="" src="../img/mini/'+esc(p.fotos[0].m)+'"><div><b>'+esc(p.nomeCompleto)+'</b>'+(p.status==='vendido'?'<span class="tag v">Vendida (oculta no site)</span>':'')+'<br><small>'+reais(p.preco)+' · '+esc(p.categoria)+'</small></div><div class="acoes"></div>';
+    var ac=d.querySelector('.acoes');
+    function b(t,f,cls){var x=document.createElement('button');x.className='btn mini '+(cls||'sec');x.textContent=t;x.onclick=f;ac.appendChild(x)}
+    b('Editar',function(){abrirForm(p)});
+    if(p.status==='vendido')b('Voltar ao site',function(){status(p,'ativo')});else b('Marcar vendida',function(){if(confirm('Marcar como vendida? Ela sai do site.'))status(p,'vendido')});
+    b('Excluir',function(){if(confirm('Excluir de vez "'+p.nomeCompleto+'"? Isso apaga também as fotos e não dá para desfazer pelo painel.'))status(p,'removido')});
+    l.appendChild(d)})}
+function status(p,s){msg('msgLista','ok','Enviando…');api('POST','/api/produtos/'+encodeURIComponent(p.slug)+'/status',{status:s}).then(function(){msg('msgLista','ok','Feito. O site se atualiza sozinho em cerca de 1 a 2 minutos.');return api('GET','/api/produtos')}).then(function(l){estado.produtos=l;desenharLista()}).catch(function(er){msg('msgLista','er',er.message)})}
+$('novo').onclick=function(){abrirForm(null)};
+function sugerirMarcas(){var m={};estado.produtos.forEach(function(p){m[p.marca]=1});['Fender','Gibson','Ibanez','PRS','Squier','Epiphany','Gretsch','Rickenbacker','Music Man','Marshall','Vox','Orange','Boss','Strymon','Electro-Harmonix','Dunlop','D\'Addario','Suhr','Mesa Boogie'].forEach(function(x){m[x]=1});$('marcas').innerHTML=Object.keys(m).sort().map(function(x){return '<option value="'+esc(x)+'">'}).join('')}
+
+/* ---- formulário ---- */
+function desenharCats(){$('cats').innerHTML=CATS.map(function(c){return '<label><input type="radio" name="cat" value="'+c[0]+'"'+(estado.cat===c[0]?' checked':'')+'>'+c[1]+'</label>'}).join('');
+  $('cats').onchange=function(e){var antes=estado.cat;estado.cat=e.target.value;if(semFicha())montarGrupos(estado.cat)}}
+function desenharSelos(){$('selos').innerHTML=SELOS.map(function(s){return '<button type="button" aria-pressed="'+(estado.selos.indexOf(s)>-1)+'" data-s="'+esc(s)+'">'+esc(s)+'</button>'}).join('');
+  $('selos').onclick=function(e){var s=e.target.getAttribute('data-s');if(!s)return;var i=estado.selos.indexOf(s);if(i>-1)estado.selos.splice(i,1);else estado.selos.push(s);desenharSelos()}}
+function linhaHTML(k,v,ph){return '<div class="linha"><input type="text" class="k" placeholder="Item" value="'+esc(k)+'"><input type="text" class="v" placeholder="'+esc(ph||'Valor')+'" value="'+esc(v)+'"><button type="button" class="btn sec mini rm" aria-label="Remover linha">✕</button></div>'}
+function addLinha(cont,k,v){cont.insertAdjacentHTML('beforeend',linhaHTML(k||'',v||''))}
+function addGrupo(nome,itens){var g=document.createElement('div');g.className='grupo';g.innerHTML='<header><input type="text" class="gn" placeholder="Nome do grupo (ex.: Corpo)" value="'+esc(nome||'')+'"><button type="button" class="btn sec mini rmg" aria-label="Remover grupo">✕</button></header><div class="gl"></div><button type="button" class="btn sec mini addl">+ linha</button>';
+  var gl=g.querySelector('.gl');(itens&&itens.length?itens:[{k:'',v:''}]).forEach(function(i){addLinha(gl,i.k,i.v)});$('grupos').appendChild(g)}
+function montarGrupos(cat){$('grupos').innerHTML='';(MODELOS_FICHA[cat]||[]).forEach(function(g){addGrupo(g[0],g[1].map(function(k){return{k:k,v:''}}))})}
+function semFicha(){var v=false;$('grupos').querySelectorAll('.v').forEach(function(i){if(i.value.trim())v=true});return !v}
+document.addEventListener('click',function(e){var t=e.target;
+  if(t.classList.contains('rm'))t.parentNode.remove();
+  if(t.classList.contains('rmg'))t.closest('.grupo').remove();
+  if(t.classList.contains('addl'))addLinha(t.closest('.grupo').querySelector('.gl'));});
+$('addGeral').onclick=function(){addLinha($('geral'))};
+$('addGrupo').onclick=function(){addGrupo('',[])};
+
+function abrirForm(p){estado.slug=p?p.slug:null;estado.cat=p?p.categoria:'guitarras';estado.selos=p?(p.linhas||[]).slice():[];
+  estado.fotos=p?p.fotos.map(function(f){return{antiga:f.p,url:'../img/mini/'+f.m}}):[];
+  $('tituloForm').textContent=p?'Editar peça':'Nova peça';msg('msgForm','','');
+  ['marca','modelo','sub','ano','origem','preco','acab','hist','loja'].forEach(function(id){$(id).value=''});$('prazo').value='0';
+  if(p){$('marca').value=p.marca;$('modelo').value=p.modelo;$('sub').value=p.sub||'';$('ano').value=p.ano||'';$('origem').value=p.origem||'';$('preco').value=p.preco;$('acab').value=p.acabamento||'';$('hist').value=p.historia||'';$('loja').value=p.lojaUrl||'';$('prazo').value=p.prazoDias||0}
+  desenharCats();desenharSelos();desenharFotos();precoVivo();
+  $('geral').innerHTML='';(p&&p.geral&&p.geral.length?p.geral:[{k:'Tipo',v:''}]).forEach(function(i){addLinha($('geral'),i.k,i.v)});
+  $('grupos').innerHTML='';if(p&&p.specs&&p.specs.length)p.specs.forEach(function(g){addGrupo(g.grupo,g.itens)});else montarGrupos(estado.cat);
+  tela('telaForm')}
+$('voltar').onclick=$('cancelar').onclick=function(){abrirLista()};
+
+function precoVivo(){var v=parseFloat($('preco').value);$('precoVivo').innerHTML=v>0?'No site: <b>'+reais(v)+'</b> · Pix (12% off): <b>'+reais(Math.round(v*0.88*100)/100)+'</b> · até '+Math.max(1,Math.min(10,Math.floor(v/50)))+'x sem juros':''}
+$('preco').oninput=precoVivo;
+
+/* ---- fotos: reduz no navegador (1600x1280 e 720x576, JPEG) ---- */
+function reduzir(img,mw,mh,q){var r=Math.min(1,mw/img.width,mh/img.height),w=Math.round(img.width*r),h=Math.round(img.height*r),c=document.createElement('canvas');c.width=w;c.height=h;var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);x.drawImage(img,0,0,w,h);return c.toDataURL('image/jpeg',q)}
+function lerFoto(file){return new Promise(function(ok,no){var u=URL.createObjectURL(file),i=new Image();i.onload=function(){try{ok({prod:reduzir(i,1600,1280,.86),mini:reduzir(i,720,576,.8)})}catch(e){no(e)}URL.revokeObjectURL(u)};i.onerror=function(){URL.revokeObjectURL(u);no(new Error('Não consegui abrir "'+file.name+'". Use JPG, PNG ou WebP.'))};i.src=u})}
+function adicionar(files){msg('msgForm','','');var arr=Array.prototype.slice.call(files).filter(function(f){return /^image\//.test(f.type)||/\.(jpe?g|png|webp|heic)$/i.test(f.name)});
+  if(!arr.length)return;msg('msgForm','ok','Preparando '+arr.length+' foto(s)…');
+  arr.reduce(function(p,f){return p.then(function(){return lerFoto(f).then(function(d){estado.fotos.push({nova:d,url:d.mini});desenharFotos()})})},Promise.resolve()).then(function(){msg('msgForm','','')}).catch(function(er){msg('msgForm','er',er.message)})}
+$('drop').onclick=function(){$('arq').click()};$('drop').onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();$('arq').click()}};
+$('arq').onchange=function(){adicionar(this.files);this.value=''};
+['dragover','dragenter'].forEach(function(n){$('drop').addEventListener(n,function(e){e.preventDefault();$('drop').classList.add('sobre')})});
+['dragleave','drop'].forEach(function(n){$('drop').addEventListener(n,function(e){e.preventDefault();$('drop').classList.remove('sobre')})});
+$('drop').addEventListener('drop',function(e){adicionar(e.dataTransfer.files)});
+function desenharFotos(){var c=$('fotos');c.innerHTML='';estado.fotos.forEach(function(f,i){var d=document.createElement('div');d.className='foto';d.innerHTML='<img alt="Foto '+(i+1)+'" src="'+esc(f.url)+'">'+(i===0?'<span class="capa">CAPA</span>':'')+'<div class="ac"><button type="button" data-a="e" aria-label="Mover para antes">←</button><button type="button" data-a="d" aria-label="Mover para depois">→</button><button type="button" data-a="x" aria-label="Remover foto">✕</button></div>';
+  d.querySelector('.ac').onclick=function(e){var a=e.target.getAttribute('data-a');if(!a)return;if(a==='x')estado.fotos.splice(i,1);else{var j=a==='e'?i-1:i+1;if(j<0||j>=estado.fotos.length)return;var t=estado.fotos[i];estado.fotos[i]=estado.fotos[j];estado.fotos[j]=t}desenharFotos()};c.appendChild(d)})}
+
+/* ---- enviar ---- */
+function coletar(cont){var o=[];cont.querySelectorAll('.linha').forEach(function(l){var k=l.querySelector('.k').value.trim(),v=l.querySelector('.v').value.trim();if(k&&v)o.push({k:k,v:v})});return o}
+$('form').onsubmit=function(e){e.preventDefault();msg('msgForm','','');
+  var preco=parseFloat($('preco').value);
+  var er=[];if(!$('marca').value.trim())er.push('a marca');if(!$('modelo').value.trim())er.push('o modelo');if(!(preco>0))er.push('o preço');if(!estado.fotos.length)er.push('pelo menos uma foto');
+  if(er.length){msg('msgForm','er','Falta informar: '+er.join(', ')+'.');return}
+  if($('ano').value&&!/^\d{4}$/.test($('ano').value.trim())){msg('msgForm','er','O ano precisa ter 4 dígitos (ex.: 1991).');return}
+  var specs=[];$('grupos').querySelectorAll('.grupo').forEach(function(g){var it=coletar(g.querySelector('.gl'));var n=g.querySelector('.gn').value.trim();if(n&&it.length)specs.push({grupo:n,itens:it})});
+  var corpo={slug:estado.slug||undefined,
+    produto:{categoria:estado.cat,marca:$('marca').value,modelo:$('modelo').value,sub:$('sub').value,ano:$('ano').value,origem:$('origem').value,preco:preco,linhas:estado.selos,acabamento:$('acab').value,prazoDias:parseInt($('prazo').value,10)||0,lojaUrl:$('loja').value.trim(),historia:$('hist').value,geral:coletar($('geral')),specs:specs},
+    fotos:estado.fotos.filter(function(f){return f.nova}).map(function(f){return f.nova}),
+    fotosMantidas:estado.fotos.filter(function(f){return f.antiga}).map(function(f){return f.antiga})};
+  var b=$('publicar');b.disabled=true;b.textContent='Publicando…';
+  api('POST','/api/publicar',corpo).then(function(){abrirLista();msg('msgLista','ok','Publicado! O site é atualizado sozinho e a peça aparece em cerca de 1 a 2 minutos.')}).catch(function(er){msg('msgForm','er',er.message)}).then(function(){b.disabled=false;b.textContent='Publicar no site'})};
+
+if(token)abrirLista();else tela('telaLogin');
+})();
+</script>
+</body>
+</html>
