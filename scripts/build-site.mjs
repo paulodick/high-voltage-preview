@@ -303,6 +303,99 @@ ${partes.cabecaFixa}
 ${partes.rodape}`;
 }
 
+
+/* ---------- destaques da home (peça da vez, carrossel, Raio-X) ---------- */
+export const MAX_CARROSSEL = 10;
+const SLUG_PECA_ORIGINAL = 'gibson-murphy-lab-wildwood-specs-1957-les-paul-standard-reissue-goldtop-heavy-aged-2022';
+const SLUG_RAIOX_ORIGINAL = 'stratocaster-60-john-cruz';
+const FAIXAS_RAIOX = [[0.157, 0.204, 12], [0.290, 0.337, 30], [0.408, 0.455, 46], [0.519, 0.566, 61], [0.608, 0.655, 73], [0.712, 0.759, 87]];
+const PONTOS_X = [53, 51, 50, 37, 50, 32];
+
+function blocoPreco(p) {
+  const preco = Number(p.preco);
+  if (!(preco > 0)) return `<div class="preco">\n  <span class="preco__valor">Preço sob consulta</span>\n  <span class="preco__pix">Fale com um especialista no WhatsApp</span>\n</div>`;
+  return `<div class="preco">\n  <span class="preco__valor">${reais(preco)}</span>\n  <span class="preco__pix"><b>${reais(preco * (1 - PIX))}</b> à vista no Pix (12% de desconto)</span>\n  <span class="preco__parc">ou ${nParcelas(preco)}x de ${reais(preco / nParcelas(preco))} sem juros no cartão</span>\n</div>`;
+}
+const zapPeca = (p) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`Olá, High Voltage! Tenho interesse em: ${p.nomeCompleto}${Number(p.preco) > 0 ? ` (${reais(Number(p.preco))})` : ''}.`)}`;
+
+function itensFicha(p) {
+  const fora = new Set(['Marca', 'Modelo', 'Ano', 'Tipo', 'Nº de série']);
+  const out = [];
+  for (const g of p.specs || []) for (const it of g.itens || []) if (it.v) out.push([it.k, it.v, g.grupo]);
+  for (const it of p.geral || []) if (it.v && !fora.has(it.k)) out.push([it.k, it.v, '']);
+  return out;
+}
+
+function secaoPeca(p, raiz) {
+  if (p.slug === SLUG_PECA_ORIGINAL && fs.existsSync(path.join(raiz, 'scripts', 'home', 'peca-original.html'))) return ler(path.join(raiz, 'scripts', 'home', 'peca-original.html')).trimEnd();
+  const sub = [p.sub, p.ano, p.origem].filter(Boolean).join(' · ');
+  const paras = String(p.historia || '').split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean).slice(0, 2).map((x) => `<p>${esc(recorta(x, 420))}</p>`).join('');
+  const minis = p.fotos.slice(1, 4).map((f) => `<img src="img/mini/${f.m}" alt="" loading="lazy">`).join('');
+  return `<section class="peca" data-fx-fundo="#0D0D0B" data-fx-tinta="#ECE6D8" aria-labelledby="t-peca">
+  <figure class="peca__foto" data-fx="esquerda"><img src="img/prod/${p.fotos[0].p}" alt="${esc(p.nomeCompleto)}" loading="lazy"><figcaption class="rotulo">Foto real · acervo High Voltage</figcaption></figure>
+  <div class="peca__texto" data-fx="direita" data-fx-atraso="150">
+    <span class="rotulo rotulo--verm">A peça da vez</span>
+    <h2 id="t-peca">${esc(`${p.marca} ${p.modelo}`)}</h2>
+    ${sub ? `<p class="peca__sub">${esc(sub)}</p>` : ''}
+    ${paras ? `<div class="texto">${paras}</div>` : ''}
+    ${blocoPreco(p)}
+    <div class="peca__acoes">
+      <a class="btn" href="produto/${p.slug}.html">Ver ficha técnica</a>
+      <a class="btn btn--fio" href="${zapPeca(p)}" target="_blank" rel="noopener">${ICONE_ZAP}Reservar pelo WhatsApp</a>
+    </div>
+    ${minis ? `<div class="peca__minis">${minis}</div>` : ''}
+  </div>
+</section>`;
+}
+
+function secaoRaiox(p, raiz) {
+  if (p.slug === SLUG_RAIOX_ORIGINAL && fs.existsSync(path.join(raiz, 'scripts', 'home', 'raiox-original.html'))) return ler(path.join(raiz, 'scripts', 'home', 'raiox-original.html')).trimEnd();
+  const itens = itensFicha(p).slice(0, 6);
+  const pontos = itens.map((_, i) => `      <span class="raiox__ponto" style="left:${PONTOS_X[i]}%;top:${FAIXAS_RAIOX[i][2]}%" data-fx-opacidade="0,1" data-fx-faixa="${FAIXAS_RAIOX[i][0]},${FAIXAS_RAIOX[i][1]}" aria-hidden="true"></span>`).join('\n');
+  const notas = itens.map(([k, v, g], i) => `        <div class="raiox__nota" style="top:${FAIXAS_RAIOX[i][2]}%" data-fx-opacidade="0,1" data-fx-x="-14,0" data-fx-faixa="${FAIXAS_RAIOX[i][0]},${FAIXAS_RAIOX[i][1]}"><dt class="rotulo">${String(i + 1).padStart(2, '0')} · ${esc(g && g !== k ? g : k)}</dt><dd style="margin:0"><strong>${esc(recorta(v, 60))}</strong>${g && g !== k ? `<small>${esc(k)}</small>` : ''}</dd></div>`).join('\n');
+  return `<section class="raiox" data-fx-fundo="#070706" data-fx-tinta="#ECE6D8" data-fx-fixa data-fx-altura="5" data-pico aria-labelledby="t-raiox">
+  <div class="fx-palco">
+    <div class="raiox__texto">
+      <span class="rotulo rotulo--verm">Raio-X da guitarra</span>
+      <h2 id="t-raiox">Raio<span>-X</span></h2>
+      <p class="raiox__modelo">${esc(p.nomeCompleto)}</p>
+      <p>Linha por linha, a ficha técnica de cada instrumento.</p>
+      <div class="raiox__final" data-fx-opacidade="0,1" data-fx-y="20,0" data-fx-faixa="0.84,0.93">
+        ${blocoPreco(p)}
+        <a class="btn" href="produto/${p.slug}.html">Ver ficha completa</a>
+      </div>
+    </div>
+    <div class="raiox__quadro">
+      <img class="raiox__base" src="img/prod/${p.fotos[0].p}" alt="" aria-hidden="true">
+      <img class="raiox__cor" src="img/prod/${p.fotos[0].p}" alt="${esc(p.nomeCompleto)}, foto real do acervo">
+      <div class="raiox__grade" aria-hidden="true"></div>
+${pontos}
+      <div class="raiox__linha" aria-hidden="true"><span>SCAN <b data-scan-rotulo>000</b>%</span></div>
+      <dl class="raiox__notas">
+${notas}
+      </dl>
+    </div>
+  </div>
+</section>`;
+}
+
+/** Escolhe os destaques: o que foi marcado no painel; o que não foi, gira com os dias entre as guitarras anunciadas. */
+export function escolherDestaques(ativos, dest, dia) {
+  const gu = ativos.filter((p) => p.categoria === 'guitarras' && p.fotos?.length).sort((a, b) => a.slug.localeCompare(b.slug));
+  const acha = (s) => ativos.find((p) => p.slug === s && p.fotos?.length);
+  const gira = (lista, desloc) => (lista.length ? lista[(((dia + desloc) % lista.length) + lista.length) % lista.length] : null);
+  const peca = acha(dest.peca) || gira(gu.filter((p) => Number(p.preco) > 0), 0);
+  const raiox = acha(dest.raiox) || gira(gu.filter((p) => itensFicha(p).length >= 4), 5);
+  let carrossel = (dest.carrossel || []).map(acha).filter((p) => p && p.categoria === 'guitarras');
+  carrossel = [...new Map(carrossel.map((p) => [p.slug, p])).values()].slice(0, MAX_CARROSSEL);
+  if (!carrossel.length) {
+    const n = Math.min(MAX_CARROSSEL, gu.length);
+    const ini = gu.length ? ((dia * 3) % gu.length + gu.length) % gu.length : 0;
+    carrossel = Array.from({ length: n }, (_, i) => gu[(ini + i) % gu.length]);
+  }
+  return { peca, raiox, carrossel };
+}
+
 /* ---------- build principal ---------- */
 export function construir(raiz) {
   const R = (...p) => path.join(raiz, ...p);
@@ -348,10 +441,20 @@ export function construir(raiz) {
     let idx = ler(R('index.html'));
     const nCat = (c) => finais.filter((f) => f.d.cat === c).length;
     const gt = nCat('guitarras');
+    const arqDest = R('data', 'destaques.json');
+    const dest = fs.existsSync(arqDest) ? JSON.parse(ler(arqDest)) : {};
+    const dia = Number(process.env.HV_DIA ?? Math.floor(Date.now() / 86400000));
+    const esc3 = escolherDestaques(ativos, dest, dia);
+    if (esc3.peca) idx = idx.replace(/<section class="peca"[\s\S]*?<\/section>/, () => secaoPeca(esc3.peca, raiz));
+    if (esc3.raiox) idx = idx.replace(/<section class="raiox"[\s\S]*?<\/section>/, () => secaoRaiox(esc3.raiox, raiz));
+    if (esc3.carrossel.length) {
+      const cards = esc3.carrossel.map((p) => cardLi(p, 0).replace(/^<li>/, '').replace(/<\/li>$/, '').replace(/<a class="card" href="([^"]+)"[^>]*>/, '<a class="card" href="$1" >'));
+      idx = idx.replace(/(<div data-fx="trilho">\s*)[\s\S]*?(\s*<a class="parede__fim")/, (_, a, b) => `${a}${cards.join('\n      ')}${b}`);
+    }
     idx = idx.replace(/(<h2 class="titulo" id="t-parede">)\d+( guitarras à venda<\/h2>)/, `$1${gt}$2`);
     const vitrine = (idx.match(/<section[^>]*id="parede"[\s\S]*?<\/section>/) || [''])[0].match(/<li/g)?.length;
     idx = idx.replace(/(<span class="stencil">\+)\d+(<\/span><span class="link-seta">Ver as )\d+( guitarras<\/span>)/, (_, a, b, c) => {
-      const mostradas = 10;
+      const mostradas = Math.min(MAX_CARROSSEL, esc3.carrossel.length || MAX_CARROSSEL);
       return `${a}${Math.max(0, gt - mostradas)}${b}${gt}${c}`;
     });
     idx = idx.replace(/\d+( peças no acervo hoje)/, `${total}$1`);
