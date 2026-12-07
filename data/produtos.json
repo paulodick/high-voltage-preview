@@ -4736,7 +4736,7 @@
   "sub": "Azul Relic",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 6000,
   "linhas": [
    "Relic"
   ],
@@ -4782,7 +4782,7 @@
   ],
   "nota": "Peça cadastrada a partir das fotos. Alguns itens (afinadores com marca Squier e decalque no headstock) pedem confirmação de originalidade; confirme com a loja. Campos em branco não foram confirmados.",
   "criadoEm": "2026-12-07T21:33:56.714Z",
-  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+  "atualizadoEm": "2026-12-07T21:45:17.198Z"
  },
  {
   "categoria": "guitarras",
@@ -4791,7 +4791,7 @@
   "sub": "Preta",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 9000,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -4839,7 +4839,7 @@
   ],
   "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "criadoEm": "2026-12-07T21:33:56.714Z",
-  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+  "atualizadoEm": "2026-12-07T21:45:17.198Z"
  },
  {
   "categoria": "guitarras",
@@ -4907,7 +4907,7 @@
   "sub": "Preta",
   "ano": "1986",
   "origem": "Japão",
-  "preco": 0,
+  "preco": 11500,
   "linhas": [
    "Vintage",
    "Made in Japan"
@@ -4962,7 +4962,7 @@
   ],
   "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "criadoEm": "2026-12-07T21:33:56.714Z",
-  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+  "atualizadoEm": "2026-12-07T21:45:17.198Z"
  },
  {
   "categoria": "guitarras",
@@ -5026,7 +5026,7 @@
   "sub": "Sunburst",
   "ano": "2006",
   "origem": "China",
-  "preco": 0,
+  "preco": 12000,
   "linhas": [
    "Hollow body"
   ],
@@ -5080,103 +5080,7 @@
   ],
   "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "criadoEm": "2026-12-07T21:33:56.714Z",
-  "atualizadoEm": "2026-12-07T21:33:56.714Z"
- },
- {
-  "categoria": "guitarras",
-  "marca": "Epiphone",
-  "modelo": "Les Paul Limited Edition Custom Shop",
-  "sub": "Wine Red",
-  "ano": "2010",
-  "origem": "",
-  "preco": 0,
-  "linhas": [
-   "Limited Edition"
-  ],
-  "acabamento": "",
-  "acabamentoRotulo": "",
-  "prazoDias": 0,
-  "historia": "",
-  "geral": [
-   {
-    "k": "Cor",
-    "v": "Wine Red (vinho)"
-   },
-   {
-    "k": "Afinadores",
-    "v": "Grover"
-   },
-   {
-    "k": "Nº de série",
-    "v": "10101508834 (outubro de 2010)"
-   }
-  ],
-  "specs": [],
-  "nomeCompleto": "Epiphone Les Paul Limited Edition Custom Shop Wine Red 2010",
-  "slug": "epiphone-les-paul-limited-edition-custom-shop-wine-red-2010",
-  "status": "ativo",
-  "fotos": [
-   {
-    "p": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_1_59b179e24694.jpg",
-    "m": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_1_59b179e24694.jpg"
-   },
-   {
-    "p": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_2_2bcdba9a48c7.jpg",
-    "m": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_2_2bcdba9a48c7.jpg"
-   },
-   {
-    "p": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_3_f5cf8350cd96.jpg",
-    "m": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_3_f5cf8350cd96.jpg"
-   }
-  ],
-  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
-  "criadoEm": "2026-12-07T21:33:56.714Z",
-  "atualizadoEm": "2026-12-07T21:33:56.714Z"
- },
- {
-  "categoria": "guitarras",
-  "marca": "Epiphone",
-  "modelo": "Les Paul Standard",
-  "sub": "Goldtop",
-  "ano": "",
-  "origem": "",
-  "preco": 0,
-  "linhas": [],
-  "acabamento": "",
-  "acabamentoRotulo": "",
-  "prazoDias": 0,
-  "historia": "",
-  "geral": [
-   {
-    "k": "Cor",
-    "v": "Gold top metálico"
-   },
-   {
-    "k": "Escala",
-    "v": "Rosewood"
-   },
-   {
-    "k": "Captadores",
-    "v": "2 humbuckers"
-   }
-  ],
-  "specs": [],
-  "nomeCompleto": "Epiphone Les Paul Standard Goldtop",
-  "slug": "epiphone-les-paul-standard-goldtop",
-  "status": "ativo",
-  "fotos": [
-   {
-    "p": "epiphone_les_paul_standard_goldtop_1_20c985195590.jpg",
-    "m": "epiphone_les_paul_standard_goldtop_1_20c985195590.jpg"
-   },
-   {
-    "p": "epiphone_les_paul_standard_goldtop_2_9173c4f1d742.jpg",
-    "m": "epiphone_les_paul_standard_goldtop_2_9173c4f1d742.jpg"
-   }
-  ],
-  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
-  "criadoEm": "2026-12-07T21:33:56.714Z",
-  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+  "atualizadoEm": "2026-12-07T21:45:17.198Z"
  },
  {
   "categoria": "guitarras",
@@ -5185,7 +5089,7 @@
   "sub": "Made in USA Preta",
   "ano": "",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 14000,
   "linhas": [
    "Made in USA"
   ],
@@ -5243,6 +5147,73 @@
   ],
   "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "criadoEm": "2026-12-07T21:33:56.714Z",
-  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+  "atualizadoEm": "2026-12-07T21:45:17.198Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Epiphone",
+  "modelo": "Les Paul Standard",
+  "sub": "Goldtop",
+  "ano": "2010",
+  "origem": "",
+  "preco": 7000,
+  "linhas": [
+   "Limited Edition"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Gold top metálico, costas Wine Red"
+   },
+   {
+    "k": "Escala",
+    "v": "Rosewood"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Grover"
+   },
+   {
+    "k": "Nº de série",
+    "v": "10101508834 (outubro de 2010)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Epiphone Les Paul Standard Goldtop 2010",
+  "slug": "epiphone-les-paul-standard-goldtop-2010",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "epiphone_les_paul_standard_goldtop_2010_1_20c985195590.jpg",
+    "m": "epiphone_les_paul_standard_goldtop_2010_1_20c985195590.jpg"
+   },
+   {
+    "p": "epiphone_les_paul_standard_goldtop_2010_2_9173c4f1d742.jpg",
+    "m": "epiphone_les_paul_standard_goldtop_2010_2_9173c4f1d742.jpg"
+   },
+   {
+    "p": "epiphone_les_paul_standard_goldtop_2010_3_59b179e24694.jpg",
+    "m": "epiphone_les_paul_standard_goldtop_2010_3_59b179e24694.jpg"
+   },
+   {
+    "p": "epiphone_les_paul_standard_goldtop_2010_4_2bcdba9a48c7.jpg",
+    "m": "epiphone_les_paul_standard_goldtop_2010_4_2bcdba9a48c7.jpg"
+   },
+   {
+    "p": "epiphone_les_paul_standard_goldtop_2010_5_f5cf8350cd96.jpg",
+    "m": "epiphone_les_paul_standard_goldtop_2010_5_f5cf8350cd96.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. O decalque do headstock indica Limited Edition Custom Shop. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:45:17.745Z",
+  "atualizadoEm": "2026-12-07T21:45:17.745Z"
  }
 ]
