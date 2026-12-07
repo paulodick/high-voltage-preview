@@ -59,6 +59,7 @@ const recorta = (s, n) => (s.length > n ? s.slice(0, n).trimEnd() + '…' : s);
 
 /* ---------- card do catálogo ---------- */
 function itensRaioX(p) {
+  if (p.card?.raioX) return p.card.raioX;
   const specs = {};
   for (const g of p.specs || []) for (const it of g.itens || []) if (it.v) specs[`${g.grupo}|${it.k}`] = it.v;
   const out = [];
@@ -79,20 +80,21 @@ function itensRaioX(p) {
 }
 
 function subCard(p) {
+  if (p.card?.sub != null) return p.card.sub;
   const fim = [p.ano, p.origem].filter(Boolean).join(' · ');
   return [p.sub, fim].filter(Boolean).join(' — ');
 }
 
 function cardLi(p, pos) {
   const preco = Number(p.preco);
-  const raio = itensRaioX(p).map(([k, v], i) => `<span style="--i:${i}"><b>${esc(k)}</b>${esc(recorta(v, 32))}</span>`).join('');
-  const tag = (p.linhas || [])[0];
-  const busca = `${p.nomeCompleto} ${p.sub || ''} ${p.marca} ${p.ano || ''}`.toLowerCase().replace(/\s+$/, '') + ' ';
+  const raio = itensRaioX(p).map(([k, v], i) => `<span style="--i:${i}"><b>${esc(k)}</b>${esc(p.card?.raioX ? v : recorta(v, 32))}</span>`).join('');
+  const tag = p.card && 'tag' in p.card ? p.card.tag : (p.linhas || [])[0];
+  const busca = p.card?.busca ?? `${p.nomeCompleto} ${p.sub || ''} ${p.marca} ${p.ano || ''}`.toLowerCase().replace(/\s+$/, '') + ' ';
   const foto = p.fotos[0];
   return (
-    `<li><a class="card" href="produto/${p.slug}.html" data-cat="${p.categoria}" data-marca="${esc(p.marca)}" data-faixa="${faixaDe(preco)}" data-decada="${decadaDe(p.ano)}" data-origem="${esc(p.origem || '')}" data-linhas="${esc((p.linhas || []).join('|'))}" data-preco="${preco}" data-ano="${p.ano || ''}" data-pos="${pos}" data-busca="${esc(busca)}">\n` +
+    `<li><a class="card" href="produto/${p.slug}.html" data-cat="${p.categoria}" data-marca="${esc(p.marca)}" data-faixa="${faixaDe(preco)}" data-decada="${decadaDe(p.ano)}" data-origem="${esc(p.origem || '')}" data-linhas="${esc((p.linhas || []).join('|'))}" data-preco="${preco}" data-ano="${p.ano || ''}" data-pos="${p.card?.pos ?? pos}" data-busca="${esc(busca)}">\n` +
     `  <div class="card__foto"><img src="img/mini/${foto.m}" alt="${esc(p.nomeCompleto)}" loading="lazy" decoding="async">\n` +
-    `    <span class="card__raiox" aria-hidden="true"><span class="card__grade"></span><span class="card__scan"></span><span class="card__specs">${raio}</span>${p.ano ? `<span class="card__ano">${esc(p.ano)}</span>` : ''}</span>\n` +
+    `    <span class="card__raiox" aria-hidden="true"><span class="card__grade"></span><span class="card__scan"></span><span class="card__specs">${raio}</span>${p.ano && p.card?.semAno !== true ? `<span class="card__ano">${esc(p.ano)}</span>` : ''}</span>\n` +
     (tag ? `    <span class="card__tag">${esc(tag)}</span>` : '    ') + `<span class="card__on" aria-hidden="true">ON</span>\n` +
     `    <span class="card__ver" aria-hidden="true">Ver ficha técnica →</span></div>\n` +
     `  <div class="card__corpo">\n` +
@@ -143,22 +145,26 @@ function montaFiltros(dados) {
 /* ---------- ficha do produto ---------- */
 const NAV = [['guitarras', 'Guitarras'], ['amplificadores', 'Amplificadores'], ['pedais', 'Pedais'], ['acessorios', 'Acessórios']];
 
-function linhaFicha(k, v) {
-  return `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`;
+function linhaFicha(k, v, fab) {
+  return `<tr><th scope="row">${esc(k)}</th><td${fab ? ' class="fab"' : ''}>${esc(v)}</td></tr>`;
 }
 function tabela(nome, linhas) {
   return `<table class="ficha"><caption>${esc(nome)}</caption><tbody>${linhas.join('')}</tbody></table>`;
 }
 function fichaTabelas(p) {
-  const geral = [linhaFicha('Marca', p.marca), linhaFicha('Modelo', p.modelo)];
+  const geral = [linhaFicha('Marca', p.marca), linhaFicha('Modelo', p.modeloFicha ?? p.modelo)];
+  if (p.geralCompleto) {
+    for (const it of p.geral || []) if (it.v) geral.push(linhaFicha(it.k, it.v, it.fab));
+  } else {
   if (p.ano) geral.push(linhaFicha('Ano', p.ano));
   if (p.origem) geral.push(linhaFicha('Origem', p.origem));
   if (p.acabamento) geral.push(linhaFicha(p.acabamentoRotulo || 'Acabamento', p.acabamento));
-  for (const it of p.geral || []) if (it.v) geral.push(linhaFicha(it.k, it.v));
+  for (const it of p.geral || []) if (it.v) geral.push(linhaFicha(it.k, it.v, it.fab));
+  }
   const out = [tabela('Geral', geral)];
   let extras = 0;
   for (const g of p.specs || []) {
-    const ls = (g.itens || []).filter((i) => i.v && i.k).map((i) => linhaFicha(i.k, i.v));
+    const ls = (g.itens || []).filter((i) => i.v && i.k).map((i) => linhaFicha(i.k, i.v, i.fab));
     if (ls.length) { out.push(tabela(g.grupo, ls)); extras += ls.length; }
   }
   return { html: out.join('\n      '), extras };
@@ -177,7 +183,7 @@ function relacionados(p, todos) {
   if (!outros.length) return '';
   const lis = outros.map((c) => {
     let h = c.li.replace(/^<li>/, '').replace(/<\/li>$/, '');
-    h = h.replace(/<a class="card" href="([^"]+)"[^>]*>/, (_, href) => `<a class="card" href="../${href}" >`).replace(/src="img\//g, 'src="../img/').replace(/<span class="card__tag">[^<]*<\/span>/, '');
+    h = h.replace(/<a class="card" href="([^"]+)"[^>]*>/, (_, href) => `<a class="card" href="../${href}" >`).replace(/src="img\//g, 'src="../img/');
     return `<li>${h}</li>`;
   });
   return `<section class="relacionados" aria-labelledby="t-rel"><h2 id="t-rel">Também na parede</h2><ul class="grade">${lis.join('')}</ul></section>`;
@@ -195,26 +201,27 @@ export function paginaProduto(p, todos, partes) {
     name: p.nomeCompleto,
     brand: { '@type': 'Brand', name: p.marca },
     image: imgs,
-    description: p.nomeCompleto,
+    description: p.seo?.jsonld ?? p.nomeCompleto,
     offers: {
       '@type': 'Offer', priceCurrency: 'BRL', price: preco, availability: 'https://schema.org/InStock',
       ...(p.lojaUrl ? { url: p.lojaUrl } : {}),
       seller: { '@type': 'Organization', name: 'High Voltage Custom Shop' },
     },
   };
-  const meta = `${p.nomeCompleto}. ${reais(preco)} ou ${reais(pix)} no Pix. Ficha técnica completa, fotos reais e procedência.`;
+  const meta = p.seo?.meta ?? `${p.nomeCompleto}. ${reais(preco)} ou ${reais(pix)} no Pix. Ficha técnica completa, fotos reais e procedência.`;
   const titulo = `${p.nomeCompleto} — High Voltage Custom Shop`;
   const zapTxt = `Olá, High Voltage! Tenho interesse em: ${p.nomeCompleto} (${reais(preco)}).` + (p.lojaUrl ? ` ${p.lojaUrl}` : '');
   const zap = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(zapTxt)}`;
   const chips = [];
-  if (p.ano) chips.push(`<li${(p.linhas || []).includes('Vintage') ? ' class="verm"' : ''}>${esc(p.ano)}</li>`);
+  if (p.ano) chips.push(`<li${(p.anoVerm ?? (p.linhas || []).includes('Vintage')) ? ' class="verm"' : ''}>${esc(p.ano)}</li>`);
   if (p.origem) chips.push(`<li>Origem: ${esc(p.origem)}</li>`);
   for (const l of p.linhas || []) chips.push(`<li>${esc(l)}</li>`);
   const miniaturas = p.fotos.map((f, i) => `<button type="button" data-src="../img/prod/${f.p}" data-alt="${esc(p.nomeCompleto)} — foto ${i + 1}" aria-label="Ver foto ${i + 1}"${i === 0 ? ' aria-current="true"' : ''}><img src="../img/mini/${f.m}" alt="" loading="lazy"></button>`).join('');
   const dias = Number(p.prazoDias) || 0;
   const disponivel = dias ? `Disponível em ${dias} ${dias > 1 ? 'dias úteis' : 'dia útil'} · pronta entrega` : 'Disponível · pronta entrega';
   const ficha = fichaTabelas(p);
-  const nota = ficha.extras ? '' : '<p class="nota">A loja está completando a ficha desta peça. Peça os detalhes no WhatsApp.</p>';
+  const notaPadrao = 'A loja está completando a ficha desta peça. Peça os detalhes no WhatsApp.';
+  const nota = typeof p.nota === 'string' ? (p.nota ? `<p class="nota">${esc(p.nota)}</p>` : '') : !ficha.extras ? `<p class="nota">${notaPadrao}</p>` : '';
   const nav = NAV.map(([v, r]) => `<a href="../catalogo.html?cat=${v}"${v === p.categoria ? ' aria-current="page"' : ''}>${r}</a>`).join('\n    ');
   const hist = p.historia && p.historia.trim() ? `<section class="secao-prod" aria-labelledby="t-hist"><h2 id="t-hist">A história</h2><div class="texto">${paragrafos(p.historia)}</div></section>` : '';
   return `<!DOCTYPE html>
@@ -276,8 +283,9 @@ ${partes.cabecaFixa}
   <section class="secao-prod" aria-labelledby="t-ficha">
     <h2 id="t-ficha">Ficha técnica</h2>
     <div>
+      ${p.notaAntes ? nota : ''}
       ${ficha.html}
-      ${nota}
+      ${p.notaAntes ? '' : nota}
     </div>
   </section>
 
