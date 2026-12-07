@@ -323,7 +323,9 @@ export function construir(raiz) {
   const m = cat.match(/(<ul class="grade" id="catalogo">)([\s\S]*?)(<\/ul>)/);
   const todosLi = [...m[2].matchAll(/<li><a class="card"[\s\S]*?<\/a><\/li>/g)].map((x) => x[0]);
   const slugsGerenciados = new Set(produtos.map((p) => p.slug));
-  const originais = todosLi.filter((li) => !slugsGerenciados.has(dadosDoLi(li).href.replace(/^produto\//, '').replace(/\.html$/, '')));
+  // peças geradas antes e removidas agora (ex.: união de duas fichas): o card antigo não pode ficar como "original"
+  const slugsAntigos = new Set((antigos.arquivos || []).filter((x) => /^produto\/.+\.html$/.test(x)).map((x) => x.replace(/^produto\//, '').replace(/\.html$/, '')));
+  const originais = todosLi.filter((li) => { const sl = dadosDoLi(li).href.replace(/^produto\//, '').replace(/\.html$/, ''); return !slugsGerenciados.has(sl) && !slugsAntigos.has(sl); });
 
   const ordenados = [...ativos].sort((a, b) => String(b.criadoEm || '').localeCompare(String(a.criadoEm || '')));
   const gerados = ordenados.map((p, i) => ({ p, li: cardLi(p, -(ordenados.length - i)) }));

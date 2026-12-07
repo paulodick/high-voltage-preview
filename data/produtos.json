@@ -4731,9 +4731,9 @@
  },
  {
   "categoria": "guitarras",
-  "marca": "Fender",
+  "marca": "Squier",
   "modelo": "Telecaster",
-  "sub": "Azul Relic",
+  "sub": "Azul Relic, logo Fender no headstock",
   "ano": "",
   "origem": "",
   "preco": 6000,
@@ -4748,11 +4748,19 @@
    {
     "k": "Cor",
     "v": "Azul com acabamento relic"
+   },
+   {
+    "k": "Logo do headstock",
+    "v": "Fender"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Squier"
    }
   ],
   "specs": [],
-  "nomeCompleto": "Fender Telecaster Azul Relic",
-  "slug": "fender-telecaster-azul-relic",
+  "nomeCompleto": "Squier Telecaster Azul Relic, logo Fender no headstock",
+  "slug": "squier-telecaster-azul-relic-logo-fender-no-headstock",
   "status": "ativo",
   "fotos": [
    {
@@ -4780,9 +4788,9 @@
     "m": "fender_telecaster_azul_relic_6_8c78e5b383f6.jpg"
    }
   ],
-  "nota": "Peça cadastrada a partir das fotos. Alguns itens (afinadores com marca Squier e decalque no headstock) pedem confirmação de originalidade; confirme com a loja. Campos em branco não foram confirmados.",
+  "nota": "Guitarra Squier com o logo Fender no headstock; não é uma Fender de linha americana ou Custom Shop. Campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "criadoEm": "2026-12-07T21:33:56.714Z",
-  "atualizadoEm": "2026-12-07T21:45:17.198Z"
+  "atualizadoEm": "2026-12-07T21:55:00.000Z"
  },
  {
   "categoria": "guitarras",
