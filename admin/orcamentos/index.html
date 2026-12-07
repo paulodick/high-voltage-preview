@@ -852,7 +852,7 @@ function listaEstoque(q){
   return ls.map(function(p){
     return '<button type="button" class="svc" data-act="est-add" data-slug="'+esc(p.slug)+'" style="width:100%;text-align:left;display:flex;gap:10px;align-items:center;margin:0 0 6px">'+
       '<img src="../../img/mini/'+esc(p.fotos[0].m)+'" alt="" width="56" height="45" style="object-fit:cover;border-radius:6px;flex:none">'+
-      '<span style="flex:1">'+esc(p.nomeCompleto)+'</span><em>'+brl(Math.round(p.preco*100))+'</em></button>'}).join('');
+      '<span style="flex:1">'+esc(p.nomeCompleto)+'</span><em>'+(p.preco>0?brl(Math.round(p.preco*100)):'sob consulta')+'</em></button>'}).join('');
 }
 function abrirEstoque(){
   carregarEstoque().then(function(){

@@ -4557,5 +4557,692 @@
   },
   "criadoEm": "100000",
   "origemMigracao": true
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Ibanez",
+  "modelo": "RGR321EX",
+  "sub": "RG Standard",
+  "ano": "2013",
+  "origem": "Indonésia",
+  "preco": 0,
+  "linhas": [
+   "Made in Indonesia"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Preta"
+   },
+   {
+    "k": "Nº de série",
+    "v": "I130506323 (maio de 2013)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Ibanez RGR321EX RG Standard 2013",
+  "slug": "ibanez-rgr321ex-rg-standard-2013",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "ibanez_rgr321ex_rg_standard_2013_1_92dbebc63f46.jpg",
+    "m": "ibanez_rgr321ex_rg_standard_2013_1_92dbebc63f46.jpg"
+   },
+   {
+    "p": "ibanez_rgr321ex_rg_standard_2013_2_bab495e44717.jpg",
+    "m": "ibanez_rgr321ex_rg_standard_2013_2_bab495e44717.jpg"
+   },
+   {
+    "p": "ibanez_rgr321ex_rg_standard_2013_3_eadc38f9ec53.jpg",
+    "m": "ibanez_rgr321ex_rg_standard_2013_3_eadc38f9ec53.jpg"
+   },
+   {
+    "p": "ibanez_rgr321ex_rg_standard_2013_4_8699c268a80d.jpg",
+    "m": "ibanez_rgr321ex_rg_standard_2013_4_8699c268a80d.jpg"
+   },
+   {
+    "p": "ibanez_rgr321ex_rg_standard_2013_5_8b5fe291e088.jpg",
+    "m": "ibanez_rgr321ex_rg_standard_2013_5_8b5fe291e088.jpg"
+   },
+   {
+    "p": "ibanez_rgr321ex_rg_standard_2013_6_7d007fd97983.jpg",
+    "m": "ibanez_rgr321ex_rg_standard_2013_6_7d007fd97983.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Line 6",
+  "modelo": "Variax",
+  "sub": "Sunburst",
+  "ano": "",
+  "origem": "",
+  "preco": 0,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "Guitarra Line 6 Variax, a linha que reproduz o som de várias guitarras clássicas por modelagem digital.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Sunburst com escudo creme"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Line 6 Variax Sunburst",
+  "slug": "line-6-variax-sunburst",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "line_6_variax_sunburst_1_a065342b8af0.jpg",
+    "m": "line_6_variax_sunburst_1_a065342b8af0.jpg"
+   },
+   {
+    "p": "line_6_variax_sunburst_2_797b9799212a.jpg",
+    "m": "line_6_variax_sunburst_2_797b9799212a.jpg"
+   },
+   {
+    "p": "line_6_variax_sunburst_3_cd81800c6b4b.jpg",
+    "m": "line_6_variax_sunburst_3_cd81800c6b4b.jpg"
+   },
+   {
+    "p": "line_6_variax_sunburst_4_e7a9d1e18c01.jpg",
+    "m": "line_6_variax_sunburst_4_e7a9d1e18c01.jpg"
+   },
+   {
+    "p": "line_6_variax_sunburst_5_2ef44bf47324.jpg",
+    "m": "line_6_variax_sunburst_5_2ef44bf47324.jpg"
+   },
+   {
+    "p": "line_6_variax_sunburst_6_8f8f54cf2bc9.jpg",
+    "m": "line_6_variax_sunburst_6_8f8f54cf2bc9.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Ibanez",
+  "modelo": "Artcore AF75",
+  "sub": "Brown Sunburst",
+  "ano": "",
+  "origem": "China",
+  "preco": 0,
+  "linhas": [
+   "Hollow body"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Brown Sunburst"
+   },
+   {
+    "k": "Nº de série",
+    "v": "S01012449"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Ibanez Artcore AF75 Brown Sunburst",
+  "slug": "ibanez-artcore-af75-brown-sunburst",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "ibanez_artcore_af75_brown_sunburst_1_9eac692cb5fc.jpg",
+    "m": "ibanez_artcore_af75_brown_sunburst_1_9eac692cb5fc.jpg"
+   },
+   {
+    "p": "ibanez_artcore_af75_brown_sunburst_2_0bdd1a15a289.jpg",
+    "m": "ibanez_artcore_af75_brown_sunburst_2_0bdd1a15a289.jpg"
+   },
+   {
+    "p": "ibanez_artcore_af75_brown_sunburst_3_e8f69cbf7697.jpg",
+    "m": "ibanez_artcore_af75_brown_sunburst_3_e8f69cbf7697.jpg"
+   },
+   {
+    "p": "ibanez_artcore_af75_brown_sunburst_4_3ee5c42a06e2.jpg",
+    "m": "ibanez_artcore_af75_brown_sunburst_4_3ee5c42a06e2.jpg"
+   },
+   {
+    "p": "ibanez_artcore_af75_brown_sunburst_5_d4680fa5a345.jpg",
+    "m": "ibanez_artcore_af75_brown_sunburst_5_d4680fa5a345.jpg"
+   },
+   {
+    "p": "ibanez_artcore_af75_brown_sunburst_6_96d2bbc5a1c7.jpg",
+    "m": "ibanez_artcore_af75_brown_sunburst_6_96d2bbc5a1c7.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Fender",
+  "modelo": "Telecaster",
+  "sub": "Azul Relic",
+  "ano": "",
+  "origem": "",
+  "preco": 0,
+  "linhas": [
+   "Relic"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Azul com acabamento relic"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Fender Telecaster Azul Relic",
+  "slug": "fender-telecaster-azul-relic",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "fender_telecaster_azul_relic_1_bbb256d8d564.jpg",
+    "m": "fender_telecaster_azul_relic_1_bbb256d8d564.jpg"
+   },
+   {
+    "p": "fender_telecaster_azul_relic_2_0af3d807cad6.jpg",
+    "m": "fender_telecaster_azul_relic_2_0af3d807cad6.jpg"
+   },
+   {
+    "p": "fender_telecaster_azul_relic_3_2f83b7bf737b.jpg",
+    "m": "fender_telecaster_azul_relic_3_2f83b7bf737b.jpg"
+   },
+   {
+    "p": "fender_telecaster_azul_relic_4_82c96ed81647.jpg",
+    "m": "fender_telecaster_azul_relic_4_82c96ed81647.jpg"
+   },
+   {
+    "p": "fender_telecaster_azul_relic_5_752c921f203b.jpg",
+    "m": "fender_telecaster_azul_relic_5_752c921f203b.jpg"
+   },
+   {
+    "p": "fender_telecaster_azul_relic_6_8c78e5b383f6.jpg",
+    "m": "fender_telecaster_azul_relic_6_8c78e5b383f6.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos. Alguns itens (afinadores com marca Squier e decalque no headstock) pedem confirmação de originalidade; confirme com a loja. Campos em branco não foram confirmados.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Fernandes",
+  "modelo": "The Revival",
+  "sub": "Preta",
+  "ano": "",
+  "origem": "",
+  "preco": 0,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Preta com escudo branco"
+   },
+   {
+    "k": "Escala",
+    "v": "Rosewood"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Fernandes The Revival Preta",
+  "slug": "fernandes-the-revival-preta",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "fernandes_the_revival_preta_1_8f5d2806180e.jpg",
+    "m": "fernandes_the_revival_preta_1_8f5d2806180e.jpg"
+   },
+   {
+    "p": "fernandes_the_revival_preta_2_e64c4d67876d.jpg",
+    "m": "fernandes_the_revival_preta_2_e64c4d67876d.jpg"
+   },
+   {
+    "p": "fernandes_the_revival_preta_3_2273b84a31fa.jpg",
+    "m": "fernandes_the_revival_preta_3_2273b84a31fa.jpg"
+   },
+   {
+    "p": "fernandes_the_revival_preta_4_46625f29b05d.jpg",
+    "m": "fernandes_the_revival_preta_4_46625f29b05d.jpg"
+   },
+   {
+    "p": "fernandes_the_revival_preta_5_b8da803cf323.jpg",
+    "m": "fernandes_the_revival_preta_5_b8da803cf323.jpg"
+   },
+   {
+    "p": "fernandes_the_revival_preta_6_88d950496971.jpg",
+    "m": "fernandes_the_revival_preta_6_88d950496971.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Sterling by Music Man",
+  "modelo": "Axis",
+  "sub": "Quilted Maple",
+  "ano": "",
+  "origem": "Indonésia",
+  "preco": 0,
+  "linhas": [
+   "Made in Indonesia"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Laranja translúcido, tampo flamed/quilted"
+   },
+   {
+    "k": "Braço",
+    "v": "Maple"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Sterling by Music Man Axis Quilted Maple",
+  "slug": "sterling-by-music-man-axis-quilted-maple",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "sterling_by_music_man_axis_quilted_maple_1_6986a9831a60.jpg",
+    "m": "sterling_by_music_man_axis_quilted_maple_1_6986a9831a60.jpg"
+   },
+   {
+    "p": "sterling_by_music_man_axis_quilted_maple_2_72f2863721d4.jpg",
+    "m": "sterling_by_music_man_axis_quilted_maple_2_72f2863721d4.jpg"
+   },
+   {
+    "p": "sterling_by_music_man_axis_quilted_maple_3_332e9b61f2e9.jpg",
+    "m": "sterling_by_music_man_axis_quilted_maple_3_332e9b61f2e9.jpg"
+   },
+   {
+    "p": "sterling_by_music_man_axis_quilted_maple_4_ca2a882c6a6e.jpg",
+    "m": "sterling_by_music_man_axis_quilted_maple_4_ca2a882c6a6e.jpg"
+   },
+   {
+    "p": "sterling_by_music_man_axis_quilted_maple_5_f660af3fc8b4.jpg",
+    "m": "sterling_by_music_man_axis_quilted_maple_5_f660af3fc8b4.jpg"
+   },
+   {
+    "p": "sterling_by_music_man_axis_quilted_maple_6_c54d9404d632.jpg",
+    "m": "sterling_by_music_man_axis_quilted_maple_6_c54d9404d632.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Ibanez",
+  "modelo": "Roadstar II",
+  "sub": "Preta",
+  "ano": "1986",
+  "origem": "Japão",
+  "preco": 0,
+  "linhas": [
+   "Vintage",
+   "Made in Japan"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Preta"
+   },
+   {
+    "k": "Nº de série",
+    "v": "D861683 (abril de 1986)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Ibanez Roadstar II Preta 1986",
+  "slug": "ibanez-roadstar-ii-preta-1986",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "ibanez_roadstar_ii_preta_1986_1_9fa164f7dd73.jpg",
+    "m": "ibanez_roadstar_ii_preta_1986_1_9fa164f7dd73.jpg"
+   },
+   {
+    "p": "ibanez_roadstar_ii_preta_1986_2_8718f1c75bd5.jpg",
+    "m": "ibanez_roadstar_ii_preta_1986_2_8718f1c75bd5.jpg"
+   },
+   {
+    "p": "ibanez_roadstar_ii_preta_1986_3_f5798b4c1f95.jpg",
+    "m": "ibanez_roadstar_ii_preta_1986_3_f5798b4c1f95.jpg"
+   },
+   {
+    "p": "ibanez_roadstar_ii_preta_1986_4_7a6e0b77eaaa.jpg",
+    "m": "ibanez_roadstar_ii_preta_1986_4_7a6e0b77eaaa.jpg"
+   },
+   {
+    "p": "ibanez_roadstar_ii_preta_1986_5_1890a3166ae7.jpg",
+    "m": "ibanez_roadstar_ii_preta_1986_5_1890a3166ae7.jpg"
+   },
+   {
+    "p": "ibanez_roadstar_ii_preta_1986_6_3b38be827e38.jpg",
+    "m": "ibanez_roadstar_ii_preta_1986_6_3b38be827e38.jpg"
+   },
+   {
+    "p": "ibanez_roadstar_ii_preta_1986_7_f01763d665fe.jpg",
+    "m": "ibanez_roadstar_ii_preta_1986_7_f01763d665fe.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Ibanez",
+  "modelo": "Hollow Body",
+  "sub": "Brown Sunburst",
+  "ano": "",
+  "origem": "",
+  "preco": 0,
+  "linhas": [
+   "Hollow body"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Brown Sunburst"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Ibanez Hollow Body Brown Sunburst",
+  "slug": "ibanez-hollow-body-brown-sunburst",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "ibanez_hollow_body_brown_sunburst_1_9cae9fbf93db.jpg",
+    "m": "ibanez_hollow_body_brown_sunburst_1_9cae9fbf93db.jpg"
+   },
+   {
+    "p": "ibanez_hollow_body_brown_sunburst_2_362ea37c5ab3.jpg",
+    "m": "ibanez_hollow_body_brown_sunburst_2_362ea37c5ab3.jpg"
+   },
+   {
+    "p": "ibanez_hollow_body_brown_sunburst_3_5f9a975897c2.jpg",
+    "m": "ibanez_hollow_body_brown_sunburst_3_5f9a975897c2.jpg"
+   },
+   {
+    "p": "ibanez_hollow_body_brown_sunburst_4_3c5696f6c5cd.jpg",
+    "m": "ibanez_hollow_body_brown_sunburst_4_3c5696f6c5cd.jpg"
+   },
+   {
+    "p": "ibanez_hollow_body_brown_sunburst_5_b08f17df0f8d.jpg",
+    "m": "ibanez_hollow_body_brown_sunburst_5_b08f17df0f8d.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Epiphone",
+  "modelo": "Hollow Body",
+  "sub": "Sunburst",
+  "ano": "2006",
+  "origem": "China",
+  "preco": 0,
+  "linhas": [
+   "Hollow body"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Sunburst"
+   },
+   {
+    "k": "Nº de série",
+    "v": "U06072542 (julho de 2006)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Epiphone Hollow Body Sunburst 2006",
+  "slug": "epiphone-hollow-body-sunburst-2006",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "epiphone_hollow_body_sunburst_2006_1_2f0ab526f740.jpg",
+    "m": "epiphone_hollow_body_sunburst_2006_1_2f0ab526f740.jpg"
+   },
+   {
+    "p": "epiphone_hollow_body_sunburst_2006_2_653c6c37a9b6.jpg",
+    "m": "epiphone_hollow_body_sunburst_2006_2_653c6c37a9b6.jpg"
+   },
+   {
+    "p": "epiphone_hollow_body_sunburst_2006_3_c62678773c30.jpg",
+    "m": "epiphone_hollow_body_sunburst_2006_3_c62678773c30.jpg"
+   },
+   {
+    "p": "epiphone_hollow_body_sunburst_2006_4_b0b37ab6dce7.jpg",
+    "m": "epiphone_hollow_body_sunburst_2006_4_b0b37ab6dce7.jpg"
+   },
+   {
+    "p": "epiphone_hollow_body_sunburst_2006_5_2db377ce969b.jpg",
+    "m": "epiphone_hollow_body_sunburst_2006_5_2db377ce969b.jpg"
+   },
+   {
+    "p": "epiphone_hollow_body_sunburst_2006_6_7737e5286059.jpg",
+    "m": "epiphone_hollow_body_sunburst_2006_6_7737e5286059.jpg"
+   },
+   {
+    "p": "epiphone_hollow_body_sunburst_2006_7_4e3766802aba.jpg",
+    "m": "epiphone_hollow_body_sunburst_2006_7_4e3766802aba.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Epiphone",
+  "modelo": "Les Paul Limited Edition Custom Shop",
+  "sub": "Wine Red",
+  "ano": "2010",
+  "origem": "",
+  "preco": 0,
+  "linhas": [
+   "Limited Edition"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Wine Red (vinho)"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Grover"
+   },
+   {
+    "k": "Nº de série",
+    "v": "10101508834 (outubro de 2010)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Epiphone Les Paul Limited Edition Custom Shop Wine Red 2010",
+  "slug": "epiphone-les-paul-limited-edition-custom-shop-wine-red-2010",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_1_59b179e24694.jpg",
+    "m": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_1_59b179e24694.jpg"
+   },
+   {
+    "p": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_2_2bcdba9a48c7.jpg",
+    "m": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_2_2bcdba9a48c7.jpg"
+   },
+   {
+    "p": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_3_f5cf8350cd96.jpg",
+    "m": "epiphone_les_paul_limited_edition_custom_shop_wine_red_2010_3_f5cf8350cd96.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Epiphone",
+  "modelo": "Les Paul Standard",
+  "sub": "Goldtop",
+  "ano": "",
+  "origem": "",
+  "preco": 0,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Gold top metálico"
+   },
+   {
+    "k": "Escala",
+    "v": "Rosewood"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Epiphone Les Paul Standard Goldtop",
+  "slug": "epiphone-les-paul-standard-goldtop",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "epiphone_les_paul_standard_goldtop_1_20c985195590.jpg",
+    "m": "epiphone_les_paul_standard_goldtop_1_20c985195590.jpg"
+   },
+   {
+    "p": "epiphone_les_paul_standard_goldtop_2_9173c4f1d742.jpg",
+    "m": "epiphone_les_paul_standard_goldtop_2_9173c4f1d742.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Fender",
+  "modelo": "Stratocaster",
+  "sub": "Made in USA Preta",
+  "ano": "",
+  "origem": "Estados Unidos",
+  "preco": 0,
+  "linhas": [
+   "Made in USA"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Preta"
+   },
+   {
+    "k": "Braço",
+    "v": "Maple, marcadores pretos"
+   },
+   {
+    "k": "Nº de série",
+    "v": "N569567 (prefixo N: anos 1990)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Fender Stratocaster Made in USA Preta",
+  "slug": "fender-stratocaster-made-in-usa-preta",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "fender_stratocaster_made_in_usa_preta_1_360b106c53bb.jpg",
+    "m": "fender_stratocaster_made_in_usa_preta_1_360b106c53bb.jpg"
+   },
+   {
+    "p": "fender_stratocaster_made_in_usa_preta_2_4cb36e70a804.jpg",
+    "m": "fender_stratocaster_made_in_usa_preta_2_4cb36e70a804.jpg"
+   },
+   {
+    "p": "fender_stratocaster_made_in_usa_preta_3_6b372b0b03a0.jpg",
+    "m": "fender_stratocaster_made_in_usa_preta_3_6b372b0b03a0.jpg"
+   },
+   {
+    "p": "fender_stratocaster_made_in_usa_preta_4_ffd5bb4e7590.jpg",
+    "m": "fender_stratocaster_made_in_usa_preta_4_ffd5bb4e7590.jpg"
+   },
+   {
+    "p": "fender_stratocaster_made_in_usa_preta_5_c7620426d8d8.jpg",
+    "m": "fender_stratocaster_made_in_usa_preta_5_c7620426d8d8.jpg"
+   },
+   {
+    "p": "fender_stratocaster_made_in_usa_preta_6_8c110f24d83a.jpg",
+    "m": "fender_stratocaster_made_in_usa_preta_6_8c110f24d83a.jpg"
+   },
+   {
+    "p": "fender_stratocaster_made_in_usa_preta_7_fb869fc7f02f.jpg",
+    "m": "fender_stratocaster_made_in_usa_preta_7_fb869fc7f02f.jpg"
+   }
+  ],
+  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "criadoEm": "2026-12-07T21:33:56.714Z",
+  "atualizadoEm": "2026-12-07T21:33:56.714Z"
  }
 ]

@@ -52,7 +52,7 @@ const { j: { token } } = await api('POST', '/api/login', { usuario: 'loja', senh
 assert.ok(token); console.log('✓ login ok / senha errada barrada');
 
 // validação
-let r = await api('POST', '/api/publicar', { produto: { categoria: 'guitarras', marca: 'Fender', modelo: 'Strat', preco: 0 }, fotos: [{ prod: jpeg, mini: jpeg }] }, token);
+let r = await api('POST', '/api/publicar', { produto: { categoria: 'guitarras', marca: 'Fender', modelo: 'Strat', preco: -5 }, fotos: [{ prod: jpeg, mini: jpeg }] }, token);
 assert.equal(r.s, 400); console.log('✓ validação de preço:', r.j.erro);
 r = await api('POST', '/api/publicar', { produto: { categoria: 'guitarras', marca: 'Fender', modelo: 'Strat', preco: 9000 }, fotos: [{ prod: 'data:image/png;base64,AAAA', mini: jpeg }] }, token);
 assert.equal(r.s, 400); console.log('✓ foto inválida barrada');

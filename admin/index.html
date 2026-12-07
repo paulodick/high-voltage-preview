@@ -103,7 +103,7 @@ a.btn{color:var(--tx)}
       <div class="grid g3" style="margin-top:12px">
         <div><label class="c" for="ano">Ano</label><input id="ano" type="text" inputmode="numeric" maxlength="4" placeholder="1991"></div>
         <div><label class="c" for="origem">Origem</label><input id="origem" type="text" list="origens" placeholder="EUA"></div>
-        <div><label class="c" for="preco">Preço (R$) *</label><input id="preco" type="number" inputmode="decimal" min="0" step="0.01" placeholder="18500"></div>
+        <div><label class="c" for="preco">Preço (R$) — vazio = sob consulta</label><input id="preco" type="number" inputmode="decimal" min="0" step="0.01" placeholder="18500"></div>
       </div>
       <datalist id="origens"><option>EUA</option><option>Japão</option><option>México</option><option>Brasil</option><option>Coreia</option><option>Alemanha</option><option>Inglaterra</option><option>Dinamarca</option></datalist>
       <div class="preco-ao-vivo" id="precoVivo"></div>
@@ -177,7 +177,7 @@ function abrirLista(){tela('telaLista');msg('msgLista','','');
 function desenharLista(){var l=$('lista');l.innerHTML='';$('vazio').hidden=estado.produtos.length>0;
   estado.produtos.slice().reverse().forEach(function(p){
     var d=document.createElement('div');d.className='item';
-    d.innerHTML='<img alt="" src="../img/mini/'+esc(p.fotos[0].m)+'"><div><b>'+esc(p.nomeCompleto)+'</b>'+(p.status==='vendido'?'<span class="tag v">Vendida (oculta no site)</span>':'')+'<br><small>'+reais(p.preco)+' · '+esc(p.categoria)+'</small></div><div class="acoes"></div>';
+    d.innerHTML='<img alt="" src="../img/mini/'+esc(p.fotos[0].m)+'"><div><b>'+esc(p.nomeCompleto)+'</b>'+(p.status==='vendido'?'<span class="tag v">Vendida (oculta no site)</span>':'')+'<br><small>'+(p.preco>0?reais(p.preco):'sob consulta')+' · '+esc(p.categoria)+'</small></div><div class="acoes"></div>';
     var ac=d.querySelector('.acoes');
     function b(t,f,cls){var x=document.createElement('button');x.className='btn mini '+(cls||'sec');x.textContent=t;x.onclick=f;ac.appendChild(x)}
     b('Editar',function(){abrirForm(p)});
@@ -210,7 +210,7 @@ function abrirForm(p){estado.slug=p?p.slug:null;estado.cat=p?p.categoria:'guitar
   estado.fotos=p?p.fotos.map(function(f){return{antiga:f.p,url:'../img/mini/'+f.m}}):[];
   $('tituloForm').textContent=p?'Editar peça':'Nova peça';msg('msgForm','','');
   ['marca','modelo','sub','ano','origem','preco','acab','hist','loja'].forEach(function(id){$(id).value=''});$('prazo').value='0';
-  if(p){$('marca').value=p.marca;$('modelo').value=p.modelo;$('sub').value=p.sub||'';$('ano').value=p.ano||'';$('origem').value=p.origem||'';$('preco').value=p.preco;$('acab').value=p.acabamento||'';$('hist').value=p.historia||'';$('loja').value=p.lojaUrl||'';$('prazo').value=p.prazoDias||0}
+  if(p){$('marca').value=p.marca;$('modelo').value=p.modelo;$('sub').value=p.sub||'';$('ano').value=p.ano||'';$('origem').value=p.origem||'';$('preco').value=p.preco>0?p.preco:'';$('acab').value=p.acabamento||'';$('hist').value=p.historia||'';$('loja').value=p.lojaUrl||'';$('prazo').value=p.prazoDias||0}
   desenharCats();desenharSelos();desenharFotos();precoVivo();
   $('geral').innerHTML='';(p&&p.geral&&p.geral.length?p.geral:[{k:'Tipo',v:''}]).forEach(function(i){addLinha($('geral'),i.k,i.v)});
   $('grupos').innerHTML='';if(p&&p.specs&&p.specs.length)p.specs.forEach(function(g){addGrupo(g.grupo,g.itens)});else montarGrupos(estado.cat);
@@ -237,8 +237,8 @@ function desenharFotos(){var c=$('fotos');c.innerHTML='';estado.fotos.forEach(fu
 /* ---- enviar ---- */
 function coletar(cont){var o=[];cont.querySelectorAll('.linha').forEach(function(l){var k=l.querySelector('.k').value.trim(),v=l.querySelector('.v').value.trim();if(k&&v)o.push({k:k,v:v})});return o}
 $('form').onsubmit=function(e){e.preventDefault();msg('msgForm','','');
-  var preco=parseFloat($('preco').value);
-  var er=[];if(!$('marca').value.trim())er.push('a marca');if(!$('modelo').value.trim())er.push('o modelo');if(!(preco>0))er.push('o preço');if(!estado.fotos.length)er.push('pelo menos uma foto');
+  var preco=parseFloat($('preco').value);if(isNaN(preco))preco=0;
+  var er=[];if(!$('marca').value.trim())er.push('a marca');if(!$('modelo').value.trim())er.push('o modelo');if(!estado.fotos.length)er.push('pelo menos uma foto');
   if(er.length){msg('msgForm','er','Falta informar: '+er.join(', ')+'.');return}
   if($('ano').value&&!/^\d{4}$/.test($('ano').value.trim())){msg('msgForm','er','O ano precisa ter 4 dígitos (ex.: 1991).');return}
   var specs=[];$('grupos').querySelectorAll('.grupo').forEach(function(g){var it=coletar(g.querySelector('.gl'));var n=g.querySelector('.gn').value.trim();if(n&&it.length)specs.push({grupo:n,itens:it})});

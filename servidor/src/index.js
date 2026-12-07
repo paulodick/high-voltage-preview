@@ -14,7 +14,7 @@ const txt = (v, n = 400) => String(v ?? '').trim().slice(0, n);
 function validarProduto(b) {
   const p = {
     categoria: txt(b.categoria, 20), marca: txt(b.marca, 80), modelo: txt(b.modelo, 120), sub: txt(b.sub, 160),
-    ano: txt(b.ano, 4), origem: txt(b.origem, 60), preco: Number(b.preco),
+    ano: txt(b.ano, 4), origem: txt(b.origem, 60), preco: b.preco === '' || b.preco == null ? 0 : Number(b.preco),
     linhas: (Array.isArray(b.linhas) ? b.linhas : []).map((x) => txt(x, 40)).filter(Boolean).slice(0, 6),
     acabamento: txt(b.acabamento, 120), acabamentoRotulo: txt(b.acabamentoRotulo, 30),
     prazoDias: Math.max(0, Math.min(30, Number(b.prazoDias) || 0)),
@@ -26,7 +26,7 @@ function validarProduto(b) {
   if (!CATEGORIAS.includes(p.categoria)) erros.push('Escolha a categoria.');
   if (!p.marca) erros.push('Informe a marca.');
   if (!p.modelo) erros.push('Informe o modelo.');
-  if (!(p.preco > 0) || p.preco > 5000000) erros.push('Informe um preço válido.');
+  if (!(p.preco >= 0) || p.preco > 5000000) erros.push('Informe um preço válido ou deixe em branco (sob consulta).');
   if (p.ano && !/^\d{4}$/.test(p.ano)) erros.push('O ano deve ter 4 dígitos.');
   if (p.lojaUrl && !/^https:\/\/[^\s]+$/.test(p.lojaUrl)) erros.push('O link da loja virtual deve começar com https://');
   p.preco = Math.round(p.preco * 100) / 100;
