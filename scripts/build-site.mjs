@@ -45,7 +45,8 @@ export function reais(n) {
   const v = Math.round(n * 100) / 100;
   return 'R$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: Number.isInteger(v) ? 0 : 2, maximumFractionDigits: 2 });
 }
-const faixaDe = (p) => (p < 5000 ? 'ate5' : p < 20000 ? '5a20' : p < 50000 ? '20a50' : '50mais');
+const temPreco = (p) => Number(p?.preco) > 0;
+const faixaDe = (p) => (!(p > 0) ? '' : p < 5000 ? 'ate5' : p < 20000 ? '5a20' : p < 50000 ? '20a50' : '50mais');
 const decadaDe = (ano) => (ano ? String(Math.floor(Number(ano) / 10) * 10) : '');
 const rotuloDecada = (d) => (Number(d) >= 2000 ? `Anos ${String(d).slice(2)} (${d})` : `Anos ${String(d).slice(2)}`);
 const ler = (f) => fs.readFileSync(f, 'utf8');
@@ -101,7 +102,9 @@ function cardLi(p, pos) {
     `    <span class="card__marca">${esc(p.marca)}</span>\n` +
     `    <span class="card__nome">${esc(p.modelo)}</span>\n` +
     `    <span class="card__sub">${esc(subCard(p))}</span>\n` +
-    `    <span class="card__preco"><strong>${reais(preco)}</strong><span>${reais(preco * (1 - PIX))} no Pix</span></span>\n` +
+    (preco > 0
+      ? `    <span class="card__preco"><strong>${reais(preco)}</strong><span>${reais(preco * (1 - PIX))} no Pix</span></span>\n`
+      : `    <span class="card__preco"><strong>Preço sob consulta</strong><span>Fale com a loja</span></span>\n`) +
     `  </div>\n</a></li>`
   );
 }
@@ -203,14 +206,14 @@ export function paginaProduto(p, todos, partes) {
     image: imgs,
     description: p.seo?.jsonld ?? p.nomeCompleto,
     offers: {
-      '@type': 'Offer', priceCurrency: 'BRL', price: preco, availability: 'https://schema.org/InStock',
+      '@type': 'Offer', priceCurrency: 'BRL', ...(preco > 0 ? { price: preco } : {}), availability: 'https://schema.org/InStock',
       ...(p.lojaUrl ? { url: p.lojaUrl } : {}),
       seller: { '@type': 'Organization', name: 'High Voltage Custom Shop' },
     },
   };
-  const meta = p.seo?.meta ?? `${p.nomeCompleto}. ${reais(preco)} ou ${reais(pix)} no Pix. Ficha técnica completa, fotos reais e procedência.`;
+  const meta = p.seo?.meta ?? (preco > 0 ? `${p.nomeCompleto}. ${reais(preco)} ou ${reais(pix)} no Pix. Ficha técnica completa, fotos reais e procedência.` : `${p.nomeCompleto}. Preço sob consulta. Ficha técnica completa, fotos reais e procedência.`);
   const titulo = `${p.nomeCompleto} — High Voltage Custom Shop`;
-  const zapTxt = `Olá, High Voltage! Tenho interesse em: ${p.nomeCompleto} (${reais(preco)}).` + (p.lojaUrl ? ` ${p.lojaUrl}` : '');
+  const zapTxt = `Olá, High Voltage! Tenho interesse em: ${p.nomeCompleto}${preco > 0 ? ` (${reais(preco)})` : ''}.` + (p.lojaUrl ? ` ${p.lojaUrl}` : '');
   const zap = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(zapTxt)}`;
   const chips = [];
   if (p.ano) chips.push(`<li${(p.anoVerm ?? (p.linhas || []).includes('Vintage')) ? ' class="verm"' : ''}>${esc(p.ano)}</li>`);
@@ -263,11 +266,14 @@ ${partes.cabecaFixa}
       ${p.sub ? `<p class="info__sub">${esc(p.sub)}</p>` : ''}
       <p class="info__nome-completo">${esc(p.nomeCompleto)}</p>
       <ul class="chips">${chips.join('')}</ul>
-      <div class="preco">
+      ${preco > 0 ? `<div class="preco">
   <span class="preco__valor">${reais(preco)}</span>
   <span class="preco__pix"><b>${reais(pix)}</b> à vista no Pix (12% de desconto)</span>
   <span class="preco__parc">ou ${nParcelas(preco)}x de ${reais(preco / nParcelas(preco))} sem juros no cartão</span>
-</div>
+</div>` : `<div class="preco">
+  <span class="preco__valor">Preço sob consulta</span>
+  <span class="preco__pix">Fale com um especialista no WhatsApp</span>
+</div>`}
       <div class="info__acoes">
         <a class="btn" href="${zap}" target="_blank" rel="noopener">${ICONE_ZAP}Falar com especialista</a>
         ${p.lojaUrl ? `<a class="btn btn--fio" href="${esc(p.lojaUrl)}" target="_blank" rel="noopener">Comprar na loja virtual</a>` : ''}
@@ -293,7 +299,7 @@ ${partes.cabecaFixa}
 
   ${relacionados(p, todos)}
 </main>
-<div class="barra-compra"><div><strong>${reais(preco)}</strong><small>${reais(pix)} no Pix</small></div><a class="btn" href="${zap}" target="_blank" rel="noopener">${ICONE_ZAP}Especialista</a></div>
+<div class="barra-compra"><div>${preco > 0 ? `<strong>${reais(preco)}</strong><small>${reais(pix)} no Pix</small>` : '<strong>Sob consulta</strong><small>Fale com a loja</small>'}</div><a class="btn" href="${zap}" target="_blank" rel="noopener">${ICONE_ZAP}Especialista</a></div>
 ${partes.rodape}`;
 }
 

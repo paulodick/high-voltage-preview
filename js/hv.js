@@ -98,8 +98,9 @@
       var o = ordem.value, lista = cat;
       cards.slice().sort(function (a, b) {
         var A = a.dataset, B = b.dataset;
-        if (o === "menor") return A.preco - B.preco;
-        if (o === "maior") return B.preco - A.preco;
+        var pa = +A.preco || Infinity, pb = +B.preco || Infinity;
+        if (o === "menor") return pa === pb ? 0 : pa - pb;
+        if (o === "maior") return pa === pb ? 0 : (+B.preco || -1) - (+A.preco || -1);
         if (o === "antigos") return (A.ano || 9999) - (B.ano || 9999);
         return A.pos - B.pos;
       }).forEach(function (c) { lista.appendChild(c.parentElement); });
