@@ -1,0 +1,10 @@
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
+import { criarApp } from '../src/index.js';
+import { iniciar, arvoreAtual, mensagemAtual } from './mock-github.mjs';
+const porta = await iniciar();
+const app = criarApp({ usuario: 'loja', senha: 'senha-forte', segredo: 'x'.repeat(32), githubApi: `http://127.0.0.1:${porta}`, githubToken: 'tok', repo: 'o/r', branch: 'main', origens: [] });
+app.get('/__estado', (_q, r) => r.json({ msg: mensagemAtual(), arquivos: [...arvoreAtual().keys()], produtos: JSON.parse(arvoreAtual().get('data/produtos.json')) }));
+app.listen(3000, () => console.log('api 3000'));
+const raiz = path.resolve(process.argv[2]);
+const tipos = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.jpg': 'image/jpeg', '.css': 'text/css' };
+http.createServer((q, r) => { let f = path.join(raiz, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith('/')) f += 'index.html'; fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': tipos[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); }).listen(8080, () => console.log('site 8080'));

@@ -1,0 +1,14 @@
+{
+  "name": "high-voltage-admin-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API do painel /admin da High Voltage: login com senha e publicação das peças no GitHub (um commit por publicação).",
+  "scripts": { "start": "node src/index.js", "test": "node test/teste.mjs" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
