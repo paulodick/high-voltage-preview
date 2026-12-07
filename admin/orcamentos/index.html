@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orçamentos High Voltage</title>
+<meta name="claude:search" content="Ferramenta de orçamentos para uma loja de guitarras com oficina de luthieria. Monta orçamentos de produtos (guitarra, baixo, violão, amplificador, pedal, acessório) e de serviços de luthieria (setup, troca de cordas, elétrica, blindagem, captadores) conforme a tabela de preços da loja, com totais, desconto, entrada, parcelas, pré-visualização para impressão e texto para WhatsApp. Visual escuro com amarelo de placa de alta tensão.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: formulário em blocos à esquerda, resumo fixo à direita. Mundo único: oficina escura, amarelo de placa de alta tensão. */
+:root{--bg:#0f1012;--panel:#17181b;--panel2:#1e2024;--line:#2b2d33;--text:#eceef1;--muted:#9296a1;--accent:#ffc61a;--on-accent:#141414;--ok:#4cc38a;--warn:#f0a43a;--bad:#f06a5f;
+--display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font:400 15px/1.45 var(--body);font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.stripe{height:6px;background:repeating-linear-gradient(-45deg,var(--accent) 0 12px,#111 12px 24px)}
+.top{border-bottom:1px solid var(--line);background:var(--panel)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.top .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto}
+.brand svg{width:30px;height:30px;flex:none}
+.brand b{font:700 24px/1 var(--display);letter-spacing:.06em;text-transform:uppercase}
+.brand span{display:block;font:500 12px/1.2 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.tabs{display:flex;gap:4px}
+.tab{font:600 15px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:none;border:0;border-bottom:3px solid transparent;padding:8px 12px;cursor:pointer}
+.tab[aria-selected="true"]{color:var(--text);border-bottom-color:var(--accent)}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+</style>
+<div class="stripe" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M18.5 2 6 18h8l-2 12 14-18h-8.5z" fill="#ffc61a"/></svg>
+      <div><b id="brandNome">High Voltage</b><span>Orçamentos</span></div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Seções">
+      <button class="tab" role="tab" id="tabNovo" data-view="novo" aria-selected="true">Novo orçamento</button>
+      <button class="tab" role="tab" id="tabLista" data-view="lista" aria-selected="false">Salvos <span id="cntSalvos"></span></button>
+    </nav>
+    <div class="tools">
+      <button class="btn ghost sm" data-act="precos">Tabela de preços</button>
+      <button class="btn ghost sm" data-act="loja">Dados da loja</button>
+      <button class="btn ghost sm" data-act="backup">Backup</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.btn{font:600 15px var(--body);border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:9px 14px;border-radius:8px;cursor:pointer;line-height:1.2}
+.btn:hover{border-color:#4a4d57}
+.btn.pri{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.btn.pri:hover{filter:brightness(1.06)}
+.btn.ghost{background:none}
+.btn.sm{padding:6px 10px;font-size:14px}
+.btn.danger{color:var(--bad)}
+.btn:focus-visible,.tab:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.chip:focus-within,.kind:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.notice{background:#2a2412;border-bottom:1px solid #5a4a14;color:#ffe08a;padding:8px 16px;font-size:14px}
+main{padding:20px 0 90px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:20px;align-items:start}
+.col{display:flex;flex-direction:column;gap:16px;min-width:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card>h2,.sum h2{margin:0 0 12px;font:600 19px/1.1 var(--display);letter-spacing:.09em;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.card>h2 small{font:400 13px var(--body);letter-spacing:0;text-transform:none;color:var(--muted)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.row.w2{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+label.f{display:flex;flex-direction:column;gap:4px;font:500 13px var(--body);color:var(--muted);min-width:0}
+input,select,textarea{font:400 15px var(--body);color:var(--text);background:#111214;border:1px solid var(--line);border-radius:7px;padding:9px 10px;width:100%;min-width:0}
+input::placeholder,textarea::placeholder{color:#62666f}
+textarea{resize:vertical;min-height:70px}
+input[type=checkbox]{width:auto}
+.hint{color:var(--muted);font-size:13px;margin:8px 0 0}
+.sep{height:1px;background:var(--line);margin:16px 0}
+.sub{font:600 14px var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+</style>
+<div class="notice" id="noStore" hidden>O navegador bloqueou o armazenamento local. Os orçamentos ficam só nesta sessão: use Backup para guardar uma cópia.</div>
+
+<main class="wrap">
+<section id="view-novo">
+<div class="grid">
+<div class="col">
+
+  <div class="card">
+    <h2>Identificação <small id="numInfo"></small></h2>
+    <div class="row">
+      <label class="f">Data<input type="date" id="fData" data-bind="data"></label>
+      <label class="f">Validade (dias)<input type="number" min="1" max="90" id="fValidade" data-bind="validade" data-t="num"></label>
+      <label class="f">Atendente<input type="text" id="fAtendente" data-bind="atendente" placeholder="Quem está atendendo"></label>
+      <label class="f">Situação
+        <select id="fStatus" data-bind="status">
+          <option value="rascunho">Rascunho</option><option value="enviado">Enviado</option><option value="aprovado">Aprovado</option><option value="reprovado">Reprovado</option><option value="concluido">Concluído</option>
+        </select></label>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Cliente</h2>
+    <div class="row w2">
+      <label class="f">Nome<input type="text" id="fNome" data-bind="cliente.nome" autocomplete="off" placeholder="Nome completo"></label>
+      <label class="f">WhatsApp<input type="tel" id="fTel" data-bind="cliente.tel" placeholder="(11) 90000-0000"></label>
+      <label class="f">E-mail<input type="email" id="fEmail" data-bind="cliente.email" placeholder="opcional"></label>
+      <label class="f">CPF / CNPJ<input type="text" id="fDoc" data-bind="cliente.doc" placeholder="opcional"></label>
+    </div>
+  </div>
+
+<style>
+.kinds{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kind{display:flex;gap:12px;align-items:flex-start;border:2px solid var(--line);border-radius:10px;padding:14px;cursor:pointer;background:var(--panel2)}
+.kind input{margin-top:4px;width:20px;height:20px;accent-color:var(--accent);flex:none}
+.kind b{display:block;font:700 22px/1.1 var(--display);letter-spacing:.06em;text-transform:uppercase}
+.kind span{color:var(--muted);font-size:13px}
+.kind:has(input:checked){border-color:var(--accent);background:#25220f}
+@media (max-width:560px){.kinds{grid-template-columns:1fr}}
+</style>
+  <div class="card">
+    <h2>O que será orçado? <small>Marque um ou os dois</small></h2>
+    <div class="kinds">
+      <label class="kind"><input type="checkbox" id="kProduto" data-act="kind" data-kind="produto"><div><b>Produto</b><span>Venda de instrumentos, amplificadores, pedais e acessórios</span></div></label>
+      <label class="kind"><input type="checkbox" id="kServico" data-act="kind" data-kind="servico"><div><b>Serviço</b><span>Luthieria, eletrônica, regulagem e reparos na oficina</span></div></label>
+    </div>
+  </div>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:8px 14px;border-radius:999px;font:500 15px var(--body);cursor:pointer}
+.chip:hover{border-color:#4a4d57}
+.chip[aria-pressed="true"],.chip:has(input:checked){background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.chip input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+.tipos .chip{font:600 17px var(--display);letter-spacing:.06em;text-transform:uppercase;padding:9px 16px}
+.builder{margin-top:14px;display:flex;flex-direction:column;gap:12px}
+.addbar{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+.addbar .f{width:120px}
+.items{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.ih,.ir{display:grid;grid-template-columns:minmax(0,1fr) 72px 124px 112px 34px;gap:8px;align-items:center}
+.ih{font:600 12px var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:0 2px}
+.ir .sub-t{text-align:right;font-weight:600}
+.ir .x{background:none;border:0;color:var(--muted);font-size:20px;cursor:pointer;border-radius:6px;height:34px}
+.ir .x:hover{color:var(--bad)}
+.ir input{padding:8px}
+.ir input[data-f="qtd"],.ir input[data-f="valor"]{text-align:right}
+.empty{color:var(--muted);border:1px dashed var(--line);border-radius:8px;padding:14px;text-align:center;font-size:14px}
+.tot-line{display:flex;justify-content:flex-end;gap:12px;font-weight:600;padding-top:6px}
+@media (max-width:640px){
+ .ih{display:none}
+ .ir{grid-template-columns:1fr 1fr 1fr 34px}
+ .ir input[data-f="desc"]{grid-column:1/-1}
+ .ir .sub-t{text-align:left}
+}
+</style>
+  <div class="card" id="secProduto" hidden>
+    <h2>Produtos</h2>
+    <div class="addbar" style="margin:4px 0 14px"><button class="btn sm pri" data-act="estoque" type="button">Escolher do estoque</button><span class="hint">Peças do site, já com preço. Ou preencha abaixo para algo que não está no estoque.</span></div>
+    <p class="sub">Tipo</p>
+    <div class="chips tipos" id="bpTipos" role="group" aria-label="Tipo de produto"></div>
+    <div class="builder">
+      <div class="row" id="bpCampos"></div>
+      <div class="addbar">
+        <label class="f">Quantidade<input type="number" min="1" step="1" value="1" id="bpQtd"></label>
+        <label class="f">Valor unitário (R$)<input type="text" inputmode="decimal" id="bpValor" data-money placeholder="0,00"></label>
+        <button class="btn pri" data-act="add-produto" type="button">Adicionar ao orçamento</button>
+      </div>
+    </div>
+    <div class="items" id="itensProduto"></div>
+  </div>
+
+  <div class="card" id="secServico" hidden>
+    <h2>Serviço</h2>
+    <p class="sub">Instrumento ou equipamento do cliente</p>
+    <div class="chips tipos" id="eqTipos" role="group" aria-label="Tipo de equipamento"></div>
+    <div class="row" style="margin-top:12px">
+      <label class="f">Marca<select id="eqMarca" data-bind="eq.marca"></select></label>
+      <label class="f" id="eqMarcaOutraWrap" hidden>Qual marca?<input type="text" data-bind="eq.marcaOutra"></label>
+      <label class="f">Modelo<input type="text" data-bind="eq.modelo" placeholder="Ex.: Stratocaster, JCM800"></label>
+      <label class="f">Cor / acabamento<input type="text" data-bind="eq.cor" placeholder="Ex.: Sunburst"></label>
+      <label class="f">Nº de série<input type="text" data-bind="eq.serie" placeholder="opcional"></label>
+    </div>
+    <p class="sub" style="margin-top:16px">Estado no recebimento <span style="text-transform:none;letter-spacing:0;font:400 13px var(--body)">(registra o que já veio com o instrumento)</span></p>
+    <div class="chips" id="eqCheck"></div>
+    <div class="row w2" style="margin-top:12px">
+      <label class="f">Problema relatado pelo cliente<textarea data-bind="eq.problema" placeholder="Ex.: trasteja na 1ª corda, ruído ao tocar, não liga"></textarea></label>
+      <div class="row" style="align-content:start">
+        <label class="f">Prazo estimado (dias úteis)<input type="number" min="0" data-bind="eq.prazo" data-t="num" id="eqPrazo"></label>
+        <label class="f">Garantia do serviço (dias)<input type="number" min="0" data-bind="eq.garantia" data-t="num"></label>
+      </div>
+    </div>
+    <div class="sep"></div>
+    <p class="sub">Serviços <span id="svcFor" style="text-transform:none;letter-spacing:0;font:400 13px var(--body)"></span></p>
+    <input type="search" id="svcSearch" placeholder="Buscar em todos os serviços (ex.: setup, captador, blindagem)" aria-label="Buscar serviço">
+    <div id="svcPicker" style="margin-top:12px"></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+      <button class="btn sm" data-act="svc-avulso" type="button">+ Serviço avulso</button>
+      <button class="btn sm" data-act="svc-peca" type="button">+ Preciso de peça (adicionar produto)</button>
+    </div>
+    <div class="items" id="itensServico"></div>
+    <p class="hint" id="minHint" hidden></p>
+  </div>
+
+  <div class="card">
+    <h2>Observações e condições</h2>
+    <label class="f">Observações para o cliente<textarea data-bind="obs" placeholder="Ex.: cor sob encomenda, peça importada, retirar na loja"></textarea></label>
+    <label class="f" style="margin-top:12px">Condições<textarea data-bind="condicoes" style="min-height:130px"></textarea></label>
+  </div>
+</div>
+
+<style>
+.sum{position:sticky;top:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.sum dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:15px}
+.sum dt{color:var(--muted)}
+.sum dd{margin:0;text-align:right;font-weight:600}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--accent);padding-top:10px}
+.total span{font:600 17px var(--display);letter-spacing:.1em;text-transform:uppercase}
+.total b{font:700 34px/1 var(--display)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.seg button{background:var(--panel2);color:var(--muted);border:0;padding:7px 12px;font:600 14px var(--body);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.dline{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dline input{width:110px}
+.parc{font-size:14px;color:var(--muted);margin:0}
+.parc b{color:var(--text)}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.btns .full{grid-column:1/-1}
+.btns a.btn{text-decoration:none;text-align:center;display:block}
+.minfo{color:var(--muted);font-size:13px}
+#mbar{display:none}
+@media (max-width:960px){
+ .grid{grid-template-columns:1fr}
+ .sum{position:static}
+ #mbar{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--panel);border-top:2px solid var(--accent);padding:10px 16px;gap:12px;align-items:center;justify-content:space-between;z-index:20}
+ #mbar b{font:700 26px var(--display)}
+}
+</style>
+<aside class="sum" aria-label="Resumo do orçamento">
+  <h2>Resumo</h2>
+  <dl>
+    <dt>Produtos</dt><dd id="sProd">R$ 0,00</dd>
+    <dt>Serviços</dt><dd id="sServ">R$ 0,00</dd>
+    <dt>Subtotal</dt><dd id="sBruto">R$ 0,00</dd>
+  </dl>
+  <div>
+    <p class="sub">Desconto</p>
+    <div class="dline">
+      <div class="seg" role="group" aria-label="Tipo de desconto"><button type="button" data-act="dmodo" data-m="pct" aria-pressed="true">%</button><button type="button" data-act="dmodo" data-m="rs" aria-pressed="false">R$</button></div>
+      <input type="number" min="0" max="100" step="0.5" id="dPct" data-bind="desc.pct" data-t="num" aria-label="Desconto em porcentagem">
+      <input type="text" inputmode="decimal" id="dRs" data-bind="desc.rs" data-t="money" data-money aria-label="Desconto em reais" hidden>
+      <button class="btn sm" type="button" data-act="avista" id="btnAvista">À vista</button>
+    </div>
+    <dl style="margin-top:8px"><dt>Desconto aplicado</dt><dd id="sDesc">R$ 0,00</dd></dl>
+  </div>
+  <div class="total"><span>Total</span><b id="sTotal">R$ 0,00</b></div>
+  <div>
+    <p class="sub">Pagamento</p>
+    <div class="row" style="grid-template-columns:1fr 1fr">
+      <label class="f">Forma
+        <select data-bind="pag.forma" id="pForma">
+          <option value="pix">PIX</option><option value="dinheiro">Dinheiro</option><option value="debito">Cartão de débito</option><option value="credito">Cartão de crédito</option><option value="combinar">A combinar</option>
+        </select></label>
+      <label class="f" id="pParcWrap" hidden>Parcelas<select data-bind="pag.parcelas" data-t="num" id="pParc"></select></label>
+      <label class="f">Entrada / sinal (R$)<input type="text" inputmode="decimal" data-bind="pag.entrada" data-t="money" data-money placeholder="0,00"></label>
+    </div>
+    <dl style="margin-top:10px"><dt>Entrada</dt><dd id="sEntrada">R$ 0,00</dd><dt>Saldo</dt><dd id="sSaldo">R$ 0,00</dd></dl>
+    <p class="parc" id="sParc"></p>
+  </div>
+  <p class="minfo" id="sValid"></p>
+  <div class="btns">
+    <button class="btn pri full" data-act="salvar" type="button">Salvar orçamento</button>
+    <button class="btn" data-act="preview" type="button">Pré-visualizar</button>
+    <a class="btn" id="btnWa" href="#" target="_blank" rel="noopener" data-act="wa">WhatsApp</a>
+    <button class="btn" data-act="copiar" type="button">Copiar texto</button>
+    <button class="btn ghost" data-act="novo" type="button">Novo</button>
+  </div>
+</aside>
+</div>
+</section>
+
+<style>
+.tools2{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.tools2 input,.tools2 select{width:auto;min-width:200px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.tbl table{border-collapse:collapse;width:100%;min-width:760px}
+.tbl th{font:600 13px var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td.r,.tbl th.r{text-align:right}
+.tbl select{padding:5px 8px;width:auto}
+.tag{display:inline-block;font:600 12px var(--display);letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);border-radius:5px;padding:2px 7px;color:var(--muted);margin-right:4px}
+.st-aprovado{color:var(--ok)}.st-reprovado{color:var(--bad)}.st-enviado{color:var(--warn)}.st-concluido{color:var(--ok)}
+.acts{display:flex;gap:6px;justify-content:flex-end;flex-wrap:nowrap}
+</style>
+<section id="view-lista" hidden>
+  <div class="tools2">
+    <input type="search" id="lBusca" placeholder="Buscar por nome ou número" aria-label="Buscar orçamento">
+    <select id="lStatus" aria-label="Filtrar por situação"><option value="">Todas as situações</option><option value="rascunho">Rascunho</option><option value="enviado">Enviado</option><option value="aprovado">Aprovado</option><option value="reprovado">Reprovado</option><option value="concluido">Concluído</option></select>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>Nº</th><th>Data</th><th>Cliente</th><th>Tipo</th><th class="r">Total</th><th>Situação</th><th></th></tr></thead>
+    <tbody id="lBody"></tbody>
+  </table></div>
+</section>
+</main>
+
+<div id="mbar"><div><span class="minfo">Total</span><br><b id="mTotal">R$ 0,00</b></div><button class="btn pri" data-act="salvar" type="button">Salvar</button></div>
+
+<style>
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.66);z-index:50;display:flex;align-items:flex-start;justify-content:center;padding:24px 12px;overflow:auto}
+.dlg{background:var(--panel);border:1px solid var(--line);border-radius:12px;width:100%;max-width:560px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.dlg.big{max-width:860px}
+.dlg h3{margin:0;font:700 22px var(--display);letter-spacing:.08em;text-transform:uppercase}
+.dlg .acts2{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.plist{display:flex;flex-direction:column;gap:6px;max-height:60vh;overflow:auto;padding-right:4px}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:10px;align-items:center}
+.prow input{text-align:right}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--text);color:#111;padding:10px 16px;border-radius:8px;font-weight:600;z-index:80;max-width:92vw}
+.toast.err{background:var(--bad);color:#190b0a}
+.svcgrp{margin-bottom:12px}
+.svcgrp h4{margin:0 0 6px;font:600 14px var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.svc{display:inline-flex;gap:8px;align-items:baseline;text-align:left;border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:7px 11px;border-radius:8px;font:500 14px var(--body);cursor:pointer;margin:0 6px 6px 0}
+.svc:hover{border-color:var(--accent)}
+.svc em{font-style:normal;color:var(--accent);font-weight:600}
+.svc i{font-style:normal;color:var(--muted);font-size:12px}
+</style>
+<div id="ovRoot"></div>
+<div id="toastRoot" aria-live="polite"></div>
+
+<style>
+/* Documento do orçamento (papel branco, também usado na impressão) */
+.paper{background:#fff;color:#16181c;border-radius:6px;padding:28px 30px;font:400 13px/1.45 var(--body)}
+.paper .hd{display:flex;justify-content:space-between;gap:16px;border-bottom:3px solid #16181c;padding-bottom:12px}
+.paper .lj b{font:700 26px/1 var(--display);letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.paper .lj svg{width:22px;height:22px}
+.paper .lj div{color:#555;font-size:12px}
+.paper .nm{text-align:right}
+.paper .nm b{font:700 22px/1 var(--display);letter-spacing:.1em}
+.paper .nm div{font-size:12px;color:#444}
+.paper .bk{margin-top:14px}
+.paper .bk h5{margin:0 0 4px;font:600 12px var(--display);letter-spacing:.14em;text-transform:uppercase;color:#777}
+.paper .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.paper table{width:100%;border-collapse:collapse;margin-top:4px}
+.paper th{font:600 11px var(--display);letter-spacing:.12em;text-transform:uppercase;color:#777;text-align:left;border-bottom:1px solid #bbb;padding:5px 6px}
+.paper td{padding:6px;border-bottom:1px solid #e3e3e3;vertical-align:top}
+.paper .r{text-align:right;white-space:nowrap}
+.paper .tt{margin-top:12px;margin-left:auto;width:260px}
+.paper .tt div{display:flex;justify-content:space-between;padding:2px 0}
+.paper .tt .g{border-top:2px solid #16181c;margin-top:4px;padding-top:6px;font:700 22px var(--display)}
+.paper .cond{white-space:pre-line;font-size:11.5px;color:#444}
+.paper .ass{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:34px}
+.paper .ass div{border-top:1px solid #16181c;padding-top:4px;font-size:11.5px;color:#444;text-align:center}
+.paper .chk{display:flex;flex-wrap:wrap;gap:4px 14px;color:#333}
+@media (max-width:640px){.paper{padding:16px}.paper .two{grid-template-columns:1fr}.paper .hd{flex-direction:column}.paper .nm{text-align:left}.paper .tt{width:100%}}
+@media print{
+ body{background:#fff}
+ body *{visibility:hidden}
+ #pvDoc,#pvDoc *{visibility:visible}
+ #pvDoc{position:absolute;left:0;top:0;width:100%;padding:0}
+ .ov{position:static;background:none;padding:0}
+}
+</style>
+
+<script>
+(function(){
+'use strict';
+
+/* ================= utilitários ================= */
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var uid=function(){return Math.random().toString(36).slice(2,8)+Date.now().toString(36).slice(-4)};
+var p2=function(n){return String(n).padStart(2,'0')};
+var brl=function(c){return ((c||0)/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})};
+var moneyIn=function(c){return c?(c/100).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}):''};
+function parseMoney(v){
+  if(typeof v==='number')return Math.round(v*100);
+  var s=String(v||'').replace(/[^\d,.\-]/g,'');
+  if(!s)return 0;
+  if(s.indexOf(',')>-1){s=s.replace(/\./g,'').replace(',','.')}
+  else if(/\.\d{3}$/.test(s)){s=s.replace(/\./g,'')}
+  var n=parseFloat(s);
+  return isFinite(n)?Math.round(n*100):0;
+}
+var hoje=function(){var d=new Date();return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())};
+function addDias(iso,n){
+  if(!iso)return '';
+  var a=iso.split('-').map(Number);var d=new Date(a[0],a[1]-1,a[2]);d.setDate(d.getDate()+(n||0));
+  return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate());
+}
+var dataBR=function(iso){return iso?iso.split('-').reverse().join('/'):''};
+var clone=function(o){return JSON.parse(JSON.stringify(o))};
+function getPath(o,p){return p.split('.').reduce(function(a,k){return a==null?a:a[k]},o)}
+function setPath(o,p,v){var k=p.split('.');var t=o;for(var i=0;i<k.length-1;i++)t=t[k[i]];t[k[k.length-1]]=v}
+
+/* ================= armazenamento (com reserva em memória) ================= */
+var store={mem:{},ok:true,
+  get:function(k,def){try{var v=localStorage.getItem(k);if(v!==null)return JSON.parse(v)}catch(e){this.ok=false}return k in this.mem?this.mem[k]:def},
+  set:function(k,v){this.mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){this.ok=false}return this.ok}
+};
+
+/* ================= catálogos ================= */
+var SEL=function(k,l,o,fmt,skip){return {k:k,l:l,o:o,fmt:fmt,skip:skip||[]}};
+var TXT=function(k,l,ph){return {k:k,l:l,ph:ph,skip:[]}};
+var TIPOS={
+  guitarra:{l:'Guitarra',inst:true,serie:true,cor:true,f:[
+    SEL('cordas','Cordas',['6','7','8'],function(v){return v+' cordas'}),
+    SEL('captacao','Captação',['SSS','HSS','HH','HSH','SS','P-90','Humbucker único','Outra']),
+    SEL('ponte','Ponte',['Fixa (hardtail)','Tremolo sincronizado','Floyd Rose','Bigsby','Tune-o-matic','Outra']),
+    SEL('lado','Lateralidade',['Destro','Canhoto'],null,['Destro']),
+    SEL('acomp','Acompanha',['Nada','Gig bag','Case rígido'],function(v){return 'com '+v.toLowerCase()},['Nada'])]},
+  baixo:{l:'Baixo',inst:true,serie:true,cor:true,f:[
+    SEL('cordas','Cordas',['4','5','6'],function(v){return v+' cordas'}),
+    SEL('captacao','Captação',['J (Jazz Bass)','P (Precision)','PJ','MM (Music Man)','Humbucker','Outra']),
+    SEL('sistema','Eletrônica',['Passiva','Ativa']),
+    SEL('escala','Escala',['Curta (30")','Média (32")','Longa (34")']),
+    SEL('lado','Lateralidade',['Destro','Canhoto'],null,['Destro']),
+    SEL('acomp','Acompanha',['Nada','Gig bag','Case rígido'],function(v){return 'com '+v.toLowerCase()},['Nada'])]},
+  violao:{l:'Violão',inst:true,serie:true,cor:true,f:[
+    SEL('cordas','Cordas',['Aço','Nylon'],function(v){return 'cordas de '+v.toLowerCase()}),
+    SEL('formato','Formato',['Clássico','Folk','Dreadnought','Jumbo','Auditorium','12 cordas','Outro']),
+    SEL('eletro','Captação',['Sem captação','Eletroacústico'],null,['Sem captação']),
+    SEL('lado','Lateralidade',['Destro','Canhoto'],null,['Destro']),
+    SEL('acomp','Acompanha',['Nada','Capa / bag','Case rígido'],function(v){return 'com '+v.toLowerCase()},['Nada'])]},
+  amplificador:{l:'Amplificador',inst:true,serie:true,cor:false,f:[
+    SEL('para','Para',['Guitarra','Baixo','Violão','Teclado / voz']),
+    SEL('tec','Tecnologia',['Válvulas','Transistor','Híbrido','Modeling / digital']),
+    SEL('formato','Formato',['Combo','Cabeçote','Caixa']),
+    TXT('pot','Potência (W)','Ex.: 50'),
+    SEL('tensao','Tensão',['110 V','220 V','Bivolt'])]},
+  pedal:{l:'Pedal / efeito',inst:true,serie:true,cor:false,f:[
+    SEL('categoria','Tipo de efeito',['Overdrive / distorção','Fuzz','Delay','Reverb','Modulação (chorus, flanger, phaser)','Wah / volume','Compressor','Afinador','Multi-efeitos / pedaleira','Fonte / power supply','Loop / switcher','Outro'])]},
+  acessorio:{l:'Acessório',inst:false,serie:false,cor:false,f:[
+    SEL('categoria','Categoria',['Cordas','Captador','Palhetas','Correia','Cabo / plugue','Afinador / metrônomo','Capotraste','Tarraxas','Ponte / selas','Potenciômetro / eletrônica','Case / gig bag','Suporte / estante','Limpeza e cuidados','Outro']),
+    SEL('compat','Compatível com',['Guitarra','Baixo','Violão','Universal']),
+    TXT('spec','Especificação','Ex.: .010–.046, 6 cordas')]}
+};
+var MARCAS={
+  guitarra:['Fender','Squier','Gibson','Epiphone','Ibanez','PRS','Jackson','ESP / LTD','Schecter','Yamaha','Cort','Tagima','Strinberg','Washburn','Gretsch'],
+  baixo:['Fender','Squier','Music Man','Ibanez','Yamaha','Warwick','Sire','Spector','Epiphone','Cort','Tagima'],
+  violao:['Taylor','Martin','Takamine','Yamaha','Fender','Epiphone','Tagima','Giannini','Di Giorgio','Rozini','Seizi'],
+  amplificador:['Marshall','Fender','Vox','Orange','Mesa/Boogie','Peavey','Line 6','Boss','Roland','Blackstar','Laney','Hughes & Kettner','Meteoro','Borne'],
+  pedal:['Boss','MXR','Ibanez','Electro-Harmonix','TC Electronic','Strymon','Line 6','Zoom','DigiTech','Mooer','Behringer'],
+  acessorio:["D'Addario",'Ernie Ball','Elixir','Rotosound','Santo Angelo','Seymour Duncan','DiMarzio','EMG','Fishman','Dunlop','Fender','Gibson','Planet Waves'],
+  outro:[]
+};
+var EQ_TIPOS=[['guitarra','Guitarra'],['baixo','Baixo'],['violao','Violão'],['amplificador','Amplificador'],['pedal','Pedal / efeito'],['outro','Outro']];
+var EQ_CODE={guitarra:'g',baixo:'b',violao:'v',amplificador:'a',pedal:'p',outro:'o'};
+var CHECK_INST=['Riscos e marcas de uso','Trinca ou fenda','Ferragens oxidadas','Peças faltando (knobs, tampas)','Cordas antigas','Acompanha case ou bag','Não liga / sem som'];
+var CHECK_ELE=['Riscos e marcas de uso','Botões ou knobs faltando','Sujeira ou oxidação','Cheiro de queimado','Acompanha cabo de força ou fonte','Não liga','Ruído ou chiado','Sem som'];
+
+/* Tabela de Preços Luthieria da loja, vigente a partir de 01/06/2026.
+   [id, categoria, nome, preço (R$), aplica-se (g b v a p o), observação, prefixar categoria na descrição] */
+var TABELA_VIGENCIA='01/06/2026';
+var SERV_MIN=9000;
+var SETUP_C='Setup completo (com nivelamento de trastes)';
+var SETUP_B='Setup básico (sem nivelamento de trastes)';
+var OBS_BLIND='valor pode variar conforme o escudo e a cavidade, frontal ou traseira';
+var SERV=[
+ ['lt-sc1',SETUP_C,'Guitarra ponte fixa ou baixo 4/5 cordas',450,'gb','',1],
+ ['lt-sc2',SETUP_C,'Guitarra Floyd Rose ou baixo 6 cordas',500,'gb','',1],
+ ['lt-sc3',SETUP_C,'Violão de aço ou nylon',350,'v','',1],
+ ['lt-sb1',SETUP_B,'Guitarra ponte fixa ou baixo 4/5 cordas',350,'gb','',1],
+ ['lt-sb2',SETUP_B,'Guitarra Floyd Rose ou baixo 6 cordas',400,'gb','',1],
+ ['lt-sb3',SETUP_B,'Violão de aço ou nylon',250,'v','',1],
+ ['lt-tc','Troca de cordas','Troca de cordas e limpeza',120,'gbv'],
+ ['lt-el1','Elétrica','Elétrica completa',490,'gbv'],
+ ['lt-el2','Elétrica','Blindagem com fita de cobre, cavidade elétrica grande',400,'gbv',OBS_BLIND],
+ ['lt-el3','Elétrica','Blindagem com fita de cobre, cavidade elétrica pequena',300,'gbv',OBS_BLIND],
+ ['lt-el4','Elétrica','Troca de componente (chave, jack ou potenciômetro)',100,'gbv'],
+ ['lt-el5','Elétrica','Instalação de captadores',350,'gbv'],
+ ['lt-mn','Geral','Serviço mínimo',90,'gbvapo']
+].map(function(r){return {id:r[0],cat:r[1],nome:r[2],preco:r[3]*100,dias:0,apl:r[4],obs:r[5]||'',pref:!!r[6]}});
+function descServ(s){return (s.pref?s.cat+' — ':'')+s.nome+(s.obs?' ('+s.obs+')':'')}
+
+var COND_PADRAO=
+'• Orçamento válido pelo prazo indicado; após esse prazo os valores podem ser revistos.\n'+
+'• Serviços: o prazo é uma estimativa. Se durante o reparo surgir algum problema adicional, o cliente é consultado antes de qualquer cobrança extra.\n'+
+'• Produtos: o item é reservado mediante sinal e depende de disponibilidade em estoque.\n'+
+'• Instrumentos não retirados até 90 dias após o aviso de conclusão podem estar sujeitos a taxa de armazenagem.';
+var CFG0={nome:'High Voltage',sub:'Custom Shop · Luthieria',tel:'',email:'',end:'',doc:'@highvoltagecustomshop',validade:7,garantia:90,parcMax:10,avista:5,condicoes:COND_PADRAO};
+
+/* ================= estado ================= */
+var cfg=Object.assign({},CFG0,store.get('hv.loja',{}));
+var precos=store.get('hv.precos',{});
+var orc=novoOrc();
+var bp=novoBp('guitarra');
+var dirty=false;
+
+function novoOrc(){
+  return {id:uid(),numero:'',data:hoje(),validade:cfg.validade,atendente:store.get('hv.atendente',''),status:'rascunho',
+    cliente:{nome:'',tel:'',email:'',doc:''},produto:false,servico:false,itens:[],
+    eq:{tipo:'guitarra',marca:'',marcaOutra:'',modelo:'',cor:'',serie:'',recebimento:[],problema:'',prazo:'',prazoManual:false,garantia:cfg.garantia},
+    desc:{modo:'pct',pct:0,rs:0},pag:{forma:'pix',parcelas:1,entrada:0},obs:'',condicoes:cfg.condicoes,criado:Date.now(),atualizado:Date.now()};
+}
+function novoBp(tipo){return {tipo:tipo,vals:{condicao:'Novo'}}}
+function precoDe(s){return precos[s.id]!=null?precos[s.id]:s.preco}
+
+/* ================= cálculos ================= */
+function subItem(it){return Math.round((Number(it.qtd)||0)*(Number(it.valor)||0))}
+function somaKind(o,k){return o.itens.filter(function(i){return i.kind===k}).reduce(function(a,i){return a+subItem(i)},0)}
+function distribuir(total,n){
+  if(n<=0)return [];
+  var base=Math.floor(total/n),out=[];
+  for(var i=0;i<n;i++)out.push(base);
+  out[n-1]=total-base*(n-1);
+  return out;
+}
+function calc(o){
+  var sp=somaKind(o,'produto'),ss=somaKind(o,'servico'),bruto=sp+ss,d=0;
+  if(o.desc.modo==='pct'){var p=Math.min(100,Math.max(0,Number(o.desc.pct)||0));d=Math.round(bruto*p/100)}
+  else{d=Math.min(bruto,Math.max(0,o.desc.rs||0))}
+  var total=bruto-d;
+  var entrada=Math.min(total,Math.max(0,o.pag.entrada||0));
+  var saldo=total-entrada;
+  var n=o.pag.forma==='credito'?Math.max(1,Number(o.pag.parcelas)||1):1;
+  return {sp:sp,ss:ss,bruto:bruto,desc:d,total:total,entrada:entrada,saldo:saldo,n:n,parcelas:distribuir(saldo,n)};
+}
+
+/* ================= descrição do produto ================= */
+function marcaDe(v){return v.marca==='Outra'?(v.marcaOutra||''):(v.marca||'')}
+function descProduto(tipo,v){
+  var T=TIPOS[tipo],head=[],det=[];
+  var cat=T.f.filter(function(f){return f.k==='categoria'})[0];
+  head.push(cat&&v.categoria?v.categoria:T.l);
+  if(marcaDe(v))head.push(marcaDe(v));
+  if(v.modelo)head.push(v.modelo);
+  T.f.forEach(function(f){
+    if(f.k==='categoria')return;
+    var x=v[f.k];if(!x||f.skip.indexOf(x)>-1)return;
+    if(f.k==='pot')x=x+' W';
+    det.push(f.fmt?f.fmt(x):x);
+  });
+  if(v.cor)det.push(v.cor);
+  if(v.condicao&&v.condicao!=='Novo')det.push(v.condicao.toLowerCase());
+  if(v.serie)det.push('nº série '+v.serie);
+  return head.join(' ')+(det.length?' — '+det.join(' · '):'');
+}
+
+/* ================= avisos ================= */
+function toast(msg,err){
+  var el=document.createElement('div');el.className='toast'+(err?' err':'');el.textContent=msg;
+  $('#toastRoot').appendChild(el);setTimeout(function(){el.remove()},err?4200:2600);
+}
+
+/* ================= diálogos ================= */
+function openDlg(title,body,buttons,big){
+  var ov=document.createElement('div');ov.className='ov';
+  ov.innerHTML='<div class="dlg'+(big?' big':'')+'" role="dialog" aria-modal="true" aria-label="'+esc(title)+'">'+(title?'<h3>'+esc(title)+'</h3>':'')+'<div class="dbody">'+body+'</div><div class="acts2"></div></div>';
+  var acts=$('.acts2',ov);
+  (buttons||[{t:'Fechar'}]).forEach(function(b){
+    var bt=document.createElement('button');bt.type='button';bt.className='btn'+(b.cls?' '+b.cls:'');bt.textContent=b.t;
+    bt.addEventListener('click',function(){var keep=b.fn?b.fn(ov):null;if(keep!==false)ov.remove()});
+    acts.appendChild(bt);
+  });
+  ov.addEventListener('mousedown',function(e){if(e.target===ov&&!big)ov.remove()});
+  $('#ovRoot').appendChild(ov);
+  var first=$('input,select,textarea',ov);if(first&&!big)first.focus();
+  return ov;
+}
+function askConfirm(msg,yes,label){
+  openDlg('Confirmar','<p style="margin:0">'+esc(msg)+'</p>',[{t:'Cancelar'},{t:label||'Confirmar',cls:'pri',fn:function(){yes()}}]);
+}
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){var o=$$('.ov');if(o.length)o[o.length-1].remove()}
+});
+
+/* ================= montagem de partes dinâmicas ================= */
+function chip(label,pressed,attrs){return '<button type="button" class="chip" aria-pressed="'+(pressed?'true':'false')+'" '+attrs+'>'+esc(label)+'</button>'}
+function selectHtml(id,opts,val,bindAttr){
+  return '<select '+bindAttr+'><option value="">Selecione</option>'+opts.map(function(o){return '<option'+(o===val?' selected':'')+'>'+esc(o)+'</option>'}).join('')+'</select>';
+}
+
+function renderBpTipos(){
+  $('#bpTipos').innerHTML=Object.keys(TIPOS).map(function(k){return chip(TIPOS[k].l,bp.tipo===k,'data-act="bp-tipo" data-tipo="'+k+'"')}).join('');
+}
+function renderBpCampos(){
+  var T=TIPOS[bp.tipo],v=bp.vals,h='';
+  var marcas=(MARCAS[bp.tipo]||[]).concat(['Outra']);
+  h+='<label class="f">Marca'+selectHtml('',marcas,v.marca,'data-bp="marca"')+'</label>';
+  h+='<label class="f" id="bpMarcaOutraWrap"'+(v.marca==='Outra'?'':' hidden')+'>Qual marca?<input type="text" data-bp="marcaOutra" value="'+esc(v.marcaOutra||'')+'"></label>';
+  h+='<label class="f">Modelo<input type="text" data-bp="modelo" value="'+esc(v.modelo||'')+'" placeholder="'+(bp.tipo==='acessorio'?'Opcional':'Ex.: Stratocaster, JCM800')+'"></label>';
+  T.f.forEach(function(f){
+    if(f.o)h+='<label class="f">'+esc(f.l)+selectHtml('',f.o,v[f.k],'data-bp="'+f.k+'"')+'</label>';
+    else h+='<label class="f">'+esc(f.l)+'<input type="text" data-bp="'+f.k+'" value="'+esc(v[f.k]||'')+'" placeholder="'+esc(f.ph||'')+'"></label>';
+  });
+  if(T.cor)h+='<label class="f">Cor / acabamento<input type="text" data-bp="cor" value="'+esc(v.cor||'')+'" placeholder="Ex.: Sunburst"></label>';
+  h+='<label class="f">Condição<select data-bp="condicao">'+['Novo','Seminovo','Usado'].map(function(o){return '<option'+(o===v.condicao?' selected':'')+'>'+o+'</option>'}).join('')+'</select></label>';
+  if(T.serie)h+='<label class="f">Nº de série<input type="text" data-bp="serie" value="'+esc(v.serie||'')+'" placeholder="opcional"></label>';
+  $('#bpCampos').innerHTML=h;
+}
+
+function itemRow(it){
+  return '<div class="ir" data-id="'+it.id+'">'+
+    '<input type="text" data-item="'+it.id+'" data-f="desc" value="'+esc(it.desc)+'" aria-label="Descrição" placeholder="Descrição">'+
+    '<input type="number" min="1" step="1" data-item="'+it.id+'" data-f="qtd" value="'+esc(it.qtd)+'" aria-label="Quantidade">'+
+    '<input type="text" inputmode="decimal" data-item="'+it.id+'" data-f="valor" data-money value="'+moneyIn(it.valor)+'" aria-label="Valor unitário" placeholder="0,00">'+
+    '<span class="sub-t" data-sub="'+it.id+'">'+brl(subItem(it))+'</span>'+
+    '<button type="button" class="x" data-act="rm" data-id="'+it.id+'" aria-label="Remover item" title="Remover">×</button></div>';
+}
+function renderItens(kind){
+  var box=kind==='produto'?$('#itensProduto'):$('#itensServico');
+  var its=orc.itens.filter(function(i){return i.kind===kind});
+  if(!its.length){
+    box.innerHTML='<div class="empty">'+(kind==='produto'?'Nenhum produto ainda. Escolha o tipo, preencha e clique em Adicionar ao orçamento.':'Nenhum serviço ainda. Toque em um serviço da lista acima.')+'</div>';
+    return;
+  }
+  box.innerHTML='<div class="ih"><span>Descrição</span><span>Qtd</span><span>Valor unit.</span><span style="text-align:right">Subtotal</span><span></span></div>'+
+    its.map(itemRow).join('')+
+    '<div class="tot-line"><span>Total de '+(kind==='produto'?'produtos':'serviços')+'</span><span>'+brl(somaKind(orc,kind))+'</span></div>';
+}
+function renderEqTipos(){
+  $('#eqTipos').innerHTML=EQ_TIPOS.map(function(t){return chip(t[1],orc.eq.tipo===t[0],'data-act="eq-tipo" data-tipo="'+t[0]+'"')}).join('');
+}
+function renderEqMarcas(){
+  var t=orc.eq.tipo,marcas=(MARCAS[t]||[]).concat(['Outra']);
+  var sel=$('#eqMarca');
+  sel.innerHTML='<option value="">Selecione</option>'+marcas.map(function(m){return '<option'+(m===orc.eq.marca?' selected':'')+'>'+esc(m)+'</option>'}).join('');
+  $('#eqMarcaOutraWrap').hidden=orc.eq.marca!=='Outra';
+}
+function renderEqCheck(){
+  var lista=(orc.eq.tipo==='amplificador'||orc.eq.tipo==='pedal')?CHECK_ELE:CHECK_INST;
+  $('#eqCheck').innerHTML=lista.map(function(c){
+    var on=orc.eq.recebimento.indexOf(c)>-1;
+    return '<label class="chip"><input type="checkbox" data-act="rec" value="'+esc(c)+'"'+(on?' checked':'')+'>'+esc(c)+'</label>';
+  }).join('');
+}
+function renderSvcPicker(){
+  var q=($('#svcSearch').value||'').trim().toLowerCase();
+  var code=EQ_CODE[orc.eq.tipo];
+  var lista=SERV.filter(function(s){return q?(descServ(s).toLowerCase().indexOf(q)>-1):s.apl.indexOf(code)>-1});
+  var nomeTipo=(EQ_TIPOS.filter(function(t){return t[0]===orc.eq.tipo})[0]||[])[1]||'';
+  $('#svcFor').textContent=q?'(resultado da busca em todos os tipos)':'(sugeridos para '+nomeTipo.toLowerCase()+')';
+  if(!lista.length){$('#svcPicker').innerHTML='<div class="empty">Nenhum serviço encontrado. Use Serviço avulso para digitar o seu.</div>';return}
+  var cats=[];lista.forEach(function(s){if(cats.indexOf(s.cat)<0)cats.push(s.cat)});
+  $('#svcPicker').innerHTML=cats.map(function(c){
+    return '<div class="svcgrp"><h4>'+esc(c)+'</h4>'+lista.filter(function(s){return s.cat===c}).map(function(s){
+      return '<button type="button" class="svc" data-act="svc" data-id="'+s.id+'"'+(s.obs?' title="'+esc(s.obs)+'"':'')+'>'+esc(s.nome)+' <em>'+brl(precoDe(s))+'</em>'+(s.obs?' <i>*</i>':'')+'</button>';
+    }).join('')+'</div>';
+  }).join('');
+}
+
+function renderSummary(){
+  var c=calc(orc);
+  $('#sProd').textContent=brl(c.sp);$('#sServ').textContent=brl(c.ss);$('#sBruto').textContent=brl(c.bruto);
+  $('#sDesc').textContent=c.desc?'− '+brl(c.desc):brl(0);
+  $('#sTotal').textContent=brl(c.total);$('#mTotal').textContent=brl(c.total);
+  $('#sEntrada').textContent=brl(c.entrada);$('#sSaldo').textContent=brl(c.saldo);
+  $('#pParcWrap').hidden=orc.pag.forma!=='credito';
+  var txt='';
+  if(c.saldo>0){
+    if(orc.pag.forma==='credito'){
+      var a=c.parcelas[0],b=c.parcelas[c.n-1];
+      txt='<b>'+c.n+'x</b> de <b>'+brl(a)+'</b> sem juros'+(a!==b?' (última de '+brl(b)+')':'');
+    }else if(orc.pag.forma==='pix'||orc.pag.forma==='dinheiro'||orc.pag.forma==='debito'){txt='Saldo de <b>'+brl(c.saldo)+'</b> à vista'}
+    else txt='Forma de pagamento a combinar'
+  }
+  $('#sParc').innerHTML=txt;
+  var baixo=c.ss>0&&c.ss<SERV_MIN;
+  $('#minHint').hidden=!baixo;
+  if(baixo)$('#minHint').textContent='Os serviços somam menos que o serviço mínimo da loja ('+brl(SERV_MIN)+'). Adicione o item Serviço mínimo ou ajuste o valor.';
+  $('#sValid').textContent=orc.data?'Válido até '+dataBR(addDias(orc.data,Number(orc.validade)||0))+'.':'';
+  $('#dPct').hidden=orc.desc.modo!=='pct';$('#dRs').hidden=orc.desc.modo!=='rs';
+  $$('[data-act="dmodo"]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===orc.desc.modo?'true':'false')});
+  $('#btnAvista').textContent='À vista ('+cfg.avista+'%)';
+  $('#numInfo').textContent=orc.numero?'Nº '+orc.numero:'o número é gerado ao salvar';
+}
+function renderParcSelect(){
+  var n=Math.max(1,Number(cfg.parcMax)||1),h='';
+  for(var i=1;i<=n;i++)h+='<option value="'+i+'">'+i+'x</option>';
+  $('#pParc').innerHTML=h;
+}
+function renderKinds(){
+  $('#kProduto').checked=orc.produto;$('#kServico').checked=orc.servico;
+  $('#secProduto').hidden=!orc.produto;$('#secServico').hidden=!orc.servico;
+}
+function fillForm(){
+  $$('[data-bind]').forEach(function(el){
+    var v=getPath(orc,el.dataset.bind);
+    if(el.dataset.t==='money')el.value=moneyIn(v);
+    else el.value=v==null?'':v;
+  });
+  renderKinds();renderEqTipos();renderEqMarcas();renderEqCheck();renderSvcPicker();
+  renderItens('produto');renderItens('servico');renderSummary();
+}
+function renderTudo(){
+  $('#brandNome').textContent=cfg.nome||'High Voltage';
+  renderBpTipos();renderBpCampos();renderParcSelect();fillForm();
+}
+
+/* ================= ações sobre os itens ================= */
+function addItem(kind,desc,qtd,valor,extra){
+  var it=Object.assign({id:uid(),kind:kind,desc:desc,qtd:qtd,valor:valor},extra||{});
+  orc.itens.push(it);dirty=true;return it;
+}
+function sugerirPrazo(){
+  if(orc.eq.prazoManual)return;
+  var m=0;orc.itens.forEach(function(i){if(i.sid){var s=SERV.filter(function(x){return x.id===i.sid})[0];if(s&&s.dias>m)m=s.dias}});
+  if(m){orc.eq.prazo=m;$('#eqPrazo').value=m}
+}
+function refreshKind(kind){renderItens(kind);renderSummary()}
+
+/* ================= salvar / abrir ================= */
+function validar(){
+  if(!orc.cliente.nome.trim())return 'Informe o nome do cliente.';
+  if(!orc.produto&&!orc.servico)return 'Marque se o orçamento é de produto, serviço ou os dois.';
+  var its=orc.itens.filter(function(i){return (i.kind==='produto'&&orc.produto)||(i.kind==='servico'&&orc.servico)});
+  if(!its.length)return 'Adicione ao menos um item ao orçamento.';
+  if(its.some(function(i){return !String(i.desc).trim()}))return 'Há item sem descrição.';
+  if(orc.servico&&!(orc.eq.marca||orc.eq.modelo))return 'Informe a marca ou o modelo do equipamento que entra para serviço.';
+  return '';
+}
+function lerLista(){return store.get('hv.orcs',[])}
+function salvar(silencioso){
+  var err=validar();
+  if(err){toast(err,true);return false}
+  if(!orc.numero){
+    var seq=(store.get('hv.seq',0)||0)+1;store.set('hv.seq',seq);
+    orc.numero='HV-'+new Date().getFullYear()+'-'+String(seq).padStart(4,'0');
+  }
+  orc.atualizado=Date.now();
+  var l=lerLista(),i=l.findIndex(function(x){return x.id===orc.id});
+  if(i>-1)l[i]=clone(orc);else l.unshift(clone(orc));
+  store.set('hv.orcs',l);dirty=false;
+  renderSummary();atualizarContador();
+  if(!store.ok)$('#noStore').hidden=false;
+  if(!silencioso)toast('Orçamento '+orc.numero+' salvo');
+  return true;
+}
+function atualizarContador(){var n=lerLista().length;$('#cntSalvos').textContent=n?'('+n+')':''}
+function abrir(o){orc=clone(o);dirty=false;mostrar('novo');renderTudo();window.scrollTo(0,0)}
+function novo(){
+  var go=function(){orc=novoOrc();bp=novoBp(bp.tipo);dirty=false;$('#svcSearch').value='';renderTudo()};
+  if(dirty)askConfirm('Há alterações não salvas. Começar um orçamento novo mesmo assim?',go,'Descartar e começar');else go();
+}
+function mostrar(v){
+  $('#view-novo').hidden=v!=='novo';$('#view-lista').hidden=v!=='lista';
+  $('#tabNovo').setAttribute('aria-selected',v==='novo');$('#tabLista').setAttribute('aria-selected',v==='lista');
+  if(v==='lista')renderLista();
+}
+
+/* ================= lista ================= */
+var STATUS={rascunho:'Rascunho',enviado:'Enviado',aprovado:'Aprovado',reprovado:'Reprovado',concluido:'Concluído'};
+function renderLista(){
+  var q=($('#lBusca').value||'').toLowerCase(),st=$('#lStatus').value;
+  var l=lerLista().filter(function(o){
+    return (!st||o.status===st)&&(!q||(o.cliente.nome+' '+o.numero).toLowerCase().indexOf(q)>-1);
+  }).sort(function(a,b){return b.atualizado-a.atualizado});
+  if(!l.length){$('#lBody').innerHTML='<tr><td colspan="7" style="text-align:center;color:var(--muted);padding:28px">Nenhum orçamento salvo ainda.</td></tr>';return}
+  $('#lBody').innerHTML=l.map(function(o){
+    var t=calc(o).total;
+    var tipo=(o.produto?'<span class="tag">Produto</span>':'')+(o.servico?'<span class="tag">Serviço</span>':'');
+    return '<tr><td><b>'+esc(o.numero)+'</b></td><td>'+dataBR(o.data)+'</td><td>'+esc(o.cliente.nome)+'</td><td>'+tipo+'</td><td class="r"><b>'+brl(t)+'</b></td>'+
+      '<td><select data-lst="'+o.id+'" class="st-'+o.status+'" aria-label="Situação">'+Object.keys(STATUS).map(function(k){return '<option value="'+k+'"'+(k===o.status?' selected':'')+'>'+STATUS[k]+'</option>'}).join('')+'</select></td>'+
+      '<td><div class="acts"><button class="btn sm" data-act="abrir" data-id="'+o.id+'">Abrir</button><button class="btn sm" data-act="dup" data-id="'+o.id+'">Duplicar</button><button class="btn sm danger" data-act="del" data-id="'+o.id+'">Excluir</button></div></td></tr>';
+  }).join('');
+}
+
+/* ================= documento / texto ================= */
+function nomeEq(o){
+  var e=o.eq,m=e.marca==='Outra'?e.marcaOutra:e.marca;
+  var t=(EQ_TIPOS.filter(function(x){return x[0]===e.tipo})[0]||[])[1]||'';
+  return [t,m,e.modelo].filter(Boolean).join(' ')+(e.cor?' · '+e.cor:'')+(e.serie?' · nº série '+e.serie:'');
+}
+function itensDe(o,k){return o.itens.filter(function(i){return i.kind===k&&String(i.desc).trim()})}
+function tabela(its,titulo){
+  if(!its.length)return '';
+  return '<div class="bk"><h5>'+titulo+'</h5><table><thead><tr><th>Descrição</th><th class="r">Qtd</th><th class="r">Unitário</th><th class="r">Subtotal</th></tr></thead><tbody>'+
+    its.map(function(i){return '<tr><td>'+esc(i.desc)+'</td><td class="r">'+esc(i.qtd)+'</td><td class="r">'+brl(i.valor)+'</td><td class="r">'+brl(subItem(i))+'</td></tr>'}).join('')+'</tbody></table></div>';
+}
+var FORMA={pix:'PIX',dinheiro:'Dinheiro',debito:'Cartão de débito',credito:'Cartão de crédito',combinar:'A combinar'};
+function pagTexto(o,c){
+  var s=FORMA[o.pag.forma]||'';
+  if(o.pag.forma==='credito')s+=' em '+c.n+'x'+(c.saldo>0?' de '+brl(c.parcelas[0]):'')+' sem juros';
+  if(c.entrada>0)s='Entrada de '+brl(c.entrada)+' + saldo de '+brl(c.saldo)+' ('+s+')';
+  return s;
+}
+function buildDoc(o){
+  var c=calc(o),L=cfg;
+  var h='<div class="paper" id="pvDoc">';
+  h+='<div class="hd"><div class="lj"><b><svg viewBox="0 0 32 32"><path d="M18.5 2 6 18h8l-2 12 14-18h-8.5z" fill="#16181c"/></svg>'+esc(L.nome)+'</b><div>'+esc(L.sub)+'</div>'+
+     [L.tel,L.email,L.end,L.doc].filter(Boolean).map(function(x){return '<div>'+esc(x)+'</div>'}).join('')+'</div>'+
+     '<div class="nm"><b>ORÇAMENTO</b><div>Nº <b style="font:600 13px var(--body);letter-spacing:0">'+esc(o.numero||'(rascunho)')+'</b></div><div>Data: '+dataBR(o.data)+'</div><div>Válido até: '+dataBR(addDias(o.data,Number(o.validade)||0))+'</div>'+(o.atendente?'<div>Atendimento: '+esc(o.atendente)+'</div>':'')+'</div></div>';
+  h+='<div class="bk"><h5>Cliente</h5><div><b>'+esc(o.cliente.nome)+'</b></div>'+[o.cliente.tel,o.cliente.email,o.cliente.doc].filter(Boolean).map(function(x){return '<div>'+esc(x)+'</div>'}).join('')+'</div>';
+  if(o.servico){
+    h+='<div class="bk two"><div><h5>Equipamento recebido</h5><div><b>'+esc(nomeEq(o)||'—')+'</b></div>'+(o.eq.recebimento.length?'<div class="chk" style="margin-top:4px">'+o.eq.recebimento.map(function(x){return '<span>• '+esc(x)+'</span>'}).join('')+'</div>':'')+'</div>'+
+       '<div><h5>Problema relatado</h5><div>'+esc(o.eq.problema||'—')+'</div>'+
+       (o.eq.prazo!==''&&o.eq.prazo!=null?'<div style="margin-top:6px">Prazo estimado: <b>'+esc(o.eq.prazo)+' dia(s) útil(eis)</b></div>':'')+
+       (Number(o.eq.garantia)?'<div>Garantia do serviço: <b>'+esc(o.eq.garantia)+' dias</b></div>':'')+'</div></div>';
+  }
+  if(o.produto)h+=tabela(itensDe(o,'produto'),'Produtos');
+  if(o.servico)h+=tabela(itensDe(o,'servico'),'Serviços');
+  h+='<div class="tt">'+(c.desc?'<div><span>Subtotal</span><span>'+brl(c.bruto)+'</span></div><div><span>Desconto'+(o.desc.modo==='pct'?' ('+(Number(o.desc.pct)||0)+'%)':'')+'</span><span>− '+brl(c.desc)+'</span></div>':'')+
+     '<div class="g"><span>Total</span><span>'+brl(c.total)+'</span></div></div>';
+  h+='<div class="bk"><h5>Pagamento</h5><div>'+esc(pagTexto(o,c))+'</div></div>';
+  if(o.obs)h+='<div class="bk"><h5>Observações</h5><div style="white-space:pre-line">'+esc(o.obs)+'</div></div>';
+  if(o.condicoes)h+='<div class="bk"><h5>Condições</h5><div class="cond">'+esc(o.condicoes)+'</div></div>';
+  h+='<div class="ass"><div>Cliente (de acordo)</div><div>'+esc(L.nome)+'</div></div></div>';
+  return h;
+}
+function buildTexto(o){
+  var c=calc(o),t=[];
+  t.push('*'+cfg.nome+' — Orçamento '+(o.numero||'')+'*');
+  t.push('Olá, '+o.cliente.nome.split(' ')[0]+'! Segue o seu orçamento:');
+  if(o.servico&&nomeEq(o))t.push('','Equipamento: '+nomeEq(o));
+  function bloco(k,tit){var its=itensDe(o,k);if(!its.length)return;t.push('','*'+tit+'*');its.forEach(function(i){t.push('• '+i.desc+(Number(i.qtd)>1?' ('+i.qtd+'x)':'')+' — '+brl(subItem(i)))})}
+  if(o.produto)bloco('produto','Produtos');
+  if(o.servico)bloco('servico','Serviços');
+  t.push('');
+  if(c.desc)t.push('Desconto: − '+brl(c.desc));
+  t.push('*Total: '+brl(c.total)+'*');
+  t.push('Pagamento: '+pagTexto(o,c));
+  if(o.servico&&o.eq.prazo!==''&&o.eq.prazo!=null)t.push('Prazo estimado: '+o.eq.prazo+' dia(s) útil(eis)');
+  t.push('Válido até '+dataBR(addDias(o.data,Number(o.validade)||0))+'.');
+  return t.join('\n');
+}
+function waUrl(o){
+  var d=(o.cliente.tel||'').replace(/\D/g,'');
+  if(d&&d.length<=11)d='55'+d;
+  return 'https://wa.me/'+d+'?text='+encodeURIComponent(buildTexto(o));
+}
+function copiarTexto(txt,ok){
+  var fallback=function(){openDlg('Copie o texto','<textarea readonly style="min-height:260px" id="cpTxt">'+esc(txt)+'</textarea>',[{t:'Fechar'}]);var a=$('#cpTxt');if(a){a.focus();a.select()}};
+  try{navigator.clipboard.writeText(txt).then(function(){toast(ok||'Copiado')},fallback)}catch(e){fallback()}
+}
+
+/* ================= janelas: preview, loja, preços, backup ================= */
+function abrirPreview(){
+  if(!salvar(true))return;
+  var ov=openDlg('','<div id="pvWrap">'+buildDoc(orc)+'</div>',[
+    {t:'Fechar'},
+    {t:'Copiar texto',fn:function(){copiarTexto(buildTexto(orc));return false}},
+    {t:'Imprimir / PDF',cls:'pri',fn:function(){try{window.print()}catch(e){}toast('Se a janela de impressão não abrir, use Ctrl+P (Cmd+P no Mac).');return false}}
+  ],true);
+  $('.dlg',ov).style.background='transparent';$('.dlg',ov).style.border='0';$('.dlg',ov).style.padding='0';
+  $('.acts2',ov).style.background='var(--panel)';$('.acts2',ov).style.padding='10px';$('.acts2',ov).style.borderRadius='10px';
+}
+var ESTOQUE=null;
+var EST_TIPO={guitarras:'guitarra',amplificadores:'amplificador',pedais:'pedal',acessorios:'acessorio'};
+function carregarEstoque(){
+  if(ESTOQUE)return Promise.resolve(ESTOQUE);
+  return fetch('../../data/produtos.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()}).then(function(l){
+    ESTOQUE=l.filter(function(p){return (p.status||'ativo')==='ativo'}).sort(function(a,b){return String(a.nomeCompleto).localeCompare(String(b.nomeCompleto),'pt-BR')});return ESTOQUE});
+}
+function listaEstoque(q){
+  var t=String(q||'').toLowerCase().trim();
+  var ls=ESTOQUE.filter(function(p){return !t||(p.nomeCompleto+' '+p.marca+' '+p.categoria).toLowerCase().indexOf(t)>-1}).slice(0,60);
+  if(!ls.length)return '<div class="empty">Nenhuma peça encontrada.</div>';
+  return ls.map(function(p){
+    return '<button type="button" class="svc" data-act="est-add" data-slug="'+esc(p.slug)+'" style="width:100%;text-align:left;display:flex;gap:10px;align-items:center;margin:0 0 6px">'+
+      '<img src="../../img/mini/'+esc(p.fotos[0].m)+'" alt="" width="56" height="45" style="object-fit:cover;border-radius:6px;flex:none">'+
+      '<span style="flex:1">'+esc(p.nomeCompleto)+'</span><em>'+brl(Math.round(p.preco*100))+'</em></button>'}).join('');
+}
+function abrirEstoque(){
+  carregarEstoque().then(function(){
+    var ov=openDlg('Escolher do estoque','<input type="text" data-est-q placeholder="Buscar por marca ou modelo" style="width:100%;margin-bottom:10px"><div id="estLista">'+listaEstoque('')+'</div><p class="hint">Toque numa peça para adicionar ao orçamento. Pode adicionar várias.</p>',[{t:'Fechar',cls:'pri'}],true);
+  }).catch(function(){toast('Não consegui abrir o estoque do site. Abra esta página pelo endereço do site (não pelo arquivo salvo no computador).',true)});
+}
+document.addEventListener('input',function(e){if(e.target.matches&&e.target.matches('[data-est-q]')&&ESTOQUE){var b=document.getElementById('estLista');if(b)b.innerHTML=listaEstoque(e.target.value)}});
+function addDoEstoque(slug){
+  var p=(ESTOQUE||[]).filter(function(x){return x.slug===slug})[0];if(!p)return;
+  var ja=orc.itens.filter(function(i){return i.slug===slug})[0];
+  if(ja){ja.qtd=(Number(ja.qtd)||1)+1;dirty=true}else addItem('produto',p.nomeCompleto,1,Math.round(p.preco*100),{tipo:EST_TIPO[p.categoria]||'guitarra',slug:slug});
+  if(!orc.produto){orc.produto=true;renderKinds()}
+  refreshKind('produto');toast('Adicionado: '+p.nomeCompleto);
+}
+function abrirLoja(){
+  var f=function(k,l,t,extra){return '<label class="f">'+l+'<input type="'+(t||'text')+'" data-cfg="'+k+'" value="'+esc(cfg[k])+'" '+(extra||'')+'></label>'};
+  var body='<div class="row">'+f('nome','Nome da loja')+f('sub','Frase abaixo do nome')+f('tel','Telefone / WhatsApp')+f('email','E-mail')+f('end','Endereço')+f('doc','CNPJ ou Instagram')+
+    f('validade','Validade padrão (dias)','number','min="1"')+f('garantia','Garantia padrão de serviço (dias)','number','min="0"')+f('parcMax','Máximo de parcelas sem juros','number','min="1" max="24"')+f('avista','Desconto à vista (%)','number','min="0" max="50" step="0.5"')+'</div>'+
+    '<label class="f" style="margin-top:12px">Condições padrão<textarea data-cfg="condicoes" style="min-height:150px">'+esc(cfg.condicoes)+'</textarea></label>'+
+    '<p class="hint">Revise o texto das condições com quem cuida do jurídico da loja antes de usar com clientes.</p>';
+  openDlg('Dados da loja',body,[{t:'Cancelar'},{t:'Salvar',cls:'pri',fn:function(ov){
+    $$('[data-cfg]',ov).forEach(function(el){var k=el.dataset.cfg;cfg[k]=el.type==='number'?(Number(el.value)||0):el.value});
+    store.set('hv.loja',cfg);renderTudo();toast('Dados da loja salvos');
+  }}],true);
+}
+function abrirPrecos(){
+  var cats=[];SERV.forEach(function(s){if(cats.indexOf(s.cat)<0)cats.push(s.cat)});
+  var body='<p class="hint" style="margin:0 0 8px">Tabela de Preços Luthieria, vigente a partir de '+TABELA_VIGENCIA+'. Quando os preços mudarem, edite aqui: o valor vira o inicial ao adicionar o serviço (e ainda pode ser ajustado em cada orçamento).</p><div class="plist">'+
+    cats.map(function(c){return '<h4 class="sub" style="margin:10px 0 2px">'+esc(c)+'</h4>'+SERV.filter(function(s){return s.cat===c}).map(function(s){
+      return '<div class="prow"><span>'+esc(s.nome)+(s.obs?' <i style="color:var(--muted);font-style:normal;font-size:12px">(pode variar)</i>':'')+'</span><input type="text" inputmode="decimal" data-money data-preco="'+s.id+'" value="'+moneyIn(precoDe(s))+'" aria-label="Preço de '+esc(s.nome)+'"></div>';
+    }).join('')}).join('')+'</div>';
+  openDlg('Tabela de preços',body,[
+    {t:'Restaurar tabela de '+TABELA_VIGENCIA,cls:'danger',fn:function(){precos={};store.set('hv.precos',precos);renderSvcPicker();toast('Tabela de '+TABELA_VIGENCIA+' restaurada')}},
+    {t:'Cancelar'},
+    {t:'Salvar',cls:'pri',fn:function(ov){
+      $$('[data-preco]',ov).forEach(function(el){var s=SERV.filter(function(x){return x.id===el.dataset.preco})[0];var v=parseMoney(el.value);if(v!==s.preco)precos[s.id]=v;else delete precos[s.id]});
+      store.set('hv.precos',precos);renderSvcPicker();toast('Tabela de preços salva');
+    }}],true);
+}
+function abrirBackup(){
+  var json=JSON.stringify({versao:1,orcamentos:lerLista(),precos:precos,loja:cfg},null,1);
+  var body='<p class="hint" style="margin:0">Guarde uma cópia dos seus orçamentos. Copie o texto abaixo e salve em um arquivo, ou cole aqui um backup para restaurar.</p>'+
+    '<textarea id="bkTxt" style="min-height:200px;font-family:monospace;font-size:12px">'+esc(json)+'</textarea>';
+  openDlg('Backup',body,[
+    {t:'Fechar'},
+    {t:'Copiar',fn:function(){copiarTexto($('#bkTxt').value,'Backup copiado');return false}},
+    {t:'Restaurar do texto',cls:'pri',fn:function(){
+      try{
+        var d=JSON.parse($('#bkTxt').value);
+        if(!d||!Array.isArray(d.orcamentos))throw new Error('x');
+        var atual=lerLista(),ids={};atual.forEach(function(o){ids[o.id]=1});
+        d.orcamentos.forEach(function(o){if(o&&o.id&&!ids[o.id])atual.push(o)});
+        store.set('hv.orcs',atual);
+        if(d.precos){precos=d.precos;store.set('hv.precos',precos)}
+        atualizarContador();renderLista();renderSvcPicker();toast('Backup restaurado');
+      }catch(e){toast('Texto de backup inválido.',true);return false}
+    }}],true);
+}
+
+/* ================= eventos ================= */
+document.addEventListener('click',function(e){
+  var el=e.target.closest('[data-act],[data-view]');
+  if(!el)return;
+  if(el.dataset.view){mostrar(el.dataset.view);return}
+  var a=el.dataset.act,id=el.dataset.id;
+  if(a==='kind')return;
+  if(a==='rec')return;
+  if(a==='bp-tipo'){bp=novoBp(el.dataset.tipo);renderBpTipos();renderBpCampos()}
+  else if(a==='eq-tipo'){orc.eq.tipo=el.dataset.tipo;orc.eq.marca='';orc.eq.marcaOutra='';orc.eq.recebimento=[];dirty=true;renderEqTipos();renderEqMarcas();renderEqCheck();renderSvcPicker()}
+  else if(a==='add-produto'){
+    var v=bp.vals,T=TIPOS[bp.tipo];
+    var cat=T.f.filter(function(f){return f.k==='categoria'})[0];
+    if(!marcaDe(v)&&!v.modelo&&!(cat&&v.categoria)){toast('Informe ao menos a marca, o modelo ou a categoria.',true);return}
+    var q=Math.max(1,parseInt($('#bpQtd').value,10)||1),val=parseMoney($('#bpValor').value);
+    addItem('produto',descProduto(bp.tipo,v),q,val,{tipo:bp.tipo});
+    bp=novoBp(bp.tipo);renderBpCampos();$('#bpQtd').value=1;$('#bpValor').value='';
+    refreshKind('produto');toast('Produto adicionado');
+  }
+  else if(a==='svc'){
+    var s=SERV.filter(function(x){return x.id===id})[0];
+    var ex=orc.itens.filter(function(i){return i.sid===id})[0];
+    if(ex){ex.qtd=(Number(ex.qtd)||1)+1;dirty=true}else addItem('servico',descServ(s),1,precoDe(s),{sid:id});
+    sugerirPrazo();refreshKind('servico');
+  }
+  else if(a==='estoque')abrirEstoque();
+  else if(a==='est-add')addDoEstoque(el.dataset.slug);
+  else if(a==='svc-avulso'){var it=addItem('servico','',1,0);refreshKind('servico');var inp=$('[data-item="'+it.id+'"][data-f="desc"]');if(inp)inp.focus()}
+  else if(a==='svc-peca'){if(!orc.produto){orc.produto=true;renderKinds()}$('#secProduto').scrollIntoView({behavior:'smooth',block:'start'})}
+  else if(a==='rm'){orc.itens=orc.itens.filter(function(i){return i.id!==id});dirty=true;refreshKind('produto');refreshKind('servico')}
+  else if(a==='dmodo'){orc.desc.modo=el.dataset.m;dirty=true;renderSummary()}
+  else if(a==='avista'){orc.desc.modo='pct';orc.desc.pct=Number(cfg.avista)||0;orc.pag.forma='pix';dirty=true;fillForm()}
+  else if(a==='salvar')salvar();
+  else if(a==='preview')abrirPreview();
+  else if(a==='wa'){if(!salvar(true)){e.preventDefault();return}el.href=waUrl(orc);orc.status==='rascunho'&&(orc.status='enviado',salvar(true),fillForm())}
+  else if(a==='copiar'){if(salvar(true))copiarTexto(buildTexto(orc),'Texto do orçamento copiado')}
+  else if(a==='novo')novo();
+  else if(a==='loja')abrirLoja();
+  else if(a==='precos')abrirPrecos();
+  else if(a==='backup')abrirBackup();
+  else if(a==='abrir'){var o=lerLista().filter(function(x){return x.id===id})[0];if(o)abrir(o)}
+  else if(a==='dup'){var o2=lerLista().filter(function(x){return x.id===id})[0];if(o2){var n=clone(o2);n.id=uid();n.numero='';n.status='rascunho';n.data=hoje();n.criado=n.atualizado=Date.now();abrir(n);dirty=true;toast('Cópia criada. Salve para gerar o novo número.')}}
+  else if(a==='del'){askConfirm('Excluir este orçamento? Não dá para desfazer.',function(){store.set('hv.orcs',lerLista().filter(function(x){return x.id!==id}));atualizarContador();renderLista()},'Excluir')}
+});
+
+function onField(e){
+  var el=e.target;
+  if(el.dataset.act==='kind'){
+    var k=el.dataset.kind;
+    var tem=orc.itens.filter(function(i){return i.kind===k}).length;
+    if(!el.checked&&tem){
+      el.checked=true;
+      askConfirm('Desmarcar remove os '+tem+' item(ns) de '+(k==='produto'?'produto':'serviço')+' deste orçamento. Continuar?',function(){orc.itens=orc.itens.filter(function(i){return i.kind!==k});orc[k]=false;dirty=true;renderKinds();renderSummary()},'Remover itens');
+      return;
+    }
+    orc[k]=el.checked;dirty=true;renderKinds();renderSummary();return;
+  }
+  if(el.dataset.act==='rec'){
+    var i=orc.eq.recebimento.indexOf(el.value);
+    if(el.checked&&i<0)orc.eq.recebimento.push(el.value);if(!el.checked&&i>-1)orc.eq.recebimento.splice(i,1);
+    dirty=true;return;
+  }
+  if(el.dataset.bind){
+    var v=el.value,t=el.dataset.t;
+    if(t==='money')v=parseMoney(v);else if(t==='num')v=v===''?'':Number(v);
+    setPath(orc,el.dataset.bind,v);dirty=true;
+    if(el.dataset.bind==='eq.prazo')orc.eq.prazoManual=true;
+    if(el.dataset.bind==='atendente')store.set('hv.atendente',v);
+    if(el.dataset.bind==='eq.marca')$('#eqMarcaOutraWrap').hidden=v!=='Outra';
+    renderSummary();return;
+  }
+  if(el.dataset.bp){
+    bp.vals[el.dataset.bp]=el.value;
+    if(el.dataset.bp==='marca')$('#bpMarcaOutraWrap').hidden=el.value!=='Outra';
+    return;
+  }
+  if(el.dataset.item){
+    var it=orc.itens.filter(function(x){return x.id===el.dataset.item})[0];if(!it)return;
+    var f=el.dataset.f;
+    if(f==='desc')it.desc=el.value;else if(f==='qtd')it.qtd=Math.max(0,Number(el.value)||0);else if(f==='valor')it.valor=parseMoney(el.value);
+    dirty=true;
+    var sub=$('[data-sub="'+it.id+'"]');if(sub)sub.textContent=brl(subItem(it));
+    var kind=it.kind,tl=$((kind==='produto'?'#itensProduto':'#itensServico')+' .tot-line span:last-child');if(tl)tl.textContent=brl(somaKind(orc,kind));
+    renderSummary();return;
+  }
+  if(el.id==='svcSearch'){renderSvcPicker();return}
+  if(el.id==='lBusca'||el.id==='lStatus'){renderLista();return}
+  if(el.dataset.lst){
+    var l=lerLista(),o=l.filter(function(x){return x.id===el.dataset.lst})[0];
+    if(o){o.status=el.value;o.atualizado=Date.now();store.set('hv.orcs',l);el.className='st-'+o.status}
+  }
+}
+document.addEventListener('input',onField);
+document.addEventListener('change',onField);
+document.addEventListener('focusout',function(e){
+  var el=e.target;
+  if(el.hasAttribute&&el.hasAttribute('data-money')&&el.value!==''){el.value=moneyIn(parseMoney(el.value))}
+});
+window.addEventListener('beforeunload',function(e){if(dirty){e.preventDefault();e.returnValue=''}});
+
+/* ================= início ================= */
+renderTudo();atualizarContador();
+if(!store.ok)$('#noStore').hidden=false;
+})();
+</script>
+</body>
+</html>
