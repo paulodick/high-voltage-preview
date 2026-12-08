@@ -5837,7 +5837,7 @@
     "sub": "",
     "ano": "",
     "origem": "",
-    "preco": 0,
+    "preco": 1100,
     "linhas": [],
     "acabamento": "",
     "acabamentoRotulo": "",
@@ -5872,7 +5872,7 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T18:06:39.000Z"
+    "atualizadoEm": "2026-12-08T20:14:21.000Z"
   },
   {
     "categoria": "pedais",
@@ -6093,5 +6093,357 @@
     ],
     "criadoEm": "2026-12-08T19:03:53.000Z",
     "atualizadoEm": "2026-12-08T19:03:53.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "DS-2 Turbo Distortion",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 1100,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Clássico Boss DS-2 Turbo Distortion, na caixa laranja. Controles de level, tone e dist, chave de modo Turbo (I e II) para escolher o caráter da distorção e entrada para remote switch. Um dos pedais de distorção mais conhecidos do rock.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Distorção"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss DS-2 Turbo Distortion",
+    "slug": "boss-ds-2",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "Boss_DS_2_Turbo_Distortion_1_80cfbd3e9b41.jpg",
+        "m": "Boss_DS_2_Turbo_Distortion_1_80cfbd3e9b41.jpg"
+      },
+      {
+        "p": "Boss_DS_2_Turbo_Distortion_2_987e04d5566c.jpg",
+        "m": "Boss_DS_2_Turbo_Distortion_2_987e04d5566c.jpg"
+      },
+      {
+        "p": "Boss_DS_2_Turbo_Distortion_3_8560a0841cf6.jpg",
+        "m": "Boss_DS_2_Turbo_Distortion_3_8560a0841cf6.jpg"
+      },
+      {
+        "p": "Boss_DS_2_Turbo_Distortion_4_cc18dc958b86.jpg",
+        "m": "Boss_DS_2_Turbo_Distortion_4_cc18dc958b86.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T20:14:21.000Z",
+    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "SD-1 Super OverDrive",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 1000,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Boss SD-1 Super OverDrive, na caixa amarela. Controles de level, tone e drive. Overdrive de timbre médio e aquecido, ótimo para empurrar o amplificador ou como base para solos.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss SD-1 Super OverDrive",
+    "slug": "boss-sd-1",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "Boss_SD_1_Super_OverDrive_1_e69fe48174d6.jpg",
+        "m": "Boss_SD_1_Super_OverDrive_1_e69fe48174d6.jpg"
+      },
+      {
+        "p": "Boss_SD_1_Super_OverDrive_2_f2de6b8f8063.jpg",
+        "m": "Boss_SD_1_Super_OverDrive_2_f2de6b8f8063.jpg"
+      },
+      {
+        "p": "Boss_SD_1_Super_OverDrive_3_5ddaa3635c8d.jpg",
+        "m": "Boss_SD_1_Super_OverDrive_3_5ddaa3635c8d.jpg"
+      },
+      {
+        "p": "Boss_SD_1_Super_OverDrive_4_778b70c6b403.jpg",
+        "m": "Boss_SD_1_Super_OverDrive_4_778b70c6b403.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T20:14:21.000Z",
+    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "OD-3 OverDrive",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 900,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Boss OD-3 OverDrive, na caixa laranja. Controles de level, tone e drive, com knobs de capa dourada. Overdrive de resposta dinâmica, com mais ganho e definição que o clássico da linha.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss OD-3 OverDrive",
+    "slug": "boss-od-3",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "Boss_OD_3_OverDrive_1_53fd306e79b5.jpg",
+        "m": "Boss_OD_3_OverDrive_1_53fd306e79b5.jpg"
+      },
+      {
+        "p": "Boss_OD_3_OverDrive_2_c4eb812079fa.jpg",
+        "m": "Boss_OD_3_OverDrive_2_c4eb812079fa.jpg"
+      },
+      {
+        "p": "Boss_OD_3_OverDrive_3_4600f6a7f8f6.jpg",
+        "m": "Boss_OD_3_OverDrive_3_4600f6a7f8f6.jpg"
+      },
+      {
+        "p": "Boss_OD_3_OverDrive_4_c12264164095.jpg",
+        "m": "Boss_OD_3_OverDrive_4_c12264164095.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T20:14:21.000Z",
+    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "PSM-5 Power Supply & Master Switch",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 700,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Boss PSM-5 Power Supply & Master Switch, na caixa vermelha. Gerencia a alimentação da pedalboard e permite ligar e desligar todos os efeitos com um único pedal, com loop send/return, entradas AMP e GUITAR e conexões de 9V IN/OUT.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Utilitário"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss PSM-5 Power Supply & Master Switch",
+    "slug": "boss-psm-5",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "Boss_PSM_5_Power_Supply_Master_Switch_1_1b9855b070e8.jpg",
+        "m": "Boss_PSM_5_Power_Supply_Master_Switch_1_1b9855b070e8.jpg"
+      },
+      {
+        "p": "Boss_PSM_5_Power_Supply_Master_Switch_2_a2eef0c9f697.jpg",
+        "m": "Boss_PSM_5_Power_Supply_Master_Switch_2_a2eef0c9f697.jpg"
+      },
+      {
+        "p": "Boss_PSM_5_Power_Supply_Master_Switch_3_97a4e24aa79a.jpg",
+        "m": "Boss_PSM_5_Power_Supply_Master_Switch_3_97a4e24aa79a.jpg"
+      },
+      {
+        "p": "Boss_PSM_5_Power_Supply_Master_Switch_4_ba2719abd1d4.jpg",
+        "m": "Boss_PSM_5_Power_Supply_Master_Switch_4_ba2719abd1d4.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T20:14:21.000Z",
+    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "CS-2 Compression Sustainer",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 850,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Boss CS-2 Compression Sustainer, na caixa azul. Controles de level, attack e sustain. Compressor que uniformiza a dinâmica e prolonga as notas, muito usado em limpos e em solos.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Compressor"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss CS-2 Compression Sustainer",
+    "slug": "boss-cs-2",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "Boss_CS_2_Compression_Sustainer_1_f212ab039c57.jpg",
+        "m": "Boss_CS_2_Compression_Sustainer_1_f212ab039c57.jpg"
+      },
+      {
+        "p": "Boss_CS_2_Compression_Sustainer_2_fb15be96ad8d.jpg",
+        "m": "Boss_CS_2_Compression_Sustainer_2_fb15be96ad8d.jpg"
+      },
+      {
+        "p": "Boss_CS_2_Compression_Sustainer_3_9409a4fcdfb6.jpg",
+        "m": "Boss_CS_2_Compression_Sustainer_3_9409a4fcdfb6.jpg"
+      },
+      {
+        "p": "Boss_CS_2_Compression_Sustainer_4_49a0a9a5cffa.jpg",
+        "m": "Boss_CS_2_Compression_Sustainer_4_49a0a9a5cffa.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T20:14:21.000Z",
+    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "BF-2 Flanger",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 700,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Boss BF-2 Flanger, na caixa rosa. Controles de manual, depth, rate e res para ir do balanço suave ao efeito de jato. Um clássico dos efeitos de modulação.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Flanger"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss BF-2 Flanger",
+    "slug": "boss-bf-2",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "Boss_BF_2_Flanger_1_83f0149fd256.jpg",
+        "m": "Boss_BF_2_Flanger_1_83f0149fd256.jpg"
+      },
+      {
+        "p": "Boss_BF_2_Flanger_2_525dc7e43e17.jpg",
+        "m": "Boss_BF_2_Flanger_2_525dc7e43e17.jpg"
+      },
+      {
+        "p": "Boss_BF_2_Flanger_3_066a4280c18f.jpg",
+        "m": "Boss_BF_2_Flanger_3_066a4280c18f.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T20:14:21.000Z",
+    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "DS-1 Distortion (mod Keeley)",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 3000,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Boss DS-1 Distortion modificado pela Keeley Electronics, na caixa laranja. Controles de tone, level e dist, com a etiqueta da Keeley e o upgrade que dá mais clareza e dinâmica ao circuito original. Alimentação por fonte BOSS PSA.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Distorção"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss DS-1 Distortion (mod Keeley)",
+    "slug": "boss-ds-1-mod-keeley",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "Boss_DS_1_Distortion_mod_Keeley_1_14c3e162fd64.jpg",
+        "m": "Boss_DS_1_Distortion_mod_Keeley_1_14c3e162fd64.jpg"
+      },
+      {
+        "p": "Boss_DS_1_Distortion_mod_Keeley_2_800dc5427eab.jpg",
+        "m": "Boss_DS_1_Distortion_mod_Keeley_2_800dc5427eab.jpg"
+      },
+      {
+        "p": "Boss_DS_1_Distortion_mod_Keeley_3_fcfcd7ec8569.jpg",
+        "m": "Boss_DS_1_Distortion_mod_Keeley_3_fcfcd7ec8569.jpg"
+      },
+      {
+        "p": "Boss_DS_1_Distortion_mod_Keeley_4_5377b7b172bf.jpg",
+        "m": "Boss_DS_1_Distortion_mod_Keeley_4_5377b7b172bf.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T20:14:21.000Z",
+    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Visual Sound",
+    "modelo": "Jekyll & Hyde",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 900,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Visual Sound Jekyll & Hyde, com dois pedais em um: overdrive (drive, tone, volume) e distorção (drive, treble, mid, volume), cada um com seu footswitch. Chave Bass Boost no overdrive e chave Sharp/Blunt na distorção para ajustar o ataque.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive + Distorção"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Visual Sound Jekyll & Hyde",
+    "slug": "visual-sound-jekyll-hyde",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "Visual_Sound_Jekyll_Hyde_1_a95784e7c80a.jpg",
+        "m": "Visual_Sound_Jekyll_Hyde_1_a95784e7c80a.jpg"
+      },
+      {
+        "p": "Visual_Sound_Jekyll_Hyde_2_a697b7b5a824.jpg",
+        "m": "Visual_Sound_Jekyll_Hyde_2_a697b7b5a824.jpg"
+      },
+      {
+        "p": "Visual_Sound_Jekyll_Hyde_3_11c42742e99b.jpg",
+        "m": "Visual_Sound_Jekyll_Hyde_3_11c42742e99b.jpg"
+      },
+      {
+        "p": "Visual_Sound_Jekyll_Hyde_4_beb9a481bfdc.jpg",
+        "m": "Visual_Sound_Jekyll_Hyde_4_beb9a481bfdc.jpg"
+      },
+      {
+        "p": "Visual_Sound_Jekyll_Hyde_5_1f57fa132475.jpg",
+        "m": "Visual_Sound_Jekyll_Hyde_5_1f57fa132475.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T20:14:21.000Z",
+    "atualizadoEm": "2026-12-08T20:14:21.000Z"
   }
 ]
