@@ -5873,5 +5873,225 @@
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
     "atualizadoEm": "2026-12-08T18:06:39.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Electro-Harmonix",
+    "modelo": "Lumberjack",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 700,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Overdrive de timbre encorpado da Electro-Harmonix, o Lumberjack Log Overdriver, na caixa prateada com arte laranja e preta. Três knobs, LED vermelho e footswitch. Visual forte e ganho cheio para sujar o som sem perder definição.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Electro-Harmonix Lumberjack",
+    "slug": "electro-harmonix-lumberjack",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "electro_harmonix_lumberjack_1_998bbb90c4a5.jpg",
+        "m": "electro_harmonix_lumberjack_1_998bbb90c4a5.jpg"
+      },
+      {
+        "p": "electro_harmonix_lumberjack_2_c70e9e0f9f90.jpg",
+        "m": "electro_harmonix_lumberjack_2_c70e9e0f9f90.jpg"
+      },
+      {
+        "p": "electro_harmonix_lumberjack_3_74aef922b881.jpg",
+        "m": "electro_harmonix_lumberjack_3_74aef922b881.jpg"
+      },
+      {
+        "p": "electro_harmonix_lumberjack_4_7273189cf3db.jpg",
+        "m": "electro_harmonix_lumberjack_4_7273189cf3db.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T19:03:53.000Z",
+    "atualizadoEm": "2026-12-08T19:03:53.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Electro-Harmonix",
+    "modelo": "LPB-1",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 800,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Linear Power Booster da Electro-Harmonix, o primeiro pedal da marca. Um único knob de ganho e footswitch: empurra o sinal para saturar o amplificador, ótimo como boost limpo ou para dar corpo ao timbre.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Booster"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Electro-Harmonix LPB-1",
+    "slug": "electro-harmonix-lpb-1",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "electro_harmonix_lpb_1_1_cef2dd9c2fb2.jpg",
+        "m": "electro_harmonix_lpb_1_1_cef2dd9c2fb2.jpg"
+      },
+      {
+        "p": "electro_harmonix_lpb_1_2_4f0e9c69c724.jpg",
+        "m": "electro_harmonix_lpb_1_2_4f0e9c69c724.jpg"
+      },
+      {
+        "p": "electro_harmonix_lpb_1_3_b624fea39635.jpg",
+        "m": "electro_harmonix_lpb_1_3_b624fea39635.jpg"
+      },
+      {
+        "p": "electro_harmonix_lpb_1_4_a1d789c602e4.jpg",
+        "m": "electro_harmonix_lpb_1_4_a1d789c602e4.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T19:03:53.000Z",
+    "atualizadoEm": "2026-12-08T19:03:53.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "TC Electronic",
+    "modelo": "Nether",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 900,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Octaver da TC Electronic na caixa vermelha, com true bypass. Três knobs para Octave 1, Octave 2 e Dry, para dobrar a nota uma ou duas oitavas abaixo e misturar ao som original.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Oitavador"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "TC Electronic Nether",
+    "slug": "tc-electronic-nether",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "tc_electronic_nether_1_a8f48725c097.jpg",
+        "m": "tc_electronic_nether_1_a8f48725c097.jpg"
+      },
+      {
+        "p": "tc_electronic_nether_2_13a134177e41.jpg",
+        "m": "tc_electronic_nether_2_13a134177e41.jpg"
+      },
+      {
+        "p": "tc_electronic_nether_3_55ed4560ef32.jpg",
+        "m": "tc_electronic_nether_3_55ed4560ef32.jpg"
+      },
+      {
+        "p": "tc_electronic_nether_4_f485584b4861.jpg",
+        "m": "tc_electronic_nether_4_f485584b4861.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T19:03:53.000Z",
+    "atualizadoEm": "2026-12-08T19:03:53.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Buffalo",
+    "modelo": "Patriot",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 1350,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Pedal artesanal Buffalo Patriot, feito à mão (100% Hand Made), na caixa preta com a arte em azul. Controles de distortion, tone e volume, e footswitch de acionamento.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Distorção"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Buffalo Patriot",
+    "slug": "buffalo-patriot",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "buffalo_patriot_1_64e6d5f87230.jpg",
+        "m": "buffalo_patriot_1_64e6d5f87230.jpg"
+      },
+      {
+        "p": "buffalo_patriot_2_74a7bde3a21e.jpg",
+        "m": "buffalo_patriot_2_74a7bde3a21e.jpg"
+      },
+      {
+        "p": "buffalo_patriot_3_66f9a983df71.jpg",
+        "m": "buffalo_patriot_3_66f9a983df71.jpg"
+      },
+      {
+        "p": "buffalo_patriot_4_c0176a047be7.jpg",
+        "m": "buffalo_patriot_4_c0176a047be7.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T19:03:53.000Z",
+    "atualizadoEm": "2026-12-08T19:03:53.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Cusack Music",
+    "modelo": "Tap-A-Whirl",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 2500,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "Pedal de modulação da Cusack Music, na caixa vermelha com knobs azuis. Controles de rate, depth, wave, level e option, com tap speed por footswitch, bypass e seleção de bancos. Equipamento sofisticado e de visual marcante.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Phaser / Tremolo"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Cusack Music Tap-A-Whirl",
+    "slug": "cusack-music-tap-a-whirl",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "cusack_music_tap_a_whirl_1_03c75ffe73e5.jpg",
+        "m": "cusack_music_tap_a_whirl_1_03c75ffe73e5.jpg"
+      },
+      {
+        "p": "cusack_music_tap_a_whirl_2_45a8ed269384.jpg",
+        "m": "cusack_music_tap_a_whirl_2_45a8ed269384.jpg"
+      },
+      {
+        "p": "cusack_music_tap_a_whirl_3_4407789fbc42.jpg",
+        "m": "cusack_music_tap_a_whirl_3_4407789fbc42.jpg"
+      },
+      {
+        "p": "cusack_music_tap_a_whirl_4_9440c678719f.jpg",
+        "m": "cusack_music_tap_a_whirl_4_9440c678719f.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-08T19:03:53.000Z",
+    "atualizadoEm": "2026-12-08T19:03:53.000Z"
   }
 ]
