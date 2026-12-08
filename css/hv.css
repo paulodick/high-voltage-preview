@@ -95,9 +95,9 @@ h2.titulo { font: 800 clamp(2.6rem, 6.4vw, var(--t-96))/.9 var(--f-display); tex
   .topo__nav a { font-size: var(--t-24); font-family: var(--f-display); padding: 14px 0; border-bottom: 1px solid var(--linha); }
   .topo.aberto .topo__nav { transform: none; }
   .topo__menu { display: block; margin-left: auto; }
-  .topo__zap span { display: none; }
-  .topo__zap { padding: 0 12px; }
+  .topo__zap { padding: 0 12px; gap: 8px; font-size: 12px; letter-spacing: .08em; } /* mantém o texto "WhatsApp": ícone sozinho não tem nome para leitor de tela */
 }
+@media (max-width: 340px) { .topo__zap span { display: none; } }
 
 /* ---------- VU de voltagem (movimento-assinatura) ---------- */
 .vu {
@@ -181,4 +181,13 @@ h2.titulo { font: 800 clamp(2.6rem, 6.4vw, var(--t-96))/.9 var(--f-display); tex
 @media (prefers-reduced-motion: reduce) {
   .card:hover .card__scan { animation: none; }
   .card__specs span, .card__ano { transition: none !important; }
+}
+
+/* ---------- alvos de toque (mínimo ~44px) em telas pequenas e de toque ---------- */
+@media (max-width: 980px), (pointer: coarse) {
+  .rodape ul { gap: 0; }
+  .rodape li a { display: inline-flex; align-items: center; min-height: 44px; }
+  .migalha { gap: 0 8px; }
+  .migalha a { display: inline-flex; align-items: center; min-height: 44px; }
+  .btn-texto { min-height: 44px; padding: 0 4px; }
 }
