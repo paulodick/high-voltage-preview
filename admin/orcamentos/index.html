@@ -273,8 +273,11 @@ input[type=checkbox]{width:auto}
   <div class="btns">
     <button class="btn pri full" data-act="salvar" type="button">Salvar orçamento</button>
     <button class="btn" data-act="preview" type="button">Pré-visualizar</button>
-    <a class="btn" id="btnWa" href="#" target="_blank" rel="noopener" data-act="wa">WhatsApp</a>
+    <a class="btn" id="btnWa" href="#" target="_blank" rel="noopener" data-act="wa" title="Abre o WhatsApp (Web no computador) com a mensagem pronta para o cliente">Enviar por WhatsApp</a>
+    <a class="btn" id="btnMail" href="#" data-act="mail" title="Abre o seu programa de e-mail com o orçamento pronto para o cliente">Enviar por e-mail</a>
+    <button class="btn" data-act="pdf" type="button" title="Só baixa o PDF do orçamento">Baixar PDF</button>
     <button class="btn" data-act="copiar" type="button">Copiar texto</button>
+    <label class="hint" style="grid-column:1/-1;flex:1 1 100%;order:9;display:flex;gap:8px;align-items:flex-start;margin:0"><input type="checkbox" id="chkPdf" checked style="width:auto;margin-top:3px"><span>Enviar com PDF. No celular o PDF já vai anexado; no computador ele é baixado e você arrasta para a conversa ou e-mail.</span></label>
     <button class="btn ghost" data-act="novo" type="button">Novo</button>
   </div>
 </aside>
@@ -822,6 +825,61 @@ function waUrl(o){
   if(d&&d.length<=11)d='55'+d;
   return 'https://wa.me/'+d+'?text='+encodeURIComponent(buildTexto(o));
 }
+function mailUrl(o){
+  var corpo=buildTexto(o).replace(/\*/g,'');
+  var ass=[cfg.nome,cfg.sub,cfg.tel,cfg.email,cfg.end].filter(Boolean).join('\n');
+  corpo+='\n\n--\n'+ass;
+  var para=(o.cliente.email||'').trim();
+  var assunto='Orçamento '+(o.numero||'')+' — '+cfg.nome;
+  return {url:'mailto:'+encodeURIComponent(para)+'?subject='+encodeURIComponent(assunto)+'&body='+encodeURIComponent(corpo).replace(/%0A/g,'%0D%0A'),texto:corpo,semEmail:!para};
+}
+function enviarEmail(o){
+  var m=mailUrl(o);
+  if(m.url.length>1900){copiarTexto(m.texto,'Texto longo: copiado. Cole no corpo do e-mail se ele abrir cortado.')}
+  else if(m.semEmail)toast('Cliente sem e-mail cadastrado: preencha o destinatário no seu programa de e-mail.');
+  if(o.status==='rascunho'){o.status='enviado';salvar(true);fillForm()}
+  return m.url;
+}
+var LIBS=['https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js','https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'];
+function carregarLib(u,ok){return ok()?Promise.resolve():new Promise(function(res,rej){var sc=document.createElement('script');sc.src=u;sc.onload=res;sc.onerror=function(){rej(new Error('Não foi possível carregar o gerador de PDF (sem internet?).'))};document.head.appendChild(sc)})}
+function nomePdf(o){return ('Orcamento-'+(o.numero||'')+'-'+(o.cliente.nome||'cliente')).replace(/[^\w\-]+/g,'_')+'.pdf'}
+function gerarPdf(o){
+  return carregarLib(LIBS[0],function(){return window.html2canvas}).then(function(){return carregarLib(LIBS[1],function(){return window.jspdf})}).then(function(){
+    var box=document.createElement('div');box.style.cssText='position:absolute;left:0;top:0;width:794px;z-index:-1;pointer-events:none';
+    box.innerHTML=buildDoc(o);document.body.appendChild(box);
+    return window.html2canvas(box.firstChild,{scale:2,backgroundColor:'#ffffff',windowWidth:794}).then(function(cv){
+      document.body.removeChild(box);
+      var pdf=new window.jspdf.jsPDF({unit:'mm',format:'a4'}),W=210,H=297,m=8,iw=W-2*m,ih=H-2*m;
+      var pxPage=Math.floor(cv.width*ih/iw),y=0;
+      while(y<cv.height){
+        var h=Math.min(pxPage,cv.height-y),pg=document.createElement('canvas');pg.width=cv.width;pg.height=h;
+        var cx=pg.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,pg.width,h);cx.drawImage(cv,0,y,cv.width,h,0,0,cv.width,h);
+        if(y>0)pdf.addPage();
+        pdf.addImage(pg.toDataURL('image/jpeg',.95),'JPEG',m,m,iw,h*iw/cv.width);
+        y+=h;
+      }
+      return new File([pdf.output('blob')],nomePdf(o),{type:'application/pdf'});
+    },function(e){document.body.removeChild(box);throw e});
+  });
+}
+function baixarArquivo(file){var a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=file.name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},4000)}
+/* canal: 'wa' | 'mail' | 'pdf'. No celular/Safari: compartilha o PDF já anexado. No computador: baixa o PDF e abre a mensagem. */
+function enviarComPdf(canal,aba){
+  var o=orc;toast('Gerando o PDF…');
+  return gerarPdf(o).then(function(file){
+    if(canal!=='pdf'&&navigator.canShare&&navigator.canShare({files:[file]})){
+      if(aba)aba.close();
+      return navigator.share({files:[file],title:'Orçamento '+(o.numero||'')+' — '+cfg.nome,text:canal==='mail'?mailUrl(o).texto:buildTexto(o)}).then(function(){marcarEnviado(o)},function(e){if(e&&e.name!=='AbortError')throw e});
+    }
+    baixarArquivo(file);
+    if(canal==='pdf'){toast('PDF baixado: '+file.name);return}
+    marcarEnviado(o);
+    if(canal==='wa'){var u=waUrl(o);aba?(aba.location.href=u):window.open(u,'_blank','noopener')}
+    else location.href=mailUrl(o).url;
+    toast('PDF baixado ('+file.name+'). Arraste-o para a conversa / e-mail como anexo.');
+  }).catch(function(e){if(aba)aba.close();toast('Erro: '+(e&&e.message||e))});
+}
+function marcarEnviado(o){if(o.status==='rascunho'){o.status='enviado';salvar(true);fillForm()}}
 function copiarTexto(txt,ok){
   var fallback=function(){openDlg('Copie o texto','<textarea readonly style="min-height:260px" id="cpTxt">'+esc(txt)+'</textarea>',[{t:'Fechar'}]);var a=$('#cpTxt');if(a){a.focus();a.select()}};
   try{navigator.clipboard.writeText(txt).then(function(){toast(ok||'Copiado')},fallback)}catch(e){fallback()}
@@ -832,6 +890,8 @@ function abrirPreview(){
   if(!salvar(true))return;
   var ov=openDlg('','<div id="pvWrap">'+buildDoc(orc)+'</div>',[
     {t:'Fechar'},
+    {t:'WhatsApp',fn:function(){window.open(waUrl(orc),'_blank','noopener');return false}},
+    {t:'E-mail',fn:function(){location.href=enviarEmail(orc);return false}},
     {t:'Copiar texto',fn:function(){copiarTexto(buildTexto(orc));return false}},
     {t:'Imprimir / PDF',cls:'pri',fn:function(){try{window.print()}catch(e){}toast('Se a janela de impressão não abrir, use Ctrl+P (Cmd+P no Mac).');return false}}
   ],true);
@@ -946,7 +1006,11 @@ document.addEventListener('click',function(e){
   else if(a==='avista'){orc.desc.modo='pct';orc.desc.pct=Number(cfg.avista)||0;orc.pag.forma='pix';dirty=true;fillForm()}
   else if(a==='salvar')salvar();
   else if(a==='preview')abrirPreview();
+  else if(a==='pdf'){if(salvar(true))enviarComPdf('pdf')}
+  else if(a==='wa'&&$('#chkPdf')&&$('#chkPdf').checked){e.preventDefault();if(!salvar(true))return;enviarComPdf('wa',window.open('','_blank'))}
+  else if(a==='mail'&&$('#chkPdf')&&$('#chkPdf').checked){e.preventDefault();if(!salvar(true))return;enviarComPdf('mail')}
   else if(a==='wa'){if(!salvar(true)){e.preventDefault();return}el.href=waUrl(orc);orc.status==='rascunho'&&(orc.status='enviado',salvar(true),fillForm())}
+  else if(a==='mail'){if(!salvar(true)){e.preventDefault();return}el.href=enviarEmail(orc)}
   else if(a==='copiar'){if(salvar(true))copiarTexto(buildTexto(orc),'Texto do orçamento copiado')}
   else if(a==='novo')novo();
   else if(a==='loja')abrirLoja();
