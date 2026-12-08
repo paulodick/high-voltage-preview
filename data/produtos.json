@@ -5446,5 +5446,523 @@
   "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "criadoEm": "2026-12-08T17:38:23.700Z",
   "atualizadoEm": "2026-12-08T17:38:23.700Z"
+ },
+ {
+  "categoria": "pedais",
+  "marca": "MXR",
+  "modelo": "Phase 45",
+  "sub": "",
+  "ano": "1977",
+  "origem": "EUA",
+  "preco": 3200,
+  "linhas": [
+   "Vintage"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 1,
+  "historia": "Phaser clássico da MXR, modelo Phase 45 de 1977, na caixa laranja original com um único knob de velocidade e footswitch. É o phaser de poucos controles que marcou o som dos anos 70. Vem com o cabo que aparece nas fotos. A pintura tem o desgaste natural de quase 50 anos, parte do charme de um pedal vintage.",
+  "geral": [
+   {
+    "k": "Tipo",
+    "v": "Phaser"
+   },
+   {
+    "k": "Origem",
+    "v": "EUA"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "MXR Phase 45 1977",
+  "slug": "mxr-phase-45-1977",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "mxr_phase_45_1977_1_3ccff2a55acd.jpg",
+    "m": "mxr_phase_45_1977_1_3ccff2a55acd.jpg"
+   },
+   {
+    "p": "mxr_phase_45_1977_2_300079f76c99.jpg",
+    "m": "mxr_phase_45_1977_2_300079f76c99.jpg"
+   },
+   {
+    "p": "mxr_phase_45_1977_3_91df5496d659.jpg",
+    "m": "mxr_phase_45_1977_3_91df5496d659.jpg"
+   },
+   {
+    "p": "mxr_phase_45_1977_4_b6c590f6218a.jpg",
+    "m": "mxr_phase_45_1977_4_b6c590f6218a.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-08T18:06:39.000Z",
+  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+ },
+ {
+  "categoria": "pedais",
+  "marca": "Voodoo Lab",
+  "modelo": "Micro Vibe",
+  "sub": "",
+  "ano": "",
+  "origem": "EUA",
+  "preco": 1500,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 1,
+  "historia": "Pedal de vibe no estilo Uni-Vibe, da Voodoo Lab, feito nos EUA. Compacto, com controles de Intensity e Speed, vai do balanço lento e profundo a um giro mais rápido, ao estilo psicodélico. Uma opção enxuta para quem quer esse timbre sem ocupar espaço na pedalboard.",
+  "geral": [
+   {
+    "k": "Tipo",
+    "v": "Vibe"
+   },
+   {
+    "k": "Origem",
+    "v": "EUA"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Voodoo Lab Micro Vibe",
+  "slug": "voodoo-lab-micro-vibe",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "voodoo_lab_micro_vibe_1_34af2d6cf428.jpg",
+    "m": "voodoo_lab_micro_vibe_1_34af2d6cf428.jpg"
+   },
+   {
+    "p": "voodoo_lab_micro_vibe_2_040a065c79f3.jpg",
+    "m": "voodoo_lab_micro_vibe_2_040a065c79f3.jpg"
+   },
+   {
+    "p": "voodoo_lab_micro_vibe_3_32df27f1706f.jpg",
+    "m": "voodoo_lab_micro_vibe_3_32df27f1706f.jpg"
+   },
+   {
+    "p": "voodoo_lab_micro_vibe_4_c64fea214093.jpg",
+    "m": "voodoo_lab_micro_vibe_4_c64fea214093.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-08T18:06:39.000Z",
+  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+ },
+ {
+  "categoria": "pedais",
+  "marca": "Carl Martin",
+  "modelo": "Classic Chorus",
+  "sub": "",
+  "ano": "",
+  "origem": "Dinamarca",
+  "preco": 1300,
+  "linhas": [
+   "Boutique"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 1,
+  "historia": "Chorus da Carl Martin, da Dinamarca, no acabamento rosa metálico com knobs creme. Tem controles de rate, depth e level e um footswitch separado para o modo vibrato, além do bypass. Boa pedida para chorus com personalidade e mais opções do que um pedal de knob único.",
+  "geral": [
+   {
+    "k": "Tipo",
+    "v": "Chorus e vibrato"
+   },
+   {
+    "k": "Origem",
+    "v": "Dinamarca"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Carl Martin Classic Chorus",
+  "slug": "carl-martin-classic-chorus",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "carl_martin_classic_chorus_1_8e55e25c14d1.jpg",
+    "m": "carl_martin_classic_chorus_1_8e55e25c14d1.jpg"
+   },
+   {
+    "p": "carl_martin_classic_chorus_2_576d9006d329.jpg",
+    "m": "carl_martin_classic_chorus_2_576d9006d329.jpg"
+   },
+   {
+    "p": "carl_martin_classic_chorus_3_9eb29fd231f5.jpg",
+    "m": "carl_martin_classic_chorus_3_9eb29fd231f5.jpg"
+   },
+   {
+    "p": "carl_martin_classic_chorus_4_f2b66e6d3231.jpg",
+    "m": "carl_martin_classic_chorus_4_f2b66e6d3231.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-08T18:06:39.000Z",
+  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+ },
+ {
+  "categoria": "pedais",
+  "marca": "Plush",
+  "modelo": "Plush Drive",
+  "sub": "",
+  "ano": "",
+  "origem": "",
+  "preco": 1300,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 1,
+  "historia": "Pedal de drive da Plush em caixa verde, com quatro knobs: Touch, Gain, Tone e Level. Visual de equipamento antigo e controles simples para ajustar a sujeira do timbre. O acabamento mostra marcas de uso, como se vê nas fotos.",
+  "geral": [
+   {
+    "k": "Tipo",
+    "v": "Drive"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Plush Plush Drive",
+  "slug": "plush-plush-drive",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "plush_plush_drive_1_8fe4da08a32f.jpg",
+    "m": "plush_plush_drive_1_8fe4da08a32f.jpg"
+   },
+   {
+    "p": "plush_plush_drive_2_e9541508eb1f.jpg",
+    "m": "plush_plush_drive_2_e9541508eb1f.jpg"
+   },
+   {
+    "p": "plush_plush_drive_3_98420be23f33.jpg",
+    "m": "plush_plush_drive_3_98420be23f33.jpg"
+   },
+   {
+    "p": "plush_plush_drive_4_80329db2c4f3.jpg",
+    "m": "plush_plush_drive_4_80329db2c4f3.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-08T18:06:39.000Z",
+  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+ },
+ {
+  "categoria": "pedais",
+  "marca": "Electro-Harmonix",
+  "modelo": "Phaser",
+  "sub": "",
+  "ano": "",
+  "origem": "EUA",
+  "preco": 1300,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 1,
+  "historia": "Phaser da Electro-Harmonix, feito nos EUA, em caixa metálica de laterais pretas. Tem knob de rate, chave de depth e LED de status. Um phaser de construção robusta e visual de estrada, com as marcas que o tempo deixou na caixa.",
+  "geral": [
+   {
+    "k": "Tipo",
+    "v": "Phaser"
+   },
+   {
+    "k": "Origem",
+    "v": "EUA"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Electro-Harmonix Phaser",
+  "slug": "electro-harmonix-phaser",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "electro_harmonix_phaser_1_506a6db3675e.jpg",
+    "m": "electro_harmonix_phaser_1_506a6db3675e.jpg"
+   },
+   {
+    "p": "electro_harmonix_phaser_2_6b6203632d4c.jpg",
+    "m": "electro_harmonix_phaser_2_6b6203632d4c.jpg"
+   },
+   {
+    "p": "electro_harmonix_phaser_3_44978e7b93ae.jpg",
+    "m": "electro_harmonix_phaser_3_44978e7b93ae.jpg"
+   },
+   {
+    "p": "electro_harmonix_phaser_4_9f4a9af87946.jpg",
+    "m": "electro_harmonix_phaser_4_9f4a9af87946.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-08T18:06:39.000Z",
+  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+ },
+ {
+  "categoria": "pedais",
+  "marca": "Carl Martin",
+  "modelo": "Red Repeat",
+  "sub": "",
+  "ano": "",
+  "origem": "Dinamarca",
+  "preco": 1200,
+  "linhas": [
+   "Boutique"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 1,
+  "historia": "Delay da Carl Martin, da Dinamarca, na caixa vermelha de formato curvo com quatro knobs creme: Echo, Tone, Time e Repeat. Controles diretos para ajustar o tempo e o número de repetições. Casa bem com o Classic Chorus da mesma linha.",
+  "geral": [
+   {
+    "k": "Tipo",
+    "v": "Delay"
+   },
+   {
+    "k": "Origem",
+    "v": "Dinamarca"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Carl Martin Red Repeat",
+  "slug": "carl-martin-red-repeat",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "carl_martin_red_repeat_1_655b7abc5ff7.jpg",
+    "m": "carl_martin_red_repeat_1_655b7abc5ff7.jpg"
+   },
+   {
+    "p": "carl_martin_red_repeat_2_fa4f583ac1c5.jpg",
+    "m": "carl_martin_red_repeat_2_fa4f583ac1c5.jpg"
+   },
+   {
+    "p": "carl_martin_red_repeat_3_425a3382efa8.jpg",
+    "m": "carl_martin_red_repeat_3_425a3382efa8.jpg"
+   },
+   {
+    "p": "carl_martin_red_repeat_4_13ab4c0ef88e.jpg",
+    "m": "carl_martin_red_repeat_4_13ab4c0ef88e.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-08T18:06:39.000Z",
+  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+ },
+ {
+  "categoria": "pedais",
+  "marca": "ZVEX Effects",
+  "modelo": "Box of Metal",
+  "sub": "",
+  "ano": "",
+  "origem": "EUA",
+  "preco": 1100,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 1,
+  "historia": "Distorção high-gain da ZVEX Effects, da série Vexter, feita nos EUA, na caixa de alumínio com seis knobs e dois footswitches (Gate e Bypass). O noise gate embutido ajuda a manter o ganho alto sob controle. Visual cru e inconfundível.",
+  "geral": [
+   {
+    "k": "Tipo",
+    "v": "Distorção"
+   },
+   {
+    "k": "Origem",
+    "v": "EUA"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "ZVEX Effects Box of Metal",
+  "slug": "zvex-effects-box-of-metal",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "zvex_effects_box_of_metal_1_71babb2deed9.jpg",
+    "m": "zvex_effects_box_of_metal_1_71babb2deed9.jpg"
+   },
+   {
+    "p": "zvex_effects_box_of_metal_2_fb88232ccb2d.jpg",
+    "m": "zvex_effects_box_of_metal_2_fb88232ccb2d.jpg"
+   },
+   {
+    "p": "zvex_effects_box_of_metal_3_fdfad82587e8.jpg",
+    "m": "zvex_effects_box_of_metal_3_fdfad82587e8.jpg"
+   },
+   {
+    "p": "zvex_effects_box_of_metal_4_e3b84082ad6e.jpg",
+    "m": "zvex_effects_box_of_metal_4_e3b84082ad6e.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-08T18:06:39.000Z",
+  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+ },
+ {
+  "categoria": "pedais",
+  "marca": "D'Addario",
+  "modelo": "Afinador de pedal",
+  "sub": "",
+  "ano": "",
+  "origem": "",
+  "preco": 900,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 1,
+  "historia": "Afinador de pedal da D'Addario, de perfil baixo, em acabamento prata com topo preto e footswitch. Tem controle de pitch, entrada, saída e alimentação de 9V DC. Para deixar na pedalboard e afinar com o pé, sem tirar a mão da guitarra.",
+  "geral": [
+   {
+    "k": "Tipo",
+    "v": "Afinador"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "D'Addario Afinador de pedal",
+  "slug": "d-addario-afinador-de-pedal",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "d_addario_afinador_de_pedal_1_f4ee0ed57edf.jpg",
+    "m": "d_addario_afinador_de_pedal_1_f4ee0ed57edf.jpg"
+   },
+   {
+    "p": "d_addario_afinador_de_pedal_2_6811ba8dafd3.jpg",
+    "m": "d_addario_afinador_de_pedal_2_6811ba8dafd3.jpg"
+   },
+   {
+    "p": "d_addario_afinador_de_pedal_3_f3323aa5290c.jpg",
+    "m": "d_addario_afinador_de_pedal_3_f3323aa5290c.jpg"
+   },
+   {
+    "p": "d_addario_afinador_de_pedal_4_33089ba45028.jpg",
+    "m": "d_addario_afinador_de_pedal_4_33089ba45028.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-08T18:06:39.000Z",
+  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+ },
+ {
+  "categoria": "pedais",
+  "marca": "Road Rage",
+  "modelo": "Pedal",
+  "sub": "",
+  "ano": "",
+  "origem": "",
+  "preco": 750,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 1,
+  "historia": "Pedal Road Rage em caixa de metal prateada, com footswitch, entrada e saída em jack e uma placa de identificação no topo. Visual cru e robusto, de equipamento de estrada. A caixa tem marcas de uso, visíveis nas fotos.",
+  "geral": [
+   {
+    "k": "Tipo",
+    "v": "Pedal em caixa de metal"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Road Rage Pedal",
+  "slug": "road-rage-pedal",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "road_rage_pedal_1_215f8c27c099.jpg",
+    "m": "road_rage_pedal_1_215f8c27c099.jpg"
+   },
+   {
+    "p": "road_rage_pedal_2_b532d9a817e3.jpg",
+    "m": "road_rage_pedal_2_b532d9a817e3.jpg"
+   },
+   {
+    "p": "road_rage_pedal_3_d80fa609a795.jpg",
+    "m": "road_rage_pedal_3_d80fa609a795.jpg"
+   },
+   {
+    "p": "road_rage_pedal_4_6ac93be2f819.jpg",
+    "m": "road_rage_pedal_4_6ac93be2f819.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-08T18:06:39.000Z",
+  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+ },
+ {
+  "categoria": "pedais",
+  "marca": "Danelectro",
+  "modelo": "Daddy-O",
+  "sub": "",
+  "ano": "",
+  "origem": "",
+  "preco": 600,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 1,
+  "historia": "Overdrive Danelectro Daddy-O, no formato curvo característico da marca, com cinco knobs e um footswitch grande na frente. A pintura creme mostra o desgaste da estrada. Um drive de personalidade e visual marcante, com ótimo custo-benefício.",
+  "geral": [
+   {
+    "k": "Tipo",
+    "v": "Overdrive"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Danelectro Daddy-O",
+  "slug": "danelectro-daddy-o",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "danelectro_daddy_o_1_9a7f82ff56cc.jpg",
+    "m": "danelectro_daddy_o_1_9a7f82ff56cc.jpg"
+   },
+   {
+    "p": "danelectro_daddy_o_2_24b70c5f6cec.jpg",
+    "m": "danelectro_daddy_o_2_24b70c5f6cec.jpg"
+   },
+   {
+    "p": "danelectro_daddy_o_3_8f4b07e30047.jpg",
+    "m": "danelectro_daddy_o_3_8f4b07e30047.jpg"
+   },
+   {
+    "p": "danelectro_daddy_o_4_d02ccf04e904.jpg",
+    "m": "danelectro_daddy_o_4_d02ccf04e904.jpg"
+   },
+   {
+    "p": "danelectro_daddy_o_5_a35585fd595d.jpg",
+    "m": "danelectro_daddy_o_5_a35585fd595d.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-08T18:06:39.000Z",
+  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+ },
+ {
+  "categoria": "pedais",
+  "marca": "MXR",
+  "modelo": "Micro Chorus",
+  "sub": "",
+  "ano": "",
+  "origem": "",
+  "preco": 0,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 1,
+  "historia": "Chorus compacto da MXR, no clássico amarelo, com knob de rate e footswitch. Tamanho mínimo para a pedalboard e o visual inconfundível da MXR.",
+  "geral": [
+   {
+    "k": "Tipo",
+    "v": "Chorus"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "MXR Micro Chorus",
+  "slug": "mxr-micro-chorus",
+  "status": "ativo",
+  "fotos": [
+   {
+    "p": "mxr_micro_chorus_1_3a6fad080f7e.jpg",
+    "m": "mxr_micro_chorus_1_3a6fad080f7e.jpg"
+   },
+   {
+    "p": "mxr_micro_chorus_2_bd2416fae180.jpg",
+    "m": "mxr_micro_chorus_2_bd2416fae180.jpg"
+   },
+   {
+    "p": "mxr_micro_chorus_3_46a115c1e713.jpg",
+    "m": "mxr_micro_chorus_3_46a115c1e713.jpg"
+   },
+   {
+    "p": "mxr_micro_chorus_4_731e3d13bf5c.jpg",
+    "m": "mxr_micro_chorus_4_731e3d13bf5c.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-08T18:06:39.000Z",
+  "atualizadoEm": "2026-12-08T18:06:39.000Z"
  }
 ]
