@@ -6445,5 +6445,49 @@
     ],
     "criadoEm": "2026-12-08T20:14:21.000Z",
     "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "TC Electronic",
+    "modelo": "MojoMojo",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 699,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "TC Electronic MojoMojo, pedal de overdrive na caixa vinho. Controles de drive, level, bass e treble, chave de voz (voice) para escolher o caráter do ganho e true bypass. Overdrive de resposta dinâmica, que vai do crunch leve ao ganho mais encorpado.",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "TC Electronic MojoMojo",
+    "slug": "tc-electronic-mojomojo",
+    "status": "ativo",
+    "fotos": [
+      {
+        "p": "TC_Electronic_MojoMojo_1_8b90983d0a5a.jpg",
+        "m": "TC_Electronic_MojoMojo_1_8b90983d0a5a.jpg"
+      },
+      {
+        "p": "TC_Electronic_MojoMojo_2_4464513ab6d3.jpg",
+        "m": "TC_Electronic_MojoMojo_2_4464513ab6d3.jpg"
+      },
+      {
+        "p": "TC_Electronic_MojoMojo_3_13e912e60b0a.jpg",
+        "m": "TC_Electronic_MojoMojo_3_13e912e60b0a.jpg"
+      },
+      {
+        "p": "TC_Electronic_MojoMojo_4_747ed22c8999.jpg",
+        "m": "TC_Electronic_MojoMojo_4_747ed22c8999.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-09T02:01:52.000Z",
+    "atualizadoEm": "2026-12-09T02:01:52.000Z"
   }
 ]
