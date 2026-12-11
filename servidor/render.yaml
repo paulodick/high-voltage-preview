@@ -21,3 +21,11 @@ services:
         value: main
       - key: ORIGENS_PERMITIDAS
         sync: false
+      - key: BREVO_API_KEY
+        sync: false
+      - key: BREVO_REMETENTE_EMAIL
+        sync: false
+      - key: BREVO_REMETENTE_NOME
+        value: High Voltage Custom Shop
+      - key: BREVO_RESPONDER_PARA
+        sync: false
