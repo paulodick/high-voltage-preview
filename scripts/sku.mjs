@@ -1,32 +1,24 @@
 /**
- * Código (SKU) de cada peça, por tipo, cada um com a sua contagem:
- *   HVG-0001  guitarra / baixo     HVA-0001  amplificador
- *   HVP-0001  pedal                HVX-0001  acessório
- * O código é gravado na criação e nunca muda (é ele que vai no QR Code da etiqueta), mesmo que a
- * peça troque de tipo depois. Não é reaproveitado. Peças sem código recebem o próximo número do
- * seu tipo, na ordem em que foram cadastradas.
+ * Código de estoque de cada peça, por tipo, cada um com a sua contagem:
+ *   HVG-0001 guitarra · HVB-0001 baixo · HVA-0001 amplificador · HVP-0001 pedal · HVX-0001 acessório
+ * Fica no campo `codigo`, vai no QR Code da etiqueta, nunca muda depois de dado e não é reaproveitado.
+ * Peças sem código (pedais, amplificadores, acessórios e guitarras já vendidas) recebem o próximo
+ * número do seu tipo, na ordem em que foram cadastradas. Os códigos que já existem não são tocados.
  */
 export const PREFIXOS = { guitarras: 'HVG', amplificadores: 'HVA', pedais: 'HVP', acessorios: 'HVX' };
-export const SKU_RE = /^HV[GAPX]-\d{4,}$/;
+export const CODIGO_RE = /^HV[GBAPX]-\d{4,}$/;
 
-const prefixoDe = (p) => PREFIXOS[p.categoria] || 'HVX';
-const numeroDe = (sku) => (SKU_RE.test(sku || '') ? Number(sku.slice(4)) : 0);
-export const formatarSku = (prefixo, n) => `${prefixo}-${String(n).padStart(4, '0')}`;
-
-const maior = (lista, prefixo) => Math.max(0, ...lista.filter((p) => (p.sku || '').startsWith(prefixo + '-')).map((p) => numeroDe(p.sku)));
-
-/** Próximo código livre para uma peça nova da categoria (não altera a lista). */
-export function proximoSku(lista, categoria) {
-  const prefixo = PREFIXOS[categoria] || 'HVX';
-  return formatarSku(prefixo, maior(lista, prefixo) + 1);
-}
+export const prefixoDe = (p) => (p.baixo && p.categoria === 'guitarras' ? 'HVB' : PREFIXOS[p.categoria] || 'HVX');
+const numeroDe = (c) => (CODIGO_RE.test(c || '') ? Number(c.slice(4)) : 0);
+export const formatarCodigo = (prefixo, n) => `${prefixo}-${String(n).padStart(4, '0')}`;
+const maior = (lista, prefixo) => Math.max(0, ...lista.filter((p) => (p.codigo || '').startsWith(prefixo + '-')).map((p) => numeroDe(p.codigo)));
 
 /** Dá código às peças que ainda não têm. Altera a lista no lugar e devolve quantas receberam. */
-export function atribuirSkus(lista) {
-  const semSku = lista
+export function atribuirCodigos(lista) {
+  const sem = lista
     .map((p, i) => ({ p, i }))
-    .filter(({ p }) => !SKU_RE.test(p.sku || ''))
+    .filter(({ p }) => !CODIGO_RE.test(p.codigo || ''))
     .sort((a, b) => String(a.p.criadoEm || '').localeCompare(String(b.p.criadoEm || '')) || a.i - b.i);
-  for (const { p } of semSku) p.sku = proximoSku(lista, p.categoria);
-  return semSku.length;
+  for (const { p } of sem) p.codigo = formatarCodigo(prefixoDe(p), maior(lista, prefixoDe(p)) + 1);
+  return sem.length;
 }

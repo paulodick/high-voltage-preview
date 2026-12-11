@@ -15,7 +15,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { atribuirSkus } from './sku.mjs';
+import { atribuirCodigos } from './sku.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const WHATSAPP = '5511994735899';
@@ -91,7 +91,7 @@ function cardLi(p, pos) {
   const preco = Number(p.preco);
   const raio = itensRaioX(p).map(([k, v], i) => `<span style="--i:${i}"><b>${esc(k)}</b>${esc(p.card?.raioX ? v : recorta(v, 32))}</span>`).join('');
   const tag = p.card && 'tag' in p.card ? p.card.tag : (p.linhas || [])[0];
-  const busca = p.card?.busca ?? `${p.nomeCompleto} ${p.sub || ''} ${p.marca} ${p.ano || ''}`.toLowerCase().replace(/\s+$/, '') + ' ';
+  const busca = p.card?.busca ?? `${p.nomeCompleto} ${p.sub || ''} ${p.marca} ${p.ano || ''} ${p.codigo || ''}`.toLowerCase().replace(/\s+$/, '') + ' ';
   const foto = p.fotos[0];
   return (
     `<li><a class="card" href="produto/${p.slug}.html" data-cat="${p.categoria}" data-marca="${esc(p.marca)}" data-faixa="${faixaDe(preco)}" data-decada="${decadaDe(p.ano)}" data-origem="${esc(p.origem || '')}" data-linhas="${esc((p.linhas || []).join('|'))}" data-preco="${preco}" data-ano="${p.ano || ''}" data-pos="${p.card?.pos ?? pos}" data-busca="${esc(busca)}">\n` +
@@ -100,7 +100,7 @@ function cardLi(p, pos) {
     (tag ? `    <span class="card__tag">${esc(tag)}</span>` : '    ') + `<span class="card__on" aria-hidden="true">ON</span>\n` +
     `    <span class="card__ver" aria-hidden="true">Ver ficha técnica →</span></div>\n` +
     `  <div class="card__corpo">\n` +
-    `    <span class="card__marca">${esc(p.marca)}</span>\n` +
+    `    <span class="card__marca">${esc(p.marca)}${p.codigo ? `<span class="card__cod">${esc(p.codigo)}</span>` : ''}</span>\n` +
     `    <span class="card__nome">${esc(p.modelo)}</span>\n` +
     `    <span class="card__sub">${esc(subCard(p))}</span>\n` +
     (preco > 0
@@ -203,6 +203,7 @@ export function paginaProduto(p, todos, partes) {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: p.nomeCompleto,
+    ...(p.codigo ? { sku: p.codigo } : {}),
     brand: { '@type': 'Brand', name: p.marca },
     image: imgs,
     description: p.seo?.jsonld ?? p.nomeCompleto,
@@ -214,7 +215,7 @@ export function paginaProduto(p, todos, partes) {
   };
   const meta = p.seo?.meta ?? (preco > 0 ? `${p.nomeCompleto}. ${reais(preco)} ou ${reais(pix)} no Pix. Ficha técnica completa, fotos reais e procedência.` : `${p.nomeCompleto}. Preço sob consulta. Ficha técnica completa, fotos reais e procedência.`);
   const titulo = `${p.nomeCompleto} — High Voltage Custom Shop`;
-  const zapTxt = `Olá, High Voltage! Tenho interesse em: ${p.nomeCompleto}${preco > 0 ? ` (${reais(preco)})` : ''}.` + (p.lojaUrl ? ` ${p.lojaUrl}` : '');
+  const zapTxt = `Olá, High Voltage! Tenho interesse em: ${p.nomeCompleto}${p.codigo ? ` (cód. ${p.codigo})` : ''}${preco > 0 ? ` (${reais(preco)})` : ''}.` + (p.lojaUrl ? ` ${p.lojaUrl}` : '');
   const zap = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(zapTxt)}`;
   const chips = [];
   if (p.ano) chips.push(`<li${(p.anoVerm ?? (p.linhas || []).includes('Vintage')) ? ' class="verm"' : ''}>${esc(p.ano)}</li>`);
@@ -262,7 +263,7 @@ ${partes.cabecaFixa}
       <div class="galeria__miniaturas">${miniaturas}</div>
     </div>
     <div class="info">
-      <span class="card__marca">${esc(p.marca)}</span>
+      <span class="card__marca">${esc(p.marca)}${p.codigo ? `<span class="card__cod">${esc(p.codigo)}</span>` : ''}</span>
       <h1>${esc(p.modelo)}</h1>
       ${p.sub ? `<p class="info__sub">${esc(p.sub)}</p>` : ''}
       <p class="info__nome-completo">${esc(p.nomeCompleto)}</p>
@@ -426,10 +427,10 @@ export function construir(raiz) {
   const mudou = [];
   const arqProdutos = R('data', 'produtos.json');
   const produtos = fs.existsSync(arqProdutos) ? JSON.parse(ler(arqProdutos)) : [];
-  // toda peça precisa de um código (SKU) estável para o QR Code da etiqueta
-  if (atribuirSkus(produtos)) {
+  // toda peça precisa de um código estável para o QR Code da etiqueta
+  if (atribuirCodigos(produtos)) {
     const recuo = (ler(arqProdutos).match(/\n( +)\S/) || [, ' '])[1].length; // mantém o recuo do arquivo, para o diff mostrar só os códigos
-    if (gravar(arqProdutos, JSON.stringify(produtos, null, recuo) + '\n')) mudou.push('data/produtos.json (códigos SKU)');
+    if (gravar(arqProdutos, JSON.stringify(produtos, null, recuo) + '\n')) mudou.push('data/produtos.json (códigos das peças)');
   }
   const ativos = produtos.filter((p) => (p.status || 'ativo') === 'ativo');
   const antigos = fs.existsSync(R('data', 'gerados.json')) ? JSON.parse(ler(R('data', 'gerados.json'))) : { arquivos: [] };
@@ -506,7 +507,7 @@ export function construir(raiz) {
 
   // endereço curto do QR Code: p/HVG-0001/ leva para a ficha (ou para o catálogo, se a peça já foi vendida)
   for (const p of produtos) {
-    const arq = `p/${p.sku}/index.html`;
+    const arq = `p/${p.codigo}/index.html`;
     esperados.add(arq);
     if (gravar(R(arq), paginaCodigo(p))) mudou.push(arq);
   }

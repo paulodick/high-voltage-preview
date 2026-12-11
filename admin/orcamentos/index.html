@@ -1009,12 +1009,12 @@ function carregarEstoque(){
 }
 function listaEstoque(q){
   var t=String(q||'').toLowerCase().trim();
-  var ls=ESTOQUE.filter(function(p){return !t||(p.nomeCompleto+' '+p.marca+' '+p.categoria).toLowerCase().indexOf(t)>-1}).slice(0,60);
+  var ls=ESTOQUE.filter(function(p){return !t||(p.nomeCompleto+' '+p.marca+' '+p.categoria+' '+(p.codigo||'')).toLowerCase().indexOf(t)>-1}).slice(0,60);
   if(!ls.length)return '<div class="empty">Nenhuma peça encontrada.</div>';
   return ls.map(function(p){
     return '<button type="button" class="svc" data-act="est-add" data-slug="'+esc(p.slug)+'" style="width:100%;text-align:left;display:flex;gap:10px;align-items:center;margin:0 0 6px">'+
       '<img src="../../img/mini/'+esc(p.fotos[0].m)+'" alt="" width="56" height="45" style="object-fit:cover;border-radius:6px;flex:none">'+
-      '<span style="flex:1">'+esc(p.nomeCompleto)+'</span><em>'+(p.preco>0?brl(Math.round(p.preco*100)):'sob consulta')+'</em></button>'}).join('');
+      '<span style="flex:1">'+(p.codigo?'<small style="color:var(--muted);margin-right:6px">'+esc(p.codigo)+'</small>':'')+esc(p.nomeCompleto)+'</span><em>'+(p.preco>0?brl(Math.round(p.preco*100)):'sob consulta')+'</em></button>'}).join('');
 }
 function abrirEstoque(){
   carregarEstoque().then(function(){
@@ -1025,7 +1025,7 @@ document.addEventListener('input',function(e){if(e.target.matches&&e.target.matc
 function addDoEstoque(slug){
   var p=(ESTOQUE||[]).filter(function(x){return x.slug===slug})[0];if(!p)return;
   var ja=orc.itens.filter(function(i){return i.slug===slug})[0];
-  if(ja){ja.qtd=(Number(ja.qtd)||1)+1;dirty=true}else addItem('produto',p.nomeCompleto,1,Math.round(p.preco*100),{tipo:EST_TIPO[p.categoria]||'guitarra',slug:slug});
+  if(ja){ja.qtd=(Number(ja.qtd)||1)+1;dirty=true}else addItem('produto',p.nomeCompleto+(p.codigo?' ('+p.codigo+')':''),1,Math.round(p.preco*100),{tipo:EST_TIPO[p.categoria]||'guitarra',slug:slug});
   if(!orc.produto){orc.produto=true;renderKinds()}
   refreshKind('produto');toast('Adicionado: '+p.nomeCompleto);
 }

@@ -72,24 +72,30 @@ assert.equal(r.s, 400); console.log('✓ sem foto barrado:', r.j.erro);
 
 // publicar (com um conflito forçado: tem que repetir sozinho)
 forcarConflito = 1;
-const prod = { categoria: 'guitarras', marca: 'Gibson', modelo: 'Les Paul Standard', sub: "'60s", ano: '2019', origem: 'EUA', preco: 18500, linhas: ['Standard'], lojaUrl: 'https://highvoltageguitarshop.com/p/1', geral: [{ k: 'Tipo', v: 'Solid body' }], specs: [{ grupo: 'Corpo', itens: [{ k: 'Madeira do corpo', v: 'Mogno' }] }] };
+const prod = { categoria: 'guitarras', marca: 'Gibson', modelo: 'Les Paul Standard', sub: "'60s", ano: '2019', origem: 'EUA', preco: 18500, linhas: ['Standard'], lojaUrl: 'https://highvoltageguitarshop.com/p/1', geral: [{ k: 'Tipo', v: 'Solid body' }], specs: [{ grupo: 'Corpo', itens: [{ k: 'Madeira do corpo', v: 'Mogno' }] }], historia: 'A Les Paul nasceu na Gibson em 1952, desenvolvida com o guitarrista Les Paul, e virou referência do rock.' };
+r = await api('POST', '/api/publicar', { produto: { ...prod, historia: '' }, fotos: [{ prod: jpeg, mini: jpeg }] }, token);
+assert.equal(r.s, 400); assert.match(r.j.erro, /história/); console.log('✓ guitarra sem história barrada:', r.j.erro);
+r = await api('POST', '/api/publicar', { produto: { categoria: 'pedais', marca: 'Boss', modelo: 'DS-1', preco: 400 }, fotos: [{ prod: jpeg, mini: jpeg }] }, token);
+assert.equal(r.s, 200); console.log('✓ pedal não exige história e ganha código HVP-0001'); assert.equal(JSON.parse(arvoreAtual().get('data/produtos.json')).find((x) => x.slug === r.j.slug).codigo, 'HVP-0001'); const slugPedal = r.j.slug;
 r = await api('POST', '/api/publicar', { produto: prod, fotos: [{ prod: jpeg, mini: jpeg }, { prod: jpeg + 'AA', mini: jpeg }] }, token);
 assert.equal(r.s, 200, JSON.stringify(r.j)); assert.equal(r.j.slug, 'gibson-les-paul-standard-60s-2019');
 let lista = JSON.parse(arvoreAtual().get('data/produtos.json'));
-assert.equal(lista.length, 1); assert.equal(lista[0].fotos.length, 2);
+lista = lista.filter((x) => x.slug !== slugPedal); assert.equal(lista.length, 1); assert.equal(lista[0].fotos.length, 2); assert.equal(lista[0].codigo, 'HVG-0001'); assert.equal(JSON.parse(arvoreAtual().get('data/produtos.json')).find((x) => x.slug === slugPedal).codigo, 'HVP-0001'); await api('POST', `/api/produtos/${slugPedal}/status`, { status: 'removido' }, token);
 for (const f of lista[0].fotos) { assert.ok(arvoreAtual().has('img/prod/' + f.p)); assert.ok(arvoreAtual().has('img/mini/' + f.m)); }
 console.log('✓ publicou em UM commit (com conflito repetido sozinho):', commits.get(head).message);
-assert.equal(r.j.sku, 'HVG-0001'); assert.equal(lista[0].sku, 'HVG-0001'); console.log('✓ peça nova recebe o código HVG-0001');
 
 // slug duplicado
 r = await api('POST', '/api/publicar', { produto: prod, fotos: [{ prod: jpeg, mini: jpeg }] }, token);
 assert.equal(r.j.slug, 'gibson-les-paul-standard-60s-2019-2'); console.log('✓ slug repetido vira -2');
-assert.equal(r.j.sku, 'HVG-0002'); console.log('✓ segunda guitarra recebe HVG-0002');
-
-// outro tipo tem contagem própria
-r = await api('POST', '/api/publicar', { produto: { ...prod, categoria: 'pedais', marca: 'Boss', modelo: 'DS-1', sub: '', ano: '', origem: '' }, fotos: [{ prod: jpeg, mini: jpeg }] }, token);
-assert.equal(r.s, 200, JSON.stringify(r.j)); assert.equal(r.j.sku, 'HVP-0001'); console.log('✓ pedal começa em HVP-0001 (contagem separada)');
-await api('POST', `/api/produtos/${r.j.slug}/status`, { status: 'removido' }, token); // não interfere nos testes seguintes
+let todas = JSON.parse(arvoreAtual().get('data/produtos.json'));
+assert.equal(todas.find((x) => x.slug === r.j.slug).codigo, 'HVG-0002');
+r = await api('POST', '/api/publicar', { produto: { ...prod, modelo: 'Thunderbird', baixo: true }, fotos: [{ prod: jpeg, mini: jpeg }] }, token);
+assert.equal(r.s, 200); todas = JSON.parse(arvoreAtual().get('data/produtos.json'));
+assert.equal(todas.find((x) => x.slug === r.j.slug).codigo, 'HVB-0001'); const slugBaixo = r.j.slug;
+r = await api('POST', '/api/publicar', { slug: slugBaixo, produto: { ...prod, modelo: 'Thunderbird', baixo: true, preco: 1 }, fotos: [], fotosMantidas: [todas.find((x) => x.slug === slugBaixo).fotos[0].p] }, token);
+assert.equal(r.s, 200); assert.equal(JSON.parse(arvoreAtual().get('data/produtos.json')).find((x) => x.slug === slugBaixo).codigo, 'HVB-0001');
+await api('POST', `/api/produtos/${slugBaixo}/status`, { status: 'removido' }, token);
+console.log('✓ códigos: HVG-0001, HVG-0002, HVB-0001 (baixo), código não muda ao editar');
 
 // editar: trocar preço, tirar 1ª foto, manter a 2ª
 const fotoB = lista[0].fotos[1].p;
@@ -98,7 +104,6 @@ assert.equal(r.s, 200, JSON.stringify(r.j));
 lista = JSON.parse(arvoreAtual().get('data/produtos.json'));
 assert.equal(lista[0].preco, 17900); assert.equal(lista[0].fotos.length, 1); assert.ok(!arvoreAtual().has('img/prod/' + lista[0].fotos[0].p.replace(fotoB, 'x')));
 console.log('✓ edição: preço novo, foto removida do repositório');
-assert.equal(lista[0].sku, 'HVG-0001'); console.log('✓ editar não muda o código (o QR impresso continua valendo)');
 
 // vendido / reativar / remover
 r = await api('POST', `/api/produtos/${lista[0].slug}/status`, { status: 'vendido' }, token); assert.equal(r.s, 200);

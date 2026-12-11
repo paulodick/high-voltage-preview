@@ -116,6 +116,8 @@ a.btn{color:var(--tx)}
       <h3 style="margin-bottom:10px">2. Identificação</h3>
       <label class="c">Tipo de peça</label>
       <div class="cats" id="cats"></div>
+      <label id="baixoBox" class="c" style="display:none;margin-top:8px;text-transform:none;letter-spacing:0"><input type="checkbox" id="baixo" style="width:auto;margin-right:6px">É um baixo (o código será HVB-0001 em diante; guitarra usa HVG)</label>
+      <p id="codigoInfo" class="c" style="margin-top:6px"></p>
       <div class="grid g3" style="margin-top:12px">
         <div><label class="c" for="marca">Marca *</label><input id="marca" type="text" list="marcas" placeholder="Fender"></div>
         <div><label class="c" for="modelo">Modelo *</label><input id="modelo" type="text" placeholder="American Standard Stratocaster"></div>
@@ -149,7 +151,7 @@ a.btn{color:var(--tx)}
 
     <div class="card">
       <h3 style="margin-bottom:10px">4. História e venda</h3>
-      <label class="c" for="hist">A história da peça (opcional — separe parágrafos com uma linha em branco)</label>
+      <label class="c" for="hist">A história da peça <span id="histObr">(obrigatória para guitarras e baixos)</span> — separe parágrafos com uma linha em branco</label>
       <textarea id="hist"></textarea>
       <div style="margin-top:12px"><label class="c" for="loja">Link na loja virtual (opcional)</label>
         <input id="loja" type="url" placeholder="https://highvoltageguitarshop.com/...">
@@ -199,11 +201,11 @@ function abrirLista(){tela('telaLista');msg('msgLista','','');
 function desenharLista(){var l=$('lista');l.innerHTML='';$('vazio').hidden=estado.produtos.length>0;
   estado.produtos.slice().reverse().forEach(function(p){
     var d=document.createElement('div');d.className='item';
-    d.innerHTML='<img alt="" src="../img/mini/'+esc(p.fotos[0].m)+'"><div><b>'+esc(p.nomeCompleto)+'</b>'+(p.status==='vendido'?'<span class="tag v">Vendida (oculta no site)</span>':'')+'<br><small>'+(p.sku?'<b>'+esc(p.sku)+'</b> · ':'')+(p.preco>0?reais(p.preco):'sob consulta')+' · '+esc(p.categoria)+'</small></div><div class="acoes"></div>';
+    d.innerHTML='<img alt="" src="../img/mini/'+esc(p.fotos[0].m)+'"><div><b>'+esc(p.nomeCompleto)+'</b>'+(p.codigo?' <span class="tag">'+esc(p.codigo)+'</span>':'')+(p.status==='vendido'?'<span class="tag v">Vendida (oculta no site)</span>':'')+'<br><small>'+(p.preco>0?reais(p.preco):'sob consulta')+' · '+esc(p.categoria)+'</small></div><div class="acoes"></div>';
     var ac=d.querySelector('.acoes');
     function b(t,f,cls){var x=document.createElement('button');x.className='btn mini '+(cls||'sec');x.textContent=t;x.onclick=f;ac.appendChild(x)}
     b('Editar',function(){abrirForm(p)});
-    if(p.sku)b('Etiqueta',function(){location.href='etiquetas/?sku='+encodeURIComponent(p.sku)});
+    if(p.codigo)b('Etiqueta',function(){location.href='etiquetas/?codigo='+encodeURIComponent(p.codigo)});
     if(p.status==='vendido')b('Voltar ao site',function(){status(p,'ativo')});else b('Marcar vendida',function(){if(confirm('Marcar como vendida? Ela sai do site.'))status(p,'vendido')});
     b('Excluir',function(){if(confirm('Excluir de vez "'+p.nomeCompleto+'"? Isso apaga também as fotos e não dá para desfazer pelo painel.'))status(p,'removido')});
     l.appendChild(d)})}
@@ -213,7 +215,8 @@ function sugerirMarcas(){var m={};estado.produtos.forEach(function(p){m[p.marca]
 
 /* ---- formulário ---- */
 function desenharCats(){$('cats').innerHTML=CATS.map(function(c){return '<label><input type="radio" name="cat" value="'+c[0]+'"'+(estado.cat===c[0]?' checked':'')+'>'+c[1]+'</label>'}).join('');
-  $('cats').onchange=function(e){var antes=estado.cat;estado.cat=e.target.value;if(semFicha())montarGrupos(estado.cat)}}
+  $('cats').onchange=function(e){var antes=estado.cat;estado.cat=e.target.value;if(semFicha())montarGrupos(estado.cat);mostrarBaixo()}}
+function mostrarBaixo(){$('baixoBox').style.display=estado.cat==='guitarras'?'block':'none';$('histObr').style.display=estado.cat==='guitarras'?'inline':'none'}
 function desenharSelos(){$('selos').innerHTML=SELOS.map(function(s){return '<button type="button" aria-pressed="'+(estado.selos.indexOf(s)>-1)+'" data-s="'+esc(s)+'">'+esc(s)+'</button>'}).join('');
   $('selos').onclick=function(e){var s=e.target.getAttribute('data-s');if(!s)return;var i=estado.selos.indexOf(s);if(i>-1)estado.selos.splice(i,1);else estado.selos.push(s);desenharSelos()}}
 function linhaHTML(k,v,ph){return '<div class="linha"><input type="text" class="k" placeholder="Item" value="'+esc(k)+'"><input type="text" class="v" placeholder="'+esc(ph||'Valor')+'" value="'+esc(v)+'"><button type="button" class="btn sec mini rm" aria-label="Remover linha">✕</button></div>'}
@@ -234,7 +237,8 @@ function abrirForm(p){estado.slug=p?p.slug:null;estado.cat=p?p.categoria:'guitar
   $('tituloForm').textContent=p?'Editar peça':'Nova peça';msg('msgForm','','');
   ['marca','modelo','sub','ano','origem','preco','acab','hist','loja'].forEach(function(id){$(id).value=''});$('prazo').value='0';
   if(p){$('marca').value=p.marca;$('modelo').value=p.modelo;$('sub').value=p.sub||'';$('ano').value=p.ano||'';$('origem').value=p.origem||'';$('preco').value=p.preco>0?p.preco:'';$('acab').value=p.acabamento||'';$('hist').value=p.historia||'';$('loja').value=p.lojaUrl||'';$('prazo').value=p.prazoDias||0}
-  desenharCats();desenharSelos();desenharFotos();precoVivo();
+  $('baixo').checked=!!(p&&p.baixo);$('codigoInfo').textContent=p&&p.codigo?'Código desta peça: '+p.codigo:'O código da peça (HVG, HVB, HVA, HVP ou HVX, conforme o tipo) é gerado automaticamente ao publicar.';
+  desenharCats();mostrarBaixo();desenharSelos();desenharFotos();precoVivo();
   $('geral').innerHTML='';(p&&p.geral&&p.geral.length?p.geral:[{k:'Tipo',v:''}]).forEach(function(i){addLinha($('geral'),i.k,i.v)});
   $('grupos').innerHTML='';if(p&&p.specs&&p.specs.length)p.specs.forEach(function(g){addGrupo(g.grupo,g.itens)});else montarGrupos(estado.cat);
   tela('telaForm')}
@@ -261,12 +265,12 @@ function desenharFotos(){var c=$('fotos');c.innerHTML='';estado.fotos.forEach(fu
 function coletar(cont){var o=[];cont.querySelectorAll('.linha').forEach(function(l){var k=l.querySelector('.k').value.trim(),v=l.querySelector('.v').value.trim();if(k&&v)o.push({k:k,v:v})});return o}
 $('form').onsubmit=function(e){e.preventDefault();msg('msgForm','','');
   var preco=parseFloat($('preco').value);if(isNaN(preco))preco=0;
-  var er=[];if(!$('marca').value.trim())er.push('a marca');if(!$('modelo').value.trim())er.push('o modelo');if(!estado.fotos.length)er.push('pelo menos uma foto');
+  var er=[];if(!$('marca').value.trim())er.push('a marca');if(!$('modelo').value.trim())er.push('o modelo');if(!estado.fotos.length)er.push('pelo menos uma foto');if(estado.cat==='guitarras'&&$('hist').value.trim().length<40)er.push('a história da guitarra (mínimo de 40 letras)');
   if(er.length){msg('msgForm','er','Falta informar: '+er.join(', ')+'.');return}
   if($('ano').value&&!/^\d{4}$/.test($('ano').value.trim())){msg('msgForm','er','O ano precisa ter 4 dígitos (ex.: 1991).');return}
   var specs=[];$('grupos').querySelectorAll('.grupo').forEach(function(g){var it=coletar(g.querySelector('.gl'));var n=g.querySelector('.gn').value.trim();if(n&&it.length)specs.push({grupo:n,itens:it})});
   var corpo={slug:estado.slug||undefined,
-    produto:{categoria:estado.cat,marca:$('marca').value,modelo:$('modelo').value,sub:$('sub').value,ano:$('ano').value,origem:$('origem').value,preco:preco,linhas:estado.selos,acabamento:$('acab').value,prazoDias:parseInt($('prazo').value,10)||0,lojaUrl:$('loja').value.trim(),historia:$('hist').value,geral:coletar($('geral')),specs:specs},
+    produto:{categoria:estado.cat,marca:$('marca').value,modelo:$('modelo').value,sub:$('sub').value,ano:$('ano').value,origem:$('origem').value,preco:preco,linhas:estado.selos,acabamento:$('acab').value,prazoDias:parseInt($('prazo').value,10)||0,lojaUrl:$('loja').value.trim(),historia:$('hist').value,baixo:estado.cat==='guitarras'&&$('baixo').checked,geral:coletar($('geral')),specs:specs},
     fotos:estado.fotos.filter(function(f){return f.nova}).map(function(f){return f.nova}),
     fotosMantidas:estado.fotos.filter(function(f){return f.antiga}).map(function(f){return f.antiga})};
   var b=$('publicar');b.disabled=true;b.textContent='Publicando…';

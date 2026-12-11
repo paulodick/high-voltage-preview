@@ -47,7 +47,7 @@ input:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--verm2);
 .etq .marca img{height:13mm;width:auto;display:block}
 .etq .qr{width:36mm;height:36mm;margin-top:3mm;background:#fffdf7;border-radius:1.5mm;flex:none;padding:1mm;display:flex}
 .etq .qr svg{width:100%;height:100%;display:block}
-.etq .sku{font:800 5.4mm/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;margin-top:2.6mm;flex:none}
+.etq .cod{font:800 5.4mm/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;margin-top:2.6mm;flex:none}
 .etq .nome{margin:1.4mm 3mm 0;text-align:center;line-height:1.15;flex:none}
 .etq .nome b{display:block;font-size:2.6mm;letter-spacing:.14em;text-transform:uppercase;color:#6b2a14}
 .etq .nome span{display:block;font-size:3.1mm;font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -134,7 +134,7 @@ function baseInicial(){
   return location.href.replace(/[?#].*$/,'').replace(/\/admin\/etiquetas\/?(index\.html)?$/,'');
 }
 function baseAtual(){return $('base').value.trim().replace(/\/+$/,'')}
-function urlDe(p){return baseAtual()+'/p/'+p.sku+'/'}
+function urlDe(p){return baseAtual()+'/p/'+p.codigo+'/'}
 function avisarBase(){
   var b=baseAtual(),a=$('avisoBase'),t='';
   if(!/^https:\/\//.test(b))t='O endereço precisa começar com https://';
@@ -152,15 +152,15 @@ function etiquetaHTML(p,papel){
   return '<div class="etq'+(papel==='branco'?' branco':'')+'">'
    +'<div class="furo"></div>'
    +'<div class="marca"><img alt="High Voltage Custom Shop" src="../../img/logo.png"></div>'
-   +'<div class="qr" role="img" aria-label="QR Code da peça '+esc(p.sku)+'">'+qrSvg(urlDe(p))+'</div>'
-   +'<div class="sku">'+esc(p.sku)+'</div>'
+   +'<div class="qr" role="img" aria-label="QR Code da peça '+esc(p.codigo)+'">'+qrSvg(urlDe(p))+'</div>'
+   +'<div class="cod">'+esc(p.codigo)+'</div>'
    +'<div class="nome"><b>'+esc(marcaTexto(p))+'</b><span>'+esc(modeloTexto(p))+'</span></div>'
    +'<div class="rodape">Aponte a câmera do celular<br>Preço e ficha completa</div>'
    +'</div>';
 }
 
 function visiveis(){return estado.lista.filter(function(p){
-  if(!p.sku)return false;
+  if(!p.codigo)return false;
   if(!estado.mostrarVendidas&&p.status==='vendido')return false;
   return estado.cat==='todas'||p.categoria===estado.cat})}
 function desenharChips(){
@@ -170,13 +170,13 @@ function desenharChips(){
 function desenharPecas(){
   var v=visiveis();
   $('pecas').innerHTML=v.length?v.map(function(p){
-    return '<label class="'+(p.status==='vendido'?'vend':'')+'"><input type="checkbox" data-s="'+esc(p.sku)+'"'+(estado.marcadas[p.sku]?' checked':'')+'>'
-     +'<code>'+esc(p.sku)+'</code><span>'+esc(p.nomeCompleto)+'<small>'+esc(p.categoria)+(p.status==='vendido'?' · vendida':'')+'</small></span></label>'}).join('')
+    return '<label class="'+(p.status==='vendido'?'vend':'')+'"><input type="checkbox" data-s="'+esc(p.codigo)+'"'+(estado.marcadas[p.codigo]?' checked':'')+'>'
+     +'<code>'+esc(p.codigo)+'</code><span>'+esc(p.nomeCompleto)+'<small>'+esc(p.categoria)+(p.status==='vendido'?' · vendida':'')+'</small></span></label>'}).join('')
    :'<p class="dica">Nenhuma peça neste filtro.</p>';
 }
 function papel(){return document.body.classList.contains('papel-kraft')?'kraft':'branco'}
 function desenharFolha(){
-  var sel=estado.lista.filter(function(p){return estado.marcadas[p.sku]});
+  var sel=estado.lista.filter(function(p){return estado.marcadas[p.codigo]});
   $('conta').textContent=sel.length?sel.length+(sel.length===1?' etiqueta':' etiquetas')+' · '+Math.ceil(sel.length/9)+(Math.ceil(sel.length/9)===1?' folha A4':' folhas A4'):'Marque ao menos uma peça';
   $('imprimir').disabled=!sel.length;
   var pp=papel();
@@ -189,8 +189,8 @@ $('chips').onclick=function(e){var b=e.target.closest('button');if(!b)return;
   if(b.dataset.v){estado.mostrarVendidas=!estado.mostrarVendidas}else{estado.cat=b.dataset.c}
   desenharChips();desenharPecas()};
 $('pecas').onchange=function(e){var i=e.target;if(i.dataset.s){if(i.checked)estado.marcadas[i.dataset.s]=1;else delete estado.marcadas[i.dataset.s];desenharFolha()}};
-$('todas').onclick=function(){visiveis().forEach(function(p){estado.marcadas[p.sku]=1});desenharPecas();desenharFolha()};
-$('nenhuma').onclick=function(){visiveis().forEach(function(p){delete estado.marcadas[p.sku]});desenharPecas();desenharFolha()};
+$('todas').onclick=function(){visiveis().forEach(function(p){estado.marcadas[p.codigo]=1});desenharPecas();desenharFolha()};
+$('nenhuma').onclick=function(){visiveis().forEach(function(p){delete estado.marcadas[p.codigo]});desenharPecas();desenharFolha()};
 $('papel').onclick=function(e){var b=e.target.closest('button');if(!b)return;
   document.body.classList.toggle('papel-kraft',b.dataset.p==='kraft');
   Array.prototype.forEach.call($('papel').children,function(x){x.setAttribute('aria-pressed',x===b)});desenharFolha()};
@@ -206,9 +206,9 @@ else{
      return r.json().then(function(j){if(!r.ok)throw new Error(j.erro||('Erro '+r.status));return j})})
    .then(function(l){if(!l)return;
      estado.lista=l;$('tudo').hidden=false;
-     var so=params.get('sku');
+     var so=params.get('codigo');
      if(so){estado.cat='todas';estado.mostrarVendidas=true;estado.marcadas[so]=1}
-     else l.forEach(function(p){if(p.sku&&p.status!=='vendido'&&p.categoria==='guitarras')estado.marcadas[p.sku]=1});
+     else l.forEach(function(p){if(p.codigo&&p.status!=='vendido'&&p.categoria==='guitarras')estado.marcadas[p.codigo]=1});
      tudo()})
    .catch(function(er){$('tudo').hidden=false;$('msg').innerHTML='<div class="msg" role="alert">'+esc(er.message)+'</div>'});
 }
