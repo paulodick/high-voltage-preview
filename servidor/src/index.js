@@ -7,6 +7,15 @@ import { criarGithub } from './github.js';
 const ARQ_PRODUTOS = 'data/produtos.json';
 const CATEGORIAS = ['guitarras', 'amplificadores', 'pedais', 'acessorios'];
 
+// Código (SKU) da peça por tipo: HVG (guitarra/baixo), HVA (amplificador), HVP (pedal), HVX (acessório).
+// Vai no QR Code da etiqueta: nunca muda e não é reaproveitado. (mesma regra de scripts/sku.mjs, que dá código às peças antigas)
+const PREFIXOS_SKU = { guitarras: 'HVG', amplificadores: 'HVA', pedais: 'HVP', acessorios: 'HVX' };
+const numeroSku = (sku) => (/^HV[GAPX]-\d{4,}$/.test(sku || '') ? Number(String(sku).slice(4)) : 0);
+export const proximoSku = (lista, categoria) => {
+  const pre = PREFIXOS_SKU[categoria] || 'HVX';
+  const maior = Math.max(0, ...lista.filter((x) => String(x.sku || '').startsWith(pre + '-')).map((x) => numeroSku(x.sku)));
+  return `${pre}-${String(maior + 1).padStart(4, '0')}`;
+};
 export const slugify = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const igual = (a, b) => { const x = Buffer.from(String(a)); const y = Buffer.from(String(b)); return x.length === y.length && crypto.timingSafeEqual(x, y); };
 const txt = (v, n = 400) => String(v ?? '').trim().slice(0, n);
@@ -90,6 +99,7 @@ export function criarApp(cfg) {
       }
       let sha;
       let slugFinal = edicao;
+      let skuFinal;
       sha = await gh.commitar(`Admin: ${edicao ? 'atualiza' : 'publica'} ${p.nomeCompleto}`, async () => {
         const lista = await lerLista();
         const antigo = edicao ? lista.find((x) => x.slug === edicao) : null;
@@ -112,12 +122,13 @@ export function criarApp(cfg) {
           mantidas = [...mantidas, { p: nome, m: nome }];
         }
         if (!mantidas.length) { const e = new Error('Envie pelo menos uma foto.'); e.status = 400; throw e; }
-        const registro = { ...p, slug, status: antigo?.status || 'ativo', fotos: mantidas, criadoEm: antigo?.criadoEm || new Date().toISOString(), atualizadoEm: new Date().toISOString() };
+        const registro = { ...p, slug, sku: antigo?.sku || proximoSku(lista, p.categoria), status: antigo?.status || 'ativo', fotos: mantidas, criadoEm: antigo?.criadoEm || new Date().toISOString(), atualizadoEm: new Date().toISOString() };
         const nova = antigo ? lista.map((x) => (x.slug === slug ? registro : x)) : [...lista, registro];
+        skuFinal = registro.sku;
         arquivos.push({ caminho: ARQ_PRODUTOS, conteudo: gravaLista(nova) });
         return arquivos;
       });
-      r.json({ ok: true, slug: slugFinal, commit: sha });
+      r.json({ ok: true, slug: slugFinal, sku: skuFinal, commit: sha });
     } catch (e) { r.status(e.status && e.status < 500 && e.status !== 422 ? e.status : 502).json({ erro: e.message }); }
   });
 

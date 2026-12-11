@@ -57,7 +57,8 @@
       "pos": 31
     },
     "criadoEm": "099969",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVX-0001"
   },
   {
     "slug": "encordoamento-guitarra-la-bella-pure-vintage-1046-nickel",
@@ -159,7 +160,8 @@
       "pos": 30
     },
     "criadoEm": "099970",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVX-0002"
   },
   {
     "slug": "encordoamento-la-bella-pure-vintage-p-guitarra-xl-9-42",
@@ -261,7 +263,8 @@
       "pos": 29
     },
     "criadoEm": "099971",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVX-0003"
   },
   {
     "slug": "orange-ad30-twin-channel-made-in-uk-2005",
@@ -408,7 +411,8 @@
       "pos": 28
     },
     "criadoEm": "099972",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVA-0001"
   },
   {
     "slug": "marshall-jvm210c-100-watts-2x12-combo-made-in-england-2014",
@@ -576,7 +580,8 @@
       "pos": 27
     },
     "criadoEm": "099973",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVA-0002"
   },
   {
     "slug": "gabinete-k-amp-k-4x12-vox-style-celestion-uk",
@@ -708,7 +713,8 @@
       "pos": 26
     },
     "criadoEm": "099974",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVA-0003"
   },
   {
     "slug": "laney-ironheart-30-irt30-112-made-in-uk",
@@ -796,7 +802,8 @@
       "pos": 25
     },
     "criadoEm": "099975",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVA-0004"
   },
   {
     "slug": "orange-dual-terror-30w-tube-head",
@@ -933,7 +940,8 @@
       "pos": 24
     },
     "criadoEm": "099976",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVA-0005"
   },
   {
     "slug": "peavey-windsor-412-cabinet",
@@ -1009,7 +1017,8 @@
       "pos": 23
     },
     "criadoEm": "099977",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVA-0006"
   },
   {
     "slug": "two-notes-revolt-guitar-analog-amp-sim",
@@ -1091,7 +1100,8 @@
       "pos": 22
     },
     "criadoEm": "099978",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVP-0001"
   },
   {
     "slug": "dunlop-cry-baby-classic-wah-gcb-95f-fasel-inductor",
@@ -1159,7 +1169,8 @@
       "pos": 21
     },
     "criadoEm": "099979",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVP-0002"
   },
   {
     "slug": "barber-electronics-direct-drive",
@@ -1237,7 +1248,8 @@
       "pos": 20
     },
     "criadoEm": "099980",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVP-0003"
   },
   {
     "slug": "carl-martin-dual-injection-dual-boost",
@@ -1315,7 +1327,8 @@
       "pos": 19
     },
     "criadoEm": "099981",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVP-0004"
   },
   {
     "slug": "suhr-dual-boost-pedal",
@@ -1385,7 +1398,8 @@
       "pos": 18
     },
     "criadoEm": "099982",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVP-0005"
   },
   {
     "slug": "gibson-les-paul-custom-wr-wine-red-1986",
@@ -1538,7 +1552,8 @@
     },
     "criadoEm": "099983",
     "origemMigracao": true,
-    "atualizadoEm": "2026-12-07T22:06:45.788Z"
+    "atualizadoEm": "2026-12-07T22:06:45.788Z",
+    "sku": "HVG-0001"
   },
   {
     "slug": "fender-american-professional-dark-night-2022",
@@ -1717,7 +1732,8 @@
     },
     "criadoEm": "099984",
     "origemMigracao": true,
-    "atualizadoEm": "2026-12-07T22:06:45.788Z"
+    "atualizadoEm": "2026-12-07T22:06:45.788Z",
+    "sku": "HVG-0002"
   },
   {
     "slug": "washburn-mg-142fr-natural-1995-u-s-a",
@@ -1881,7 +1897,8 @@
       "pos": 15
     },
     "criadoEm": "099985",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVG-0003"
   },
   {
     "slug": "gibson-es-225t-sunburst-1956-vintage",
@@ -2073,7 +2090,8 @@
       "pos": 14
     },
     "criadoEm": "099986",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVG-0004"
   },
   {
     "slug": "nash-guitars-t52-mary-kay-white-heavy-relic-made-in-u-s-a-2012",
@@ -2267,7 +2285,8 @@
     },
     "criadoEm": "099987",
     "origemMigracao": true,
-    "atualizadoEm": "2026-12-07T22:06:45.788Z"
+    "atualizadoEm": "2026-12-07T22:06:45.788Z",
+    "sku": "HVG-0005"
   },
   {
     "slug": "gibson-les-paul-standard-high-performance-mojave-fade-2018",
@@ -2453,7 +2472,8 @@
     },
     "criadoEm": "099988",
     "origemMigracao": true,
-    "atualizadoEm": "2026-12-07T22:06:45.788Z"
+    "atualizadoEm": "2026-12-07T22:06:45.788Z",
+    "sku": "HVG-0006"
   },
   {
     "slug": "fender-custom-shop-1956-stratocaster-nos-white-blonde-2006",
@@ -2625,7 +2645,8 @@
       "pos": 11
     },
     "criadoEm": "099989",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVG-0007"
   },
   {
     "slug": "fender-custom-shop-1960-stratocaster-relic-olympic-white-2011-time-machine",
@@ -2819,7 +2840,8 @@
     },
     "criadoEm": "099990",
     "origemMigracao": true,
-    "atualizadoEm": "2026-12-07T22:06:45.788Z"
+    "atualizadoEm": "2026-12-07T22:06:45.788Z",
+    "sku": "HVG-0008"
   },
   {
     "slug": "fender-american-standard-stratocaster-3-color-sunburst-1991",
@@ -3000,7 +3022,8 @@
     },
     "criadoEm": "099991",
     "origemMigracao": true,
-    "atualizadoEm": "2026-12-07T22:06:45.788Z"
+    "atualizadoEm": "2026-12-07T22:06:45.788Z",
+    "sku": "HVG-0009"
   },
   {
     "slug": "gretsch-fsr-g5420tg-white-electromatic-hollowbody-singlecut-made-in-korea-2016",
@@ -3173,7 +3196,8 @@
       "pos": 8
     },
     "criadoEm": "099992",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVG-0010"
   },
   {
     "slug": "gibson-explorer-sammy-hagar-signature-red-rocker-limited-edition-2011-1-of-250",
@@ -3358,7 +3382,8 @@
       "pos": 7
     },
     "criadoEm": "099993",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVG-0011"
   },
   {
     "slug": "fender-custom-shop-custom-deluxe-telecaster-cherry-sunburst-2012",
@@ -3532,7 +3557,8 @@
     },
     "criadoEm": "099994",
     "origemMigracao": true,
-    "atualizadoEm": "2026-12-07T22:06:45.788Z"
+    "atualizadoEm": "2026-12-07T22:06:45.788Z",
+    "sku": "HVG-0012"
   },
   {
     "slug": "washburn-nuno-bettencourt-n4xx-aniverssary-limited-edition-production-run-29100",
@@ -3708,7 +3734,8 @@
     },
     "criadoEm": "099995",
     "origemMigracao": true,
-    "atualizadoEm": "2026-12-08T18:03:45.301Z"
+    "atualizadoEm": "2026-12-08T18:03:45.301Z",
+    "sku": "HVG-0013"
   },
   {
     "slug": "gibson-murphy-lab-wildwood-specs-1957-les-paul-standard-reissue-goldtop-heavy-aged-2022",
@@ -3903,7 +3930,8 @@
       "pos": 4
     },
     "criadoEm": "099996",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVG-0014"
   },
   {
     "slug": "stratocaster-60-john-cruz",
@@ -4041,7 +4069,8 @@
       "pos": 3
     },
     "criadoEm": "099997",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVG-0015"
   },
   {
     "slug": "fender-mustang-1978-mocha-brown",
@@ -4216,7 +4245,8 @@
     },
     "criadoEm": "099998",
     "origemMigracao": true,
-    "atualizadoEm": "2026-12-07T22:06:45.788Z"
+    "atualizadoEm": "2026-12-07T22:06:45.788Z",
+    "sku": "HVG-0016"
   },
   {
     "slug": "ibanez-rg652ahm-prestige-made-in-japan",
@@ -4372,7 +4402,8 @@
       "pos": 1
     },
     "criadoEm": "099999",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVG-0017"
   },
   {
     "slug": "ibanez-roadstar-ii-rs1010sl-signature-steve-lukather-japan-1983",
@@ -4529,7 +4560,8 @@
       "pos": 0
     },
     "criadoEm": "100000",
-    "origemMigracao": true
+    "origemMigracao": true,
+    "sku": "HVG-0018"
   },
   {
     "categoria": "guitarras",
@@ -4588,7 +4620,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-07T21:33:56.714Z",
-    "atualizadoEm": "2026-12-07T22:03:33.922Z"
+    "atualizadoEm": "2026-12-07T22:03:33.922Z",
+    "sku": "HVG-0019"
   },
   {
     "categoria": "guitarras",
@@ -4641,7 +4674,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-07T21:33:56.714Z",
-    "atualizadoEm": "2026-12-07T22:03:33.922Z"
+    "atualizadoEm": "2026-12-07T22:03:33.922Z",
+    "sku": "HVG-0020"
   },
   {
     "categoria": "guitarras",
@@ -4700,7 +4734,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-07T21:33:56.714Z",
-    "atualizadoEm": "2026-12-07T22:03:33.922Z"
+    "atualizadoEm": "2026-12-07T22:03:33.922Z",
+    "sku": "HVG-0021"
   },
   {
     "categoria": "guitarras",
@@ -4763,7 +4798,8 @@
     ],
     "nota": "Guitarra Squier com o logo Fender no headstock; não é uma Fender de linha americana ou Custom Shop. Campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-07T21:33:56.714Z",
-    "atualizadoEm": "2026-12-07T21:55:00.000Z"
+    "atualizadoEm": "2026-12-07T21:55:00.000Z",
+    "sku": "HVG-0022"
   },
   {
     "categoria": "guitarras",
@@ -4820,7 +4856,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-07T21:33:56.714Z",
-    "atualizadoEm": "2026-12-07T21:45:17.198Z"
+    "atualizadoEm": "2026-12-07T21:45:17.198Z",
+    "sku": "HVG-0023"
   },
   {
     "categoria": "guitarras",
@@ -4879,7 +4916,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-07T21:33:56.714Z",
-    "atualizadoEm": "2026-12-07T22:03:33.922Z"
+    "atualizadoEm": "2026-12-07T22:03:33.922Z",
+    "sku": "HVG-0024"
   },
   {
     "categoria": "guitarras",
@@ -4943,7 +4981,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-07T21:33:56.714Z",
-    "atualizadoEm": "2026-12-07T21:45:17.198Z"
+    "atualizadoEm": "2026-12-07T21:45:17.198Z",
+    "sku": "HVG-0025"
   },
   {
     "categoria": "guitarras",
@@ -4998,7 +5037,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-07T21:33:56.714Z",
-    "atualizadoEm": "2026-12-07T22:03:33.922Z"
+    "atualizadoEm": "2026-12-07T22:03:33.922Z",
+    "sku": "HVG-0026"
   },
   {
     "categoria": "guitarras",
@@ -5061,7 +5101,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-07T21:33:56.714Z",
-    "atualizadoEm": "2026-12-07T21:45:17.198Z"
+    "atualizadoEm": "2026-12-07T21:45:17.198Z",
+    "sku": "HVG-0027"
   },
   {
     "categoria": "guitarras",
@@ -5128,7 +5169,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-07T21:33:56.714Z",
-    "atualizadoEm": "2026-12-07T21:45:17.198Z"
+    "atualizadoEm": "2026-12-07T21:45:17.198Z",
+    "sku": "HVG-0028"
   },
   {
     "categoria": "guitarras",
@@ -5195,7 +5237,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. O decalque do headstock indica Limited Edition Custom Shop. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-07T21:45:17.745Z",
-    "atualizadoEm": "2026-12-07T21:45:17.745Z"
+    "atualizadoEm": "2026-12-07T21:45:17.745Z",
+    "sku": "HVG-0029"
   },
   {
     "categoria": "guitarras",
@@ -5270,7 +5313,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-08T17:38:23.700Z",
-    "atualizadoEm": "2026-12-08T18:03:45.301Z"
+    "atualizadoEm": "2026-12-08T18:03:45.301Z",
+    "sku": "HVG-0030"
   },
   {
     "categoria": "guitarras",
@@ -5354,7 +5398,8 @@
     ],
     "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
     "criadoEm": "2026-12-08T17:38:23.700Z",
-    "atualizadoEm": "2026-12-08T17:38:23.700Z"
+    "atualizadoEm": "2026-12-08T17:38:23.700Z",
+    "sku": "HVG-0031"
   },
   {
     "categoria": "pedais",
@@ -5404,7 +5449,8 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T18:06:39.000Z"
+    "atualizadoEm": "2026-12-08T18:06:39.000Z",
+    "sku": "HVP-0006"
   },
   {
     "categoria": "pedais",
@@ -5452,7 +5498,8 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T18:06:39.000Z"
+    "atualizadoEm": "2026-12-08T18:06:39.000Z",
+    "sku": "HVP-0007"
   },
   {
     "categoria": "pedais",
@@ -5502,7 +5549,8 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T18:06:39.000Z"
+    "atualizadoEm": "2026-12-08T18:06:39.000Z",
+    "sku": "HVP-0008"
   },
   {
     "categoria": "pedais",
@@ -5546,7 +5594,8 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T18:06:39.000Z"
+    "atualizadoEm": "2026-12-08T18:06:39.000Z",
+    "sku": "HVP-0009"
   },
   {
     "categoria": "pedais",
@@ -5594,7 +5643,8 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T18:06:39.000Z"
+    "atualizadoEm": "2026-12-08T18:06:39.000Z",
+    "sku": "HVP-0010"
   },
   {
     "categoria": "pedais",
@@ -5644,7 +5694,8 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T18:06:39.000Z"
+    "atualizadoEm": "2026-12-08T18:06:39.000Z",
+    "sku": "HVP-0011"
   },
   {
     "categoria": "pedais",
@@ -5692,7 +5743,8 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T18:06:39.000Z"
+    "atualizadoEm": "2026-12-08T18:06:39.000Z",
+    "sku": "HVP-0012"
   },
   {
     "categoria": "pedais",
@@ -5736,7 +5788,8 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T18:06:39.000Z"
+    "atualizadoEm": "2026-12-08T18:06:39.000Z",
+    "sku": "HVP-0013"
   },
   {
     "categoria": "pedais",
@@ -5780,7 +5833,8 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T18:06:39.000Z"
+    "atualizadoEm": "2026-12-08T18:06:39.000Z",
+    "sku": "HVP-0014"
   },
   {
     "categoria": "pedais",
@@ -5828,7 +5882,8 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T18:06:39.000Z"
+    "atualizadoEm": "2026-12-08T18:06:39.000Z",
+    "sku": "HVP-0015"
   },
   {
     "categoria": "pedais",
@@ -5872,7 +5927,8 @@
       }
     ],
     "criadoEm": "2026-12-08T18:06:39.000Z",
-    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+    "atualizadoEm": "2026-12-08T20:14:21.000Z",
+    "sku": "HVP-0016"
   },
   {
     "categoria": "pedais",
@@ -5916,7 +5972,8 @@
       }
     ],
     "criadoEm": "2026-12-08T19:03:53.000Z",
-    "atualizadoEm": "2026-12-08T19:03:53.000Z"
+    "atualizadoEm": "2026-12-08T19:03:53.000Z",
+    "sku": "HVP-0017"
   },
   {
     "categoria": "pedais",
@@ -5960,7 +6017,8 @@
       }
     ],
     "criadoEm": "2026-12-08T19:03:53.000Z",
-    "atualizadoEm": "2026-12-08T19:03:53.000Z"
+    "atualizadoEm": "2026-12-08T19:03:53.000Z",
+    "sku": "HVP-0018"
   },
   {
     "categoria": "pedais",
@@ -6004,7 +6062,8 @@
       }
     ],
     "criadoEm": "2026-12-08T19:03:53.000Z",
-    "atualizadoEm": "2026-12-08T19:03:53.000Z"
+    "atualizadoEm": "2026-12-08T19:03:53.000Z",
+    "sku": "HVP-0019"
   },
   {
     "categoria": "pedais",
@@ -6048,7 +6107,8 @@
       }
     ],
     "criadoEm": "2026-12-08T19:03:53.000Z",
-    "atualizadoEm": "2026-12-08T19:03:53.000Z"
+    "atualizadoEm": "2026-12-08T19:03:53.000Z",
+    "sku": "HVP-0020"
   },
   {
     "categoria": "pedais",
@@ -6092,7 +6152,8 @@
       }
     ],
     "criadoEm": "2026-12-08T19:03:53.000Z",
-    "atualizadoEm": "2026-12-08T19:03:53.000Z"
+    "atualizadoEm": "2026-12-08T19:03:53.000Z",
+    "sku": "HVP-0021"
   },
   {
     "categoria": "pedais",
@@ -6136,7 +6197,8 @@
       }
     ],
     "criadoEm": "2026-12-08T20:14:21.000Z",
-    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+    "atualizadoEm": "2026-12-08T20:14:21.000Z",
+    "sku": "HVP-0022"
   },
   {
     "categoria": "pedais",
@@ -6180,7 +6242,8 @@
       }
     ],
     "criadoEm": "2026-12-08T20:14:21.000Z",
-    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+    "atualizadoEm": "2026-12-08T20:14:21.000Z",
+    "sku": "HVP-0023"
   },
   {
     "categoria": "pedais",
@@ -6224,7 +6287,8 @@
       }
     ],
     "criadoEm": "2026-12-08T20:14:21.000Z",
-    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+    "atualizadoEm": "2026-12-08T20:14:21.000Z",
+    "sku": "HVP-0024"
   },
   {
     "categoria": "pedais",
@@ -6268,7 +6332,8 @@
       }
     ],
     "criadoEm": "2026-12-08T20:14:21.000Z",
-    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+    "atualizadoEm": "2026-12-08T20:14:21.000Z",
+    "sku": "HVP-0025"
   },
   {
     "categoria": "pedais",
@@ -6312,7 +6377,8 @@
       }
     ],
     "criadoEm": "2026-12-08T20:14:21.000Z",
-    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+    "atualizadoEm": "2026-12-08T20:14:21.000Z",
+    "sku": "HVP-0026"
   },
   {
     "categoria": "pedais",
@@ -6352,7 +6418,8 @@
       }
     ],
     "criadoEm": "2026-12-08T20:14:21.000Z",
-    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+    "atualizadoEm": "2026-12-08T20:14:21.000Z",
+    "sku": "HVP-0027"
   },
   {
     "categoria": "pedais",
@@ -6396,7 +6463,8 @@
       }
     ],
     "criadoEm": "2026-12-08T20:14:21.000Z",
-    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+    "atualizadoEm": "2026-12-08T20:14:21.000Z",
+    "sku": "HVP-0028"
   },
   {
     "categoria": "pedais",
@@ -6444,7 +6512,8 @@
       }
     ],
     "criadoEm": "2026-12-08T20:14:21.000Z",
-    "atualizadoEm": "2026-12-08T20:14:21.000Z"
+    "atualizadoEm": "2026-12-08T20:14:21.000Z",
+    "sku": "HVP-0029"
   },
   {
     "categoria": "pedais",
@@ -6488,6 +6557,7 @@
       }
     ],
     "criadoEm": "2026-12-09T02:01:52.000Z",
-    "atualizadoEm": "2026-12-09T02:01:52.000Z"
+    "atualizadoEm": "2026-12-09T02:01:52.000Z",
+    "sku": "HVP-0030"
   }
 ]

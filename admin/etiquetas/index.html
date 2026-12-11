@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etiquetas com QR Code · High Voltage</title>
+<style>
+:root{--bg:#121212;--card:#1c1c1e;--card2:#242427;--fio:#34343a;--tx:#f2f2f2;--mut:#a0a0a8;--verm:#d6202b;--verm2:#ef3b46;--ok:#2fb36d;--aviso:#e8a93a;--kraft:#c9a574;--kraft2:#bf9863}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+h2{margin:0 0 4px;font-size:1.15rem}
+button,input,select{font:inherit;color:inherit}
+.topo{display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid var(--fio);position:sticky;top:0;background:var(--bg);z-index:5}
+.topo b{letter-spacing:.06em;text-transform:uppercase;font-size:.9rem}.topo b span{color:var(--verm2)}.topo .esp{flex:1}
+main{max-width:1100px;margin:0 auto;padding:18px}
+.card{background:var(--card);border:1px solid var(--fio);border-radius:12px;padding:16px;margin-bottom:16px}
+.btn{background:var(--verm);border:0;border-radius:8px;padding:11px 18px;font-weight:700;cursor:pointer;min-height:44px;color:var(--tx);text-decoration:none;display:inline-flex;align-items:center}
+.btn:hover{background:var(--verm2)}.btn.sec{background:transparent;border:1px solid var(--fio)}.btn.sec:hover{border-color:var(--mut)}
+.btn.mini{padding:6px 10px;min-height:34px;font-size:.85rem;font-weight:600}
+label.c{display:block;font-size:.82rem;color:var(--mut);margin-bottom:4px}
+input[type=text],input[type=url]{width:100%;background:var(--card2);border:1px solid var(--fio);border-radius:8px;padding:10px 12px;min-height:44px}
+input:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--verm2);outline-offset:1px}
+.dica{color:var(--mut);font-size:.85rem;margin:6px 0 0}
+.aviso{border:1px solid var(--aviso);background:#2a2110;border-radius:8px;padding:10px 12px;margin-top:10px;font-size:.9rem}
+.linha2{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:700px){.linha2{grid-template-columns:1fr}}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.chips button{border:1px solid var(--fio);background:var(--card2);border-radius:99px;padding:6px 12px;cursor:pointer;min-height:34px}
+.chips button[aria-pressed=true]{border-color:var(--verm2);background:#2b1517}
+.pecas{display:grid;gap:6px;max-height:340px;overflow:auto;margin-top:8px}
+.pecas label{display:grid;grid-template-columns:auto 56px 1fr;gap:10px;align-items:center;border:1px solid var(--fio);border-radius:8px;padding:6px 10px;background:var(--card2);cursor:pointer}
+.pecas label.vend{opacity:.6}
+.pecas input{width:20px;height:20px}
+.pecas code{font:600 .85rem ui-monospace,Menlo,Consolas,monospace;color:var(--verm2)}
+.pecas small{color:var(--mut);display:block}
+.msg{padding:12px 14px;border-radius:8px;margin:12px 0;background:#3a1416;border:1px solid var(--verm)}
+.barra{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.barra .esp{flex:1}
+[hidden]{display:none!important}
+
+/* ---------- a etiqueta: 50 x 90 mm, tag de papel kraft com furo no topo ---------- */
+.folha{display:flex;flex-wrap:wrap;gap:4mm;justify-content:flex-start;padding:6mm 0}
+.etq{width:50mm;height:90mm;position:relative;display:flex;flex-direction:column;align-items:center;color:#1a1410;
+  background:var(--kraft);border-radius:3mm;overflow:hidden;break-inside:avoid;page-break-inside:avoid;
+  font-family:"Helvetica Neue",Arial,sans-serif}
+.etq .furo{width:4mm;height:4mm;border-radius:50%;background:var(--bg);margin-top:3mm;flex:none;box-shadow:inset 0 0 0 .3mm #0004}
+.etq .marca{width:100%;height:14mm;margin-top:3mm;background:#000;flex:none;display:flex;align-items:center;justify-content:center}
+.etq .marca img{height:13mm;width:auto;display:block}
+.etq .qr{width:36mm;height:36mm;margin-top:3mm;background:#fffdf7;border-radius:1.5mm;flex:none;padding:1mm;display:flex}
+.etq .qr svg{width:100%;height:100%;display:block}
+.etq .sku{font:800 5.4mm/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;margin-top:2.6mm;flex:none}
+.etq .nome{margin:1.4mm 3mm 0;text-align:center;line-height:1.15;flex:none}
+.etq .nome b{display:block;font-size:2.6mm;letter-spacing:.14em;text-transform:uppercase;color:#6b2a14}
+.etq .nome span{display:block;font-size:3.1mm;font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.etq .rodape{margin-top:auto;margin-bottom:2.4mm;font-size:2.2mm;line-height:1.2;text-align:center;color:#3b2c1c;padding:0 3mm;flex:none}
+.etq.branco{background:#fff}
+.etq.branco{outline:0}
+.guia .etq{outline:.2mm dashed #0006;outline-offset:0}
+
+@media print{
+  @page{size:A4;margin:8mm}
+  body{background:#fff}
+  .topo,.nao-imprime{display:none!important}
+  main{max-width:none;padding:0}
+  .folha{padding:0;gap:4mm}
+  .etq{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body.papel-kraft .etq{background:transparent}      /* papel kraft de verdade: não gasta tinta com o fundo */
+  body.papel-kraft .etq .furo{background:#fff;box-shadow:inset 0 0 0 .3mm #000}
+}
+</style>
+</head>
+<body class="papel-kraft">
+<div class="topo nao-imprime"><b>High Voltage <span>· Etiquetas</span></b><span class="esp"></span><a class="btn sec mini" href="../">← Painel</a></div>
+<main>
+<section id="semLogin" class="card nao-imprime" hidden>
+  <h2>Entre no painel primeiro</h2>
+  <p class="dica">As etiquetas usam a lista de peças do painel. Entre com usuário e senha lá e volte para esta tela.</p>
+  <p><a class="btn" href="../">Abrir o painel</a></p>
+</section>
+
+<div id="tudo" hidden>
+<section class="card nao-imprime">
+  <h2>Etiquetas com QR Code</h2>
+  <p class="dica">Cada etiqueta leva ao site: o cliente aponta a câmera e vê preço, fotos e ficha técnica. O preço <b>não</b> fica impresso, então muda no painel e a etiqueta continua valendo.</p>
+  <div style="margin-top:12px">
+    <label class="c" for="base">Endereço do site que vai gravado no QR</label>
+    <input type="url" id="base" inputmode="url" autocomplete="off">
+    <div id="avisoBase" class="aviso" hidden></div>
+  </div>
+</section>
+
+<section class="card nao-imprime">
+  <div class="barra"><h2>Quais peças?</h2><span class="esp"></span>
+    <button type="button" class="btn sec mini" id="todas">Marcar todas</button><button type="button" class="btn sec mini" id="nenhuma">Desmarcar</button></div>
+  <div class="chips" id="chips" role="group" aria-label="Filtrar por tipo"></div>
+  <div class="pecas" id="pecas"></div>
+  <div id="msg"></div>
+</section>
+
+<section class="card nao-imprime">
+  <h2>Papel e impressão</h2>
+  <div class="chips" id="papel" role="group" aria-label="Tipo de papel">
+    <button type="button" data-p="kraft" aria-pressed="true">Papel kraft (não imprime o fundo)</button>
+    <button type="button" data-p="branco" aria-pressed="false">Papel branco (imprime o tom kraft)</button>
+  </div>
+  <div class="chips" role="group" aria-label="Guias">
+    <button type="button" id="guia" aria-pressed="true">Linhas de corte</button>
+  </div>
+  <p class="dica">Tag de 50 × 90 mm, 9 por folha A4 (3 × 3). Na janela de impressão deixe a escala em <b>100%</b> (sem “ajustar à página”). O QR tem 32 mm: bem maior do que o necessário para ler a 40 cm da parede.</p>
+  <div class="barra" style="margin-top:12px"><span class="esp"></span><span id="conta" class="dica"></span><button type="button" class="btn" id="imprimir">Imprimir etiquetas</button></div>
+</section>
+</div>
+
+<div id="folha" class="folha guia" aria-label="Pré-visualização das etiquetas"></div>
+</main>
+
+<script src="../config.js?v=2"></script>
+<script src="../vendor/qrcode.js"></script>
+<script>
+(function(){
+'use strict';
+var API=(window.HV_CONFIG&&window.HV_CONFIG.API||'').replace(/\/$/,'');
+var $=function(id){return document.getElementById(id)};
+var token=null;try{token=sessionStorage.getItem('hv_tk')}catch(e){}
+var CATS=[['todas','Todas'],['guitarras','Guitarras'],['amplificadores','Amplificadores'],['pedais','Pedais'],['acessorios','Acessórios']];
+var estado={lista:[],marcadas:{},cat:'guitarras',mostrarVendidas:false};
+var params=new URLSearchParams(location.search);
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+/* endereço do QR: por padrão o do próprio site (esta página fica em /admin/etiquetas/) */
+function baseInicial(){
+  var salvo=null;try{salvo=localStorage.getItem('hv_qr_base')}catch(e){}
+  if(salvo)return salvo;
+  return location.href.replace(/[?#].*$/,'').replace(/\/admin\/etiquetas\/?(index\.html)?$/,'');
+}
+function baseAtual(){return $('base').value.trim().replace(/\/+$/,'')}
+function urlDe(p){return baseAtual()+'/p/'+p.sku+'/'}
+function avisarBase(){
+  var b=baseAtual(),a=$('avisoBase'),t='';
+  if(!/^https:\/\//.test(b))t='O endereço precisa começar com https://';
+  else if(/github\.io|localhost|127\.0\.0\.1/.test(b))t='Este é um endereço de teste. Não imprima todas as etiquetas ainda: o QR grava este endereço para sempre, e se o site mudar para o domínio definitivo as etiquetas impressas deixam de abrir. Quando o domínio estiver no ar, abra o painel nele e imprima de lá.';
+  a.hidden=!t;a.textContent=t;
+}
+
+function qrSvg(texto){
+  var q=qrcode(0,'M');q.addData(texto);q.make();
+  return q.createSvgTag({cellSize:4,margin:4,scalable:true});
+}
+function marcaTexto(p){return p.marca||''}
+function modeloTexto(p){var m=p.modelo||p.nomeCompleto||'';return (p.sub?m+' · '+p.sub:m)}
+function etiquetaHTML(p,papel){
+  return '<div class="etq'+(papel==='branco'?' branco':'')+'">'
+   +'<div class="furo"></div>'
+   +'<div class="marca"><img alt="High Voltage Custom Shop" src="../../img/logo.png"></div>'
+   +'<div class="qr" role="img" aria-label="QR Code da peça '+esc(p.sku)+'">'+qrSvg(urlDe(p))+'</div>'
+   +'<div class="sku">'+esc(p.sku)+'</div>'
+   +'<div class="nome"><b>'+esc(marcaTexto(p))+'</b><span>'+esc(modeloTexto(p))+'</span></div>'
+   +'<div class="rodape">Aponte a câmera do celular<br>Preço e ficha completa</div>'
+   +'</div>';
+}
+
+function visiveis(){return estado.lista.filter(function(p){
+  if(!p.sku)return false;
+  if(!estado.mostrarVendidas&&p.status==='vendido')return false;
+  return estado.cat==='todas'||p.categoria===estado.cat})}
+function desenharChips(){
+  $('chips').innerHTML=CATS.map(function(c){return '<button type="button" data-c="'+c[0]+'" aria-pressed="'+(estado.cat===c[0])+'">'+c[1]+'</button>'}).join('')
+   +'<button type="button" data-v="1" aria-pressed="'+estado.mostrarVendidas+'">Mostrar vendidas</button>';
+}
+function desenharPecas(){
+  var v=visiveis();
+  $('pecas').innerHTML=v.length?v.map(function(p){
+    return '<label class="'+(p.status==='vendido'?'vend':'')+'"><input type="checkbox" data-s="'+esc(p.sku)+'"'+(estado.marcadas[p.sku]?' checked':'')+'>'
+     +'<code>'+esc(p.sku)+'</code><span>'+esc(p.nomeCompleto)+'<small>'+esc(p.categoria)+(p.status==='vendido'?' · vendida':'')+'</small></span></label>'}).join('')
+   :'<p class="dica">Nenhuma peça neste filtro.</p>';
+}
+function papel(){return document.body.classList.contains('papel-kraft')?'kraft':'branco'}
+function desenharFolha(){
+  var sel=estado.lista.filter(function(p){return estado.marcadas[p.sku]});
+  $('conta').textContent=sel.length?sel.length+(sel.length===1?' etiqueta':' etiquetas')+' · '+Math.ceil(sel.length/9)+(Math.ceil(sel.length/9)===1?' folha A4':' folhas A4'):'Marque ao menos uma peça';
+  $('imprimir').disabled=!sel.length;
+  var pp=papel();
+  $('folha').innerHTML=sel.map(function(p){return etiquetaHTML(p,pp)}).join('');
+}
+function tudo(){avisarBase();desenharChips();desenharPecas();desenharFolha()}
+
+$('base').oninput=function(){try{localStorage.setItem('hv_qr_base',baseAtual())}catch(e){}avisarBase();desenharFolha()};
+$('chips').onclick=function(e){var b=e.target.closest('button');if(!b)return;
+  if(b.dataset.v){estado.mostrarVendidas=!estado.mostrarVendidas}else{estado.cat=b.dataset.c}
+  desenharChips();desenharPecas()};
+$('pecas').onchange=function(e){var i=e.target;if(i.dataset.s){if(i.checked)estado.marcadas[i.dataset.s]=1;else delete estado.marcadas[i.dataset.s];desenharFolha()}};
+$('todas').onclick=function(){visiveis().forEach(function(p){estado.marcadas[p.sku]=1});desenharPecas();desenharFolha()};
+$('nenhuma').onclick=function(){visiveis().forEach(function(p){delete estado.marcadas[p.sku]});desenharPecas();desenharFolha()};
+$('papel').onclick=function(e){var b=e.target.closest('button');if(!b)return;
+  document.body.classList.toggle('papel-kraft',b.dataset.p==='kraft');
+  Array.prototype.forEach.call($('papel').children,function(x){x.setAttribute('aria-pressed',x===b)});desenharFolha()};
+$('guia').onclick=function(){var on=$('guia').getAttribute('aria-pressed')!=='true';$('guia').setAttribute('aria-pressed',on);$('folha').classList.toggle('guia',on)};
+$('imprimir').onclick=function(){window.print()};
+
+if(!token){$('semLogin').hidden=false}
+else{
+  $('base').value=baseInicial();
+  fetch(API+'/api/produtos',{headers:{Authorization:'Bearer '+token}})
+   .catch(function(){throw new Error('Não consegui falar com o servidor do painel. Verifique a internet e tente de novo.')})
+   .then(function(r){if(r.status===401){try{sessionStorage.removeItem('hv_tk')}catch(e){}$('semLogin').hidden=false;return null}
+     return r.json().then(function(j){if(!r.ok)throw new Error(j.erro||('Erro '+r.status));return j})})
+   .then(function(l){if(!l)return;
+     estado.lista=l;$('tudo').hidden=false;
+     var so=params.get('sku');
+     if(so){estado.cat='todas';estado.mostrarVendidas=true;estado.marcadas[so]=1}
+     else l.forEach(function(p){if(p.sku&&p.status!=='vendido'&&p.categoria==='guitarras')estado.marcadas[p.sku]=1});
+     tudo()})
+   .catch(function(er){$('tudo').hidden=false;$('msg').innerHTML='<div class="msg" role="alert">'+esc(er.message)+'</div>'});
+}
+})();
+</script>
+</body>
+</html>

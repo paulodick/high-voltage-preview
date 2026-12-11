@@ -79,10 +79,17 @@ let lista = JSON.parse(arvoreAtual().get('data/produtos.json'));
 assert.equal(lista.length, 1); assert.equal(lista[0].fotos.length, 2);
 for (const f of lista[0].fotos) { assert.ok(arvoreAtual().has('img/prod/' + f.p)); assert.ok(arvoreAtual().has('img/mini/' + f.m)); }
 console.log('✓ publicou em UM commit (com conflito repetido sozinho):', commits.get(head).message);
+assert.equal(r.j.sku, 'HVG-0001'); assert.equal(lista[0].sku, 'HVG-0001'); console.log('✓ peça nova recebe o código HVG-0001');
 
 // slug duplicado
 r = await api('POST', '/api/publicar', { produto: prod, fotos: [{ prod: jpeg, mini: jpeg }] }, token);
 assert.equal(r.j.slug, 'gibson-les-paul-standard-60s-2019-2'); console.log('✓ slug repetido vira -2');
+assert.equal(r.j.sku, 'HVG-0002'); console.log('✓ segunda guitarra recebe HVG-0002');
+
+// outro tipo tem contagem própria
+r = await api('POST', '/api/publicar', { produto: { ...prod, categoria: 'pedais', marca: 'Boss', modelo: 'DS-1', sub: '', ano: '', origem: '' }, fotos: [{ prod: jpeg, mini: jpeg }] }, token);
+assert.equal(r.s, 200, JSON.stringify(r.j)); assert.equal(r.j.sku, 'HVP-0001'); console.log('✓ pedal começa em HVP-0001 (contagem separada)');
+await api('POST', `/api/produtos/${r.j.slug}/status`, { status: 'removido' }, token); // não interfere nos testes seguintes
 
 // editar: trocar preço, tirar 1ª foto, manter a 2ª
 const fotoB = lista[0].fotos[1].p;
@@ -91,6 +98,7 @@ assert.equal(r.s, 200, JSON.stringify(r.j));
 lista = JSON.parse(arvoreAtual().get('data/produtos.json'));
 assert.equal(lista[0].preco, 17900); assert.equal(lista[0].fotos.length, 1); assert.ok(!arvoreAtual().has('img/prod/' + lista[0].fotos[0].p.replace(fotoB, 'x')));
 console.log('✓ edição: preço novo, foto removida do repositório');
+assert.equal(lista[0].sku, 'HVG-0001'); console.log('✓ editar não muda o código (o QR impresso continua valendo)');
 
 // vendido / reativar / remover
 r = await api('POST', `/api/produtos/${lista[0].slug}/status`, { status: 'vendido' }, token); assert.equal(r.s, 200);
