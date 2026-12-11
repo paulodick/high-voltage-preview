@@ -7217,5 +7217,518 @@
   "criadoEm": "2026-12-11T15:49:09.299Z",
   "atualizadoEm": "2026-12-11T15:49:09.299Z",
   "codigo": "HVG-0031"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "N. Zagarin",
+  "modelo": "Single Cut",
+  "sub": "Vinho",
+  "ano": "",
+  "origem": "",
+  "preco": 0,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "Guitarra de corpo sólido no formato single cutaway clássico, com dois humbuckers, ponte tune-o-matic e stop tailpiece, assinada N. Zagarin na paleta.\n\nO acabamento em vinho translúcido deixa o veio da madeira aparecer no tampo, e os marcadores de madrepérola em paralelogramo dão um visual próprio ao braço.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Vinho translúcido, com o veio da madeira aparente"
+   },
+   {
+    "k": "Corpo",
+    "v": "Single cutaway"
+   },
+   {
+    "k": "Braço",
+    "v": "Escala escura com marcadores de madrepérola em paralelogramo"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers com aros cremes e capas niqueladas"
+   },
+   {
+    "k": "Ponte",
+    "v": "Tune-o-matic com stop tailpiece cromado"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Cromados, 3 de cada lado"
+   },
+   {
+    "k": "Controles",
+    "v": "2 volumes, 2 tones e chave seletora de 3 posições"
+   },
+   {
+    "k": "Logo",
+    "v": "N. Zagarin na paleta"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "N. Zagarin Single Cut Vinho",
+  "slug": "n-zagarin-single-cut-vinho",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "n_zagarin_single_cut_vinho_1_7366732d81ca.jpg",
+    "m": "n_zagarin_single_cut_vinho_1_7366732d81ca.jpg"
+   },
+   {
+    "p": "n_zagarin_single_cut_vinho_2_4a3d900dbde7.jpg",
+    "m": "n_zagarin_single_cut_vinho_2_4a3d900dbde7.jpg"
+   },
+   {
+    "p": "n_zagarin_single_cut_vinho_3_f1a97e0e3bdc.jpg",
+    "m": "n_zagarin_single_cut_vinho_3_f1a97e0e3bdc.jpg"
+   },
+   {
+    "p": "n_zagarin_single_cut_vinho_4_cca6573e675f.jpg",
+    "m": "n_zagarin_single_cut_vinho_4_cca6573e675f.jpg"
+   },
+   {
+    "p": "n_zagarin_single_cut_vinho_5_98dcc16203bf.jpg",
+    "m": "n_zagarin_single_cut_vinho_5_98dcc16203bf.jpg"
+   },
+   {
+    "p": "n_zagarin_single_cut_vinho_6_3dbd479d2374.jpg",
+    "m": "n_zagarin_single_cut_vinho_6_3dbd479d2374.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:52:39.917Z",
+  "atualizadoEm": "2026-12-11T15:52:39.917Z",
+  "codigo": "HVG-0032"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "PRS",
+  "modelo": "Singlecut 1957/2008",
+  "sub": "Quilt Maple",
+  "ano": "2008",
+  "origem": "Estados Unidos",
+  "preco": 0,
+  "linhas": [
+   "Singlecut",
+   "Edição 1957/2008"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A PRS Guitars foi fundada por Paul Reed Smith em 1985, em Maryland, nos Estados Unidos, e ficou conhecida pelo acabamento refinado e pelas inlays em forma de pássaro.\n\nEsta Singlecut tem tampo de maple com veio ondulado, fundo roxo escuro e a inscrição 1957/2008 na paleta, ao lado da assinatura do fundador.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Tampo de maple com veio ondulado (quilt) em tom cinza e natural, fundo roxo escuro"
+   },
+   {
+    "k": "Corpo",
+    "v": "Single cutaway"
+   },
+   {
+    "k": "Braço",
+    "v": "Escala escura com marcadores em forma de pássaro"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers com capas niqueladas e aros pretos"
+   },
+   {
+    "k": "Ponte",
+    "v": "Stoptail em alumínio, estilo wraparound"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Estilo Kluson, niquelados, com botões cremes"
+   },
+   {
+    "k": "Controles",
+    "v": "2 volumes, 2 tones e chave seletora"
+   },
+   {
+    "k": "Paleta",
+    "v": "Assinatura Paul Reed Smith em dourado e inscrição 1957/2008"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "PRS Singlecut 1957/2008 Quilt Maple 2008",
+  "slug": "prs-singlecut-1957-2008-quilt-maple-2008",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "prs_singlecut_1957_2008_quilt_maple_2008_1_64e007d1d1e4.jpg",
+    "m": "prs_singlecut_1957_2008_quilt_maple_2008_1_64e007d1d1e4.jpg"
+   },
+   {
+    "p": "prs_singlecut_1957_2008_quilt_maple_2008_2_6479c13e88bc.jpg",
+    "m": "prs_singlecut_1957_2008_quilt_maple_2008_2_6479c13e88bc.jpg"
+   },
+   {
+    "p": "prs_singlecut_1957_2008_quilt_maple_2008_3_587cf4d39575.jpg",
+    "m": "prs_singlecut_1957_2008_quilt_maple_2008_3_587cf4d39575.jpg"
+   },
+   {
+    "p": "prs_singlecut_1957_2008_quilt_maple_2008_4_9c286645a00e.jpg",
+    "m": "prs_singlecut_1957_2008_quilt_maple_2008_4_9c286645a00e.jpg"
+   },
+   {
+    "p": "prs_singlecut_1957_2008_quilt_maple_2008_5_dbb29de1fc87.jpg",
+    "m": "prs_singlecut_1957_2008_quilt_maple_2008_5_dbb29de1fc87.jpg"
+   },
+   {
+    "p": "prs_singlecut_1957_2008_quilt_maple_2008_6_4fb8e42a5dfd.jpg",
+    "m": "prs_singlecut_1957_2008_quilt_maple_2008_6_4fb8e42a5dfd.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:52:39.917Z",
+  "atualizadoEm": "2026-12-11T15:52:39.917Z",
+  "codigo": "HVG-0033"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Gibson",
+  "modelo": "Les Paul 57 Reissue Goldtop",
+  "sub": "Wildwood Spec",
+  "ano": "",
+  "origem": "Estados Unidos",
+  "preco": 0,
+  "linhas": [
+   "Custom Shop",
+   "Wildwood Spec",
+   "Envelhecida"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A Les Paul foi lançada pela Gibson em 1952 com tampo dourado, e o Goldtop é o acabamento original do modelo. As reedições da Gibson Custom Shop reproduzem o desenho dos instrumentos dos anos 1950, com captadores humbucker, ponte tune-o-matic e braço em mogno.\n\nEsta unidade tem acabamento envelhecido, ferragens niqueladas com aparência de uso e a tampa de cavidade Wildwood Spec.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Goldtop envelhecida, com craquelado na laca e desgaste nas bordas"
+   },
+   {
+    "k": "Corpo",
+    "v": "Single cutaway, fundo em mogno com laca craquelada"
+   },
+   {
+    "k": "Braço",
+    "v": "Escala escura com marcadores trapezoidais"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers estilo PAF, com capas niqueladas envelhecidas"
+   },
+   {
+    "k": "Escudo",
+    "v": "Creme"
+   },
+   {
+    "k": "Ponte",
+    "v": "Tune-o-matic e stop tailpiece niquelados"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Estilo Kluson, com botões amarelados"
+   },
+   {
+    "k": "Controles",
+    "v": "2 volumes, 2 tones e chave seletora"
+   },
+   {
+    "k": "Cavity cover",
+    "v": "Wildwood Spec"
+   },
+   {
+    "k": "Nº de série",
+    "v": "7 2544 (carimbado atrás da paleta)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Gibson Les Paul 57 Reissue Goldtop Wildwood Spec",
+  "slug": "gibson-les-paul-57-reissue-goldtop-wildwood-spec",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_1_3c243b85edf9.jpg",
+    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_1_3c243b85edf9.jpg"
+   },
+   {
+    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_2_eeba8a9aea71.jpg",
+    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_2_eeba8a9aea71.jpg"
+   },
+   {
+    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_3_54058f8b40a3.jpg",
+    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_3_54058f8b40a3.jpg"
+   },
+   {
+    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_4_4580b7b114eb.jpg",
+    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_4_4580b7b114eb.jpg"
+   },
+   {
+    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_5_f12a81a7fce5.jpg",
+    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_5_f12a81a7fce5.jpg"
+   },
+   {
+    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_6_e4ddf67cf69e.jpg",
+    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_6_e4ddf67cf69e.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:52:39.917Z",
+  "atualizadoEm": "2026-12-11T15:52:39.917Z",
+  "codigo": "HVG-0034"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Fender",
+  "modelo": "Custom Shop Stratocaster John Cruz Relic",
+  "sub": "Shell Pink",
+  "ano": "",
+  "origem": "Estados Unidos",
+  "preco": 0,
+  "linhas": [
+   "Custom Shop",
+   "Masterbuilt John Cruz",
+   "Relic"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A Stratocaster foi lançada pela Fender em 1954 e virou a guitarra elétrica mais copiada do mundo, com três single coils, tremolo sincronizado e corpo de contornos anatômicos.\n\nEsta é uma Fender Custom Shop com assinatura John Cruz na parte de trás da paleta, em acabamento Shell Pink envelhecido à mão, com desgaste que revela o sunburst por baixo.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Shell Pink envelhecida, deixando aparecer o sunburst por baixo nos desgastes"
+   },
+   {
+    "k": "Corpo",
+    "v": "Stratocaster, acabamento relic"
+   },
+   {
+    "k": "Braço",
+    "v": "Maple, escala de rosewood com marcadores de argila"
+   },
+   {
+    "k": "Captadores",
+    "v": "3 single coils com capas envelhecidas"
+   },
+   {
+    "k": "Escudo",
+    "v": "Verde menta, 3 camadas"
+   },
+   {
+    "k": "Ponte",
+    "v": "Tremolo sincronizado"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Estilo Kluson, envelhecidos"
+   },
+   {
+    "k": "Decal",
+    "v": "Original Contour Body"
+   },
+   {
+    "k": "Código de série",
+    "v": "JC2136 (atrás da paleta, com assinatura John Cruz)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Fender Custom Shop Stratocaster John Cruz Relic Shell Pink",
+  "slug": "fender-custom-shop-stratocaster-john-cruz-relic-shell-pink",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_1_ba7820e16a15.jpg",
+    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_1_ba7820e16a15.jpg"
+   },
+   {
+    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_2_9fc6a88a46a4.jpg",
+    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_2_9fc6a88a46a4.jpg"
+   },
+   {
+    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_3_9f1e3d8ea05c.jpg",
+    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_3_9f1e3d8ea05c.jpg"
+   },
+   {
+    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_4_304e148866ae.jpg",
+    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_4_304e148866ae.jpg"
+   },
+   {
+    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_5_ab0aa7147b40.jpg",
+    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_5_ab0aa7147b40.jpg"
+   },
+   {
+    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_6_5c6442ab0653.jpg",
+    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_6_5c6442ab0653.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:52:39.917Z",
+  "atualizadoEm": "2026-12-11T15:52:39.917Z",
+  "codigo": "HVG-0035"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Ibanez",
+  "modelo": "RG Prestige",
+  "sub": "Azul Burst",
+  "ano": "",
+  "origem": "Japão",
+  "preco": 0,
+  "linhas": [
+   "Prestige",
+   "Floyd Rose"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A série RG da Ibanez foi lançada em 1987 e se tornou referência em guitarras para tocar rápido, com corpo fino, braço fino e tremolo com trava.\n\nA linha Prestige é a de construção mais cuidadosa da marca, feita no Japão. Esta unidade vem em azul burst translúcido, com captadores DiMarzo e braço de maple.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Azul burst translúcido, com o veio da madeira aparente"
+   },
+   {
+    "k": "Corpo",
+    "v": "Formato RG, com bordas em tom natural"
+   },
+   {
+    "k": "Braço",
+    "v": "Maple, com marcadores pretos"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers DiMarzo, preto"
+   },
+   {
+    "k": "Ponte",
+    "v": "Tremolo com trava, preto"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Pretos"
+   },
+   {
+    "k": "Controles",
+    "v": "1 volume, 1 tone e chave seletora de 5 posições"
+   },
+   {
+    "k": "Linha",
+    "v": "Prestige"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Ibanez RG Prestige Azul Burst",
+  "slug": "ibanez-rg-prestige-azul-burst",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "ibanez_rg_prestige_azul_burst_1_53b4652d7e3e.jpg",
+    "m": "ibanez_rg_prestige_azul_burst_1_53b4652d7e3e.jpg"
+   },
+   {
+    "p": "ibanez_rg_prestige_azul_burst_2_8a08ff321fd3.jpg",
+    "m": "ibanez_rg_prestige_azul_burst_2_8a08ff321fd3.jpg"
+   },
+   {
+    "p": "ibanez_rg_prestige_azul_burst_3_28611c90e107.jpg",
+    "m": "ibanez_rg_prestige_azul_burst_3_28611c90e107.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:52:39.917Z",
+  "atualizadoEm": "2026-12-11T15:52:39.917Z",
+  "codigo": "HVG-0036"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Gibson",
+  "modelo": "Les Paul 59 Reissue",
+  "sub": "Sunburst Flame Maple",
+  "ano": "",
+  "origem": "Estados Unidos",
+  "preco": 0,
+  "linhas": [
+   "Custom Shop",
+   "Reissue"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "As Les Paul Standard fabricadas entre 1958 e 1960 são as mais valorizadas do modelo, e o sunburst com tampo de maple flamed definiu o visual da guitarra. As reedições da Gibson Custom Shop seguem esse desenho, com humbuckers, ponte tune-o-matic e braço em mogno.\n\nEsta unidade vem em sunburst com tampo flamed, captadores com capas envelhecidas e ferragens niqueladas com aparência de uso.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Sunburst com tampo de maple flamed, fundo em tom avermelhado"
+   },
+   {
+    "k": "Corpo",
+    "v": "Single cutaway"
+   },
+   {
+    "k": "Braço",
+    "v": "Escala escura com marcadores trapezoidais"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers com capas niqueladas envelhecidas"
+   },
+   {
+    "k": "Escudo",
+    "v": "Creme"
+   },
+   {
+    "k": "Ponte",
+    "v": "Tune-o-matic e stop tailpiece niquelados"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Gibson Deluxe, com botões cremes"
+   },
+   {
+    "k": "Controles",
+    "v": "2 volumes, 2 tones e chave seletora"
+   },
+   {
+    "k": "Nº de série",
+    "v": "9 5443 (carimbado atrás da paleta)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Gibson Les Paul 59 Reissue Sunburst Flame Maple",
+  "slug": "gibson-les-paul-59-reissue-sunburst-flame-maple",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_1_93058e9eca5d.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_1_93058e9eca5d.jpg"
+   },
+   {
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_2_c2ae7b691a88.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_2_c2ae7b691a88.jpg"
+   },
+   {
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_3_fb9089b3d7c4.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_3_fb9089b3d7c4.jpg"
+   },
+   {
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_4_0d7d8f957d98.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_4_0d7d8f957d98.jpg"
+   },
+   {
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_5_ce1bcacc0238.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_5_ce1bcacc0238.jpg"
+   },
+   {
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_6_e0f221b17fc1.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_6_e0f221b17fc1.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:52:39.917Z",
+  "atualizadoEm": "2026-12-11T15:52:39.917Z",
+  "codigo": "HVG-0037"
  }
 ]
