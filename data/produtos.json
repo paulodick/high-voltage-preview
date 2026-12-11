@@ -9537,5 +9537,97 @@
     "criadoEm": "2026-12-11T21:11:59.619Z",
     "atualizadoEm": "2026-12-11T21:11:59.619Z",
     "codigo": "HVG-0047"
+  },
+  {
+    "categoria": "guitarras",
+    "marca": "Rickenbacker",
+    "modelo": "Madeira Natural",
+    "sub": "Hardware Dourado",
+    "ano": "",
+    "origem": "Estados Unidos",
+    "preco": 0,
+    "linhas": [
+      "Made in U.S.A."
+    ],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 0,
+    "historia": "A Rickenbacker foi fundada na Califórnia, nos Estados Unidos, em 1931, e é uma das marcas pioneiras da guitarra elétrica, com desenhos próprios que a tornaram inconfundível no palco.\n\nEsta unidade tem construção em madeira natural, com faixas escuras nas laterais e faixa clara no centro, braço de maple, headstock laminado com a inscrição Made in U.S.A. e ferragens douradas, incluindo o escudo espelhado.",
+    "geral": [
+      {
+        "k": "Cor",
+        "v": "Madeira natural em três faixas, com laterais escuras e faixa central clara, acabamento fosco"
+      },
+      {
+        "k": "Corpo",
+        "v": "Formato Rickenbacker, com ombros assimétricos"
+      },
+      {
+        "k": "Braço",
+        "v": "Maple, com escala de maple e marcadores pretos"
+      },
+      {
+        "k": "Captadores",
+        "v": "2 captadores com capas pretas e aros dourados"
+      },
+      {
+        "k": "Escudo",
+        "v": "Dourado espelhado"
+      },
+      {
+        "k": "Ponte",
+        "v": "Dourada, com selas individuais"
+      },
+      {
+        "k": "Afinadores",
+        "v": "Dourados"
+      },
+      {
+        "k": "Controles",
+        "v": "4 knobs dourados e chave seletora"
+      },
+      {
+        "k": "Headstock",
+        "v": "Madeira laminada, com logo Rickenbacker e inscrição Made in U.S.A."
+      },
+      {
+        "k": "Nº de série",
+        "v": "7875 (gravado na placa do jack)"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Rickenbacker Madeira Natural Hardware Dourado",
+    "slug": "rickenbacker-madeira-natural-hardware-dourado",
+    "status": "ativo",
+    "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "rickenbacker_madeira_natural_hardware_dourado_1_f8adb8ff6811.jpg",
+        "m": "rickenbacker_madeira_natural_hardware_dourado_1_f8adb8ff6811.jpg"
+      },
+      {
+        "p": "rickenbacker_madeira_natural_hardware_dourado_2_6e185b265d7b.jpg",
+        "m": "rickenbacker_madeira_natural_hardware_dourado_2_6e185b265d7b.jpg"
+      },
+      {
+        "p": "rickenbacker_madeira_natural_hardware_dourado_3_83687a07882f.jpg",
+        "m": "rickenbacker_madeira_natural_hardware_dourado_3_83687a07882f.jpg"
+      },
+      {
+        "p": "rickenbacker_madeira_natural_hardware_dourado_4_3056fa126bea.jpg",
+        "m": "rickenbacker_madeira_natural_hardware_dourado_4_3056fa126bea.jpg"
+      },
+      {
+        "p": "rickenbacker_madeira_natural_hardware_dourado_5_37d051380e9c.jpg",
+        "m": "rickenbacker_madeira_natural_hardware_dourado_5_37d051380e9c.jpg"
+      },
+      {
+        "p": "rickenbacker_madeira_natural_hardware_dourado_6_7204791be96e.jpg",
+        "m": "rickenbacker_madeira_natural_hardware_dourado_6_7204791be96e.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T21:14:41.167Z",
+    "atualizadoEm": "2026-12-11T21:14:41.167Z",
+    "codigo": "HVG-0048"
   }
 ]
