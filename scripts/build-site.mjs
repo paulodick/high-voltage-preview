@@ -458,6 +458,8 @@ export function construir(raiz) {
       return `${a}${Math.max(0, gt - mostradas)}${b}${gt}${c}`;
     });
     idx = idx.replace(/\d+( peças no acervo hoje)/, `${total}$1`);
+    // contador animado da seção "Compra de colecionador" (valor final + texto inicial)
+    idx = idx.replace(/(data-fx-fim=")\d+(">)\d+(<\/span><\/b><span>peças no acervo hoje)/, `$1${total}$2${total}$3`);
     for (const [c] of CATEGORIAS) {
       idx = idx.replace(new RegExp(`(cat=${c}"><span class="n">[^<]*</span><span class="nome">[^<]*</span><span class="qtd">)\\d+( peças)`), `$1${nCat(c)}$2`);
     }
