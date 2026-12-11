@@ -1553,7 +1553,7 @@
   "criadoEm": "099983",
   "origemMigracao": true,
   "atualizadoEm": "2026-12-07T22:06:45.788Z",
-  "codigo": "HVG-0024"
+  "codigo": "HVG-0027"
  },
  {
   "slug": "fender-american-professional-dark-night-2022",
@@ -1733,7 +1733,7 @@
   "criadoEm": "099984",
   "origemMigracao": true,
   "atualizadoEm": "2026-12-07T22:06:45.788Z",
-  "codigo": "HVG-0025"
+  "codigo": "HVG-0028"
  },
  {
   "slug": "washburn-mg-142fr-natural-1995-u-s-a",
@@ -2286,7 +2286,7 @@
   "criadoEm": "099987",
   "origemMigracao": true,
   "atualizadoEm": "2026-12-07T22:06:45.788Z",
-  "codigo": "HVG-0026"
+  "codigo": "HVG-0029"
  },
  {
   "slug": "gibson-les-paul-standard-high-performance-mojave-fade-2018",
@@ -2473,7 +2473,7 @@
   "criadoEm": "099988",
   "origemMigracao": true,
   "atualizadoEm": "2026-12-07T22:06:45.788Z",
-  "codigo": "HVG-0027"
+  "codigo": "HVG-0030"
  },
  {
   "slug": "fender-custom-shop-1956-stratocaster-nos-white-blonde-2006",
@@ -2841,7 +2841,7 @@
   "criadoEm": "099990",
   "origemMigracao": true,
   "atualizadoEm": "2026-12-07T22:06:45.788Z",
-  "codigo": "HVG-0028"
+  "codigo": "HVG-0031"
  },
  {
   "slug": "fender-american-standard-stratocaster-3-color-sunburst-1991",
@@ -3023,7 +3023,7 @@
   "criadoEm": "099991",
   "origemMigracao": true,
   "atualizadoEm": "2026-12-07T22:06:45.788Z",
-  "codigo": "HVG-0029"
+  "codigo": "HVG-0032"
  },
  {
   "slug": "gretsch-fsr-g5420tg-white-electromatic-hollowbody-singlecut-made-in-korea-2016",
@@ -3558,7 +3558,7 @@
   "criadoEm": "099994",
   "origemMigracao": true,
   "atualizadoEm": "2026-12-07T22:06:45.788Z",
-  "codigo": "HVG-0030"
+  "codigo": "HVG-0033"
  },
  {
   "slug": "washburn-nuno-bettencourt-n4xx-aniverssary-limited-edition-production-run-29100",
@@ -4246,7 +4246,7 @@
   "criadoEm": "099998",
   "origemMigracao": true,
   "atualizadoEm": "2026-12-07T22:06:45.788Z",
-  "codigo": "HVG-0031"
+  "codigo": "HVG-0034"
  },
  {
   "slug": "ibanez-rg652ahm-prestige-made-in-japan",
@@ -6559,5 +6559,249 @@
   "criadoEm": "2026-12-09T02:01:52.000Z",
   "atualizadoEm": "2026-12-09T02:01:52.000Z",
   "codigo": "HVP-0030"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Fender",
+  "modelo": "Stratocaster Ultra",
+  "sub": "Vermelha Flame Maple",
+  "ano": "1996",
+  "origem": "Estados Unidos",
+  "preco": 0,
+  "linhas": [
+   "Made in USA"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A Stratocaster Ultra foi lançada pela Fender em 1990 como a versão de topo da linha americana, apresentada pela própria marca como a \"Ultimate Stratocaster\". Foi produzida até o fim dos anos 1990.\n\nO corpo é de alder com lâminas de flame maple no tampo e no fundo, o braço de maple tem escala em ébano, e o som vem dos captadores Fender Lace Sensor, de baixo ruído. A ponte com tremolo travável Floyd Rose e as tarraxas travantes completam o conjunto, pensado para quem queria o desenho clássico com recursos modernos. Pelo número de série (N6), este exemplar é de 1996.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Vermelho translúcido, tampo e fundo com flame maple"
+   },
+   {
+    "k": "Série",
+    "v": "Ultra (placa do braço)"
+   },
+   {
+    "k": "Braço",
+    "v": "Maple, escala em ébano com marcadores de madrepérola"
+   },
+   {
+    "k": "Captadores",
+    "v": "Fender Lace Sensor, configuração HSS (humbucker na ponte)"
+   },
+   {
+    "k": "Ponte",
+    "v": "Tremolo travável Floyd Rose"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Travantes (locking)"
+   },
+   {
+    "k": "Controles",
+    "v": "Volume, 2 tones e chave de 5 posições"
+   },
+   {
+    "k": "Nº de série",
+    "v": "N6196323 (prefixo N6: 1996)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Fender Stratocaster Ultra Vermelha Flame Maple 1996",
+  "slug": "fender-stratocaster-ultra-vermelha-flame-maple-1996",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "fender_stratocaster_ultra_vermelha_flame_maple_1996_1_ef65daceab6e.jpg",
+    "m": "fender_stratocaster_ultra_vermelha_flame_maple_1996_1_ef65daceab6e.jpg"
+   },
+   {
+    "p": "fender_stratocaster_ultra_vermelha_flame_maple_1996_2_50728c3d3c4f.jpg",
+    "m": "fender_stratocaster_ultra_vermelha_flame_maple_1996_2_50728c3d3c4f.jpg"
+   },
+   {
+    "p": "fender_stratocaster_ultra_vermelha_flame_maple_1996_3_7723a43d71ce.jpg",
+    "m": "fender_stratocaster_ultra_vermelha_flame_maple_1996_3_7723a43d71ce.jpg"
+   },
+   {
+    "p": "fender_stratocaster_ultra_vermelha_flame_maple_1996_4_a6d8ef81f5b6.jpg",
+    "m": "fender_stratocaster_ultra_vermelha_flame_maple_1996_4_a6d8ef81f5b6.jpg"
+   },
+   {
+    "p": "fender_stratocaster_ultra_vermelha_flame_maple_1996_5_0dca4147d718.jpg",
+    "m": "fender_stratocaster_ultra_vermelha_flame_maple_1996_5_0dca4147d718.jpg"
+   },
+   {
+    "p": "fender_stratocaster_ultra_vermelha_flame_maple_1996_6_e652fa12b1aa.jpg",
+    "m": "fender_stratocaster_ultra_vermelha_flame_maple_1996_6_e652fa12b1aa.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:30:24.634Z",
+  "atualizadoEm": "2026-12-11T15:30:24.634Z",
+  "codigo": "HVG-0024"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Carrozza",
+  "modelo": "Floyd Rose Flame Maple",
+  "sub": "Natural Seymour Duncan",
+  "ano": "",
+  "origem": "Brasil",
+  "preco": 0,
+  "linhas": [
+   "Luthieria brasileira"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A Carrozza Custom Guitars é uma fábrica brasileira de guitarras elétricas instalada em Jaú, no interior de São Paulo. Seu catálogo inclui desenhos como a Juliett, de estilo Telecaster, as superstrats Scarlett e STX e a Stella, de formato original.\n\nEsta unidade, feita no Brasil, combina tampo de flame maple e braço de maple birdseye com ferragens Gotoh pretas, tremolo travável e dois humbuckers Seymour Duncan, uma configuração clássica das guitarras de rock e shred.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Natural, tampo com flame maple"
+   },
+   {
+    "k": "Braço",
+    "v": "Maple birdseye, escala maple com marcadores pretos"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers Seymour Duncan"
+   },
+   {
+    "k": "Ponte",
+    "v": "Tremolo travável Gotoh (Japão)"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Gotoh (Japão), pretos"
+   },
+   {
+    "k": "Controles",
+    "v": "1 volume e chave seletora"
+   },
+   {
+    "k": "Nº de série",
+    "v": "SN26069 (verso do headstock)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Carrozza Floyd Rose Flame Maple Natural Seymour Duncan",
+  "slug": "carrozza-floyd-rose-flame-maple-natural-seymour-duncan",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_1_397a8363dbbe.jpg",
+    "m": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_1_397a8363dbbe.jpg"
+   },
+   {
+    "p": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_2_7f39a274bf2e.jpg",
+    "m": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_2_7f39a274bf2e.jpg"
+   },
+   {
+    "p": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_3_d7f6c1d542d9.jpg",
+    "m": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_3_d7f6c1d542d9.jpg"
+   },
+   {
+    "p": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_4_61fab3ae0056.jpg",
+    "m": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_4_61fab3ae0056.jpg"
+   },
+   {
+    "p": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_5_9dc60581a71c.jpg",
+    "m": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_5_9dc60581a71c.jpg"
+   },
+   {
+    "p": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_6_eb6a0aa1c807.jpg",
+    "m": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_6_eb6a0aa1c807.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:30:24.634Z",
+  "atualizadoEm": "2026-12-11T15:30:24.634Z",
+  "codigo": "HVG-0025"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "PRS",
+  "modelo": "SE SVN",
+  "sub": "Vermelha Flame Maple",
+  "ano": "",
+  "origem": "Indonésia",
+  "preco": 0,
+  "linhas": [
+   "7 cordas"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A PRS Guitars foi fundada por Paul Reed Smith em 1985, em Annapolis, nos Estados Unidos, e ficou conhecida pelo corte duplo elegante, pelos tampos figurados e pelos inlays de pássaros no braço. A linha SE, lançada em 2001, leva esse desenho e a qualidade de construção da marca a preços mais acessíveis, com fabricação na Ásia.\n\nA SE SVN é a versão de sete cordas da linha, com a corda grave extra para afinações mais baixas e riffs pesados. Esta unidade, em vermelho com tampo flame maple, foi fabricada na Indonésia pela Cor-Tek, sob licença exclusiva da PRS, como indica a etiqueta do headstock.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Vermelho translúcido, tampo com flame maple"
+   },
+   {
+    "k": "Cordas",
+    "v": "7"
+   },
+   {
+    "k": "Escala",
+    "v": "Escura, com inlays de pássaros (birds)"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers"
+   },
+   {
+    "k": "Ponte",
+    "v": "Fixa, de 7 cordas"
+   },
+   {
+    "k": "Afinadores",
+    "v": "PRS"
+   },
+   {
+    "k": "Etiqueta",
+    "v": "Built by Cor-Tek Musical Instrument Co., LTD, Indonesia, under exclusive license for PRS Guitars (CTI A11706)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "PRS SE SVN Vermelha Flame Maple",
+  "slug": "prs-se-svn-vermelha-flame-maple",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "prs_se_svn_vermelha_flame_maple_1_bb00566db50f.jpg",
+    "m": "prs_se_svn_vermelha_flame_maple_1_bb00566db50f.jpg"
+   },
+   {
+    "p": "prs_se_svn_vermelha_flame_maple_2_652bfd8eeb37.jpg",
+    "m": "prs_se_svn_vermelha_flame_maple_2_652bfd8eeb37.jpg"
+   },
+   {
+    "p": "prs_se_svn_vermelha_flame_maple_3_5aac47564059.jpg",
+    "m": "prs_se_svn_vermelha_flame_maple_3_5aac47564059.jpg"
+   },
+   {
+    "p": "prs_se_svn_vermelha_flame_maple_4_a34f52eac0d1.jpg",
+    "m": "prs_se_svn_vermelha_flame_maple_4_a34f52eac0d1.jpg"
+   },
+   {
+    "p": "prs_se_svn_vermelha_flame_maple_5_fa96d6f8ebfe.jpg",
+    "m": "prs_se_svn_vermelha_flame_maple_5_fa96d6f8ebfe.jpg"
+   },
+   {
+    "p": "prs_se_svn_vermelha_flame_maple_6_af94bd24fa17.jpg",
+    "m": "prs_se_svn_vermelha_flame_maple_6_af94bd24fa17.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:30:24.634Z",
+  "atualizadoEm": "2026-12-11T15:30:24.634Z",
+  "codigo": "HVG-0026"
  }
 ]
