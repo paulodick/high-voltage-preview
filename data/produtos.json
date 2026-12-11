@@ -7776,5 +7776,1475 @@
     "criadoEm": "2026-12-11T15:52:39.917Z",
     "atualizadoEm": "2026-12-11T15:52:39.917Z",
     "codigo": "HVG-0037"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "RC-2 Loop Station",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Looper"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss RC-2 Loop Station",
+    "slug": "boss-rc-2-loop-station",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "boss_rc_2_loop_station_1_35e9bfa67981.jpg",
+        "m": "boss_rc_2_loop_station_1_35e9bfa67981.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:32:51.899Z",
+    "atualizadoEm": "2026-12-11T16:32:51.899Z",
+    "codigo": "HVP-0031"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "OS-2 OverDrive/Distortion",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive e distorção"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss OS-2 OverDrive/Distortion",
+    "slug": "boss-os-2-overdrive-distortion",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "boss_os_2_overdrive_distortion_1_4deba6774484.jpg",
+        "m": "boss_os_2_overdrive_distortion_1_4deba6774484.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:32:52.899Z",
+    "atualizadoEm": "2026-12-11T16:32:52.899Z",
+    "codigo": "HVP-0032"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "JHS",
+    "modelo": "Pedal creme",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "JHS Pedal creme",
+    "slug": "jhs-pedal-creme",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "jhs_pedal_creme_1_dce1ccbb622c.jpg",
+        "m": "jhs_pedal_creme_1_dce1ccbb622c.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:32:53.899Z",
+    "atualizadoEm": "2026-12-11T16:32:53.899Z",
+    "codigo": "HVP-0033"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "JHS",
+    "modelo": "Muffuletta",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Fuzz"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "JHS Muffuletta",
+    "slug": "jhs-muffuletta",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "jhs_muffuletta_1_a650bd6616f0.jpg",
+        "m": "jhs_muffuletta_1_a650bd6616f0.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:32:54.899Z",
+    "atualizadoEm": "2026-12-11T16:32:54.899Z",
+    "codigo": "HVP-0034"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "JHS",
+    "modelo": "Moonshine",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "JHS Moonshine",
+    "slug": "jhs-moonshine",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "jhs_moonshine_1_d5ec31cc0b11.jpg",
+        "m": "jhs_moonshine_1_d5ec31cc0b11.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:32:55.899Z",
+    "atualizadoEm": "2026-12-11T16:32:55.899Z",
+    "codigo": "HVP-0035"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "JHS",
+    "modelo": "Cheese Ball",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "JHS Cheese Ball",
+    "slug": "jhs-cheese-ball",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "jhs_cheese_ball_1_4feba24c176f.jpg",
+        "m": "jhs_cheese_ball_1_4feba24c176f.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:32:56.899Z",
+    "atualizadoEm": "2026-12-11T16:32:56.899Z",
+    "codigo": "HVP-0036"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Fender",
+    "modelo": "Blender",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Fuzz"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Fender Blender",
+    "slug": "fender-blender",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "fender_blender_1_1b86bbf2bb6e.jpg",
+        "m": "fender_blender_1_1b86bbf2bb6e.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:32:57.899Z",
+    "atualizadoEm": "2026-12-11T16:32:57.899Z",
+    "codigo": "HVP-0037"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Electro-Harmonix",
+    "modelo": "Octave Multiplexer",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Octaver"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Electro-Harmonix Octave Multiplexer",
+    "slug": "electro-harmonix-octave-multiplexer",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "electro_harmonix_octave_multiplexer_1_6a926abda83c.jpg",
+        "m": "electro_harmonix_octave_multiplexer_1_6a926abda83c.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:32:58.899Z",
+    "atualizadoEm": "2026-12-11T16:32:58.899Z",
+    "codigo": "HVP-0038"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Electro-Harmonix",
+    "modelo": "Stereo Pulsar",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Tremolo"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Electro-Harmonix Stereo Pulsar",
+    "slug": "electro-harmonix-stereo-pulsar",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "electro_harmonix_stereo_pulsar_1_7460db44e5cd.jpg",
+        "m": "electro_harmonix_stereo_pulsar_1_7460db44e5cd.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:32:59.899Z",
+    "atualizadoEm": "2026-12-11T16:32:59.899Z",
+    "codigo": "HVP-0039"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Electro-Harmonix",
+    "modelo": "English Muffin",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Electro-Harmonix English Muffin",
+    "slug": "electro-harmonix-english-muffin",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "electro_harmonix_english_muffin_1_ef8bc6a9df13.jpg",
+        "m": "electro_harmonix_english_muffin_1_ef8bc6a9df13.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:00.899Z",
+    "atualizadoEm": "2026-12-11T16:33:00.899Z",
+    "codigo": "HVP-0040"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "",
+    "modelo": "Royalist",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Pré-amplificador valvulado"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Royalist",
+    "slug": "royalist",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "royalist_1_3a09c3e92833.jpg",
+        "m": "royalist_1_3a09c3e92833.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:01.899Z",
+    "atualizadoEm": "2026-12-11T16:33:01.899Z",
+    "codigo": "HVP-0041"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "DD-3 Digital Delay",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Delay"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss DD-3 Digital Delay",
+    "slug": "boss-dd-3-digital-delay",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "boss_dd_3_digital_delay_1_e1630140dce3.jpg",
+        "m": "boss_dd_3_digital_delay_1_e1630140dce3.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:02.899Z",
+    "atualizadoEm": "2026-12-11T16:33:02.899Z",
+    "codigo": "HVP-0042"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "MXR",
+    "modelo": "Analog Chorus",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Chorus"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "MXR Analog Chorus",
+    "slug": "mxr-analog-chorus",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "mxr_analog_chorus_1_fb56d1859b7d.jpg",
+        "m": "mxr_analog_chorus_1_fb56d1859b7d.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:03.899Z",
+    "atualizadoEm": "2026-12-11T16:33:03.899Z",
+    "codigo": "HVP-0043"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "MXR",
+    "modelo": "Octavio",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Fuzz"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "MXR Octavio",
+    "slug": "mxr-octavio",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "mxr_octavio_1_37c2742d13d6.jpg",
+        "m": "mxr_octavio_1_37c2742d13d6.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:04.899Z",
+    "atualizadoEm": "2026-12-11T16:33:04.899Z",
+    "codigo": "HVP-0044"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Ibanez",
+    "modelo": "Tube Screamer",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Ibanez Tube Screamer",
+    "slug": "ibanez-tube-screamer",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "ibanez_tube_screamer_1_a4b9db3c0a53.jpg",
+        "m": "ibanez_tube_screamer_1_a4b9db3c0a53.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:05.899Z",
+    "atualizadoEm": "2026-12-11T16:33:05.899Z",
+    "codigo": "HVP-0045"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Strymon",
+    "modelo": "Deco",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Saturação e doubletracker"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Strymon Deco",
+    "slug": "strymon-deco",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "strymon_deco_1_63732b3abb2d.jpg",
+        "m": "strymon_deco_1_63732b3abb2d.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:06.899Z",
+    "atualizadoEm": "2026-12-11T16:33:06.899Z",
+    "codigo": "HVP-0046"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Strymon",
+    "modelo": "BigSky",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Reverb"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Strymon BigSky",
+    "slug": "strymon-bigsky",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "strymon_bigsky_1_b6e0d4316309.jpg",
+        "m": "strymon_bigsky_1_b6e0d4316309.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:07.899Z",
+    "atualizadoEm": "2026-12-11T16:33:07.899Z",
+    "codigo": "HVP-0047"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Ibanez",
+    "modelo": "TS808HW Tube Screamer Handwired",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Ibanez TS808HW Tube Screamer Handwired",
+    "slug": "ibanez-ts808hw-tube-screamer-handwired",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "ibanez_ts808hw_tube_screamer_handwired_1_dc42292c54f1.jpg",
+        "m": "ibanez_ts808hw_tube_screamer_handwired_1_dc42292c54f1.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:08.899Z",
+    "atualizadoEm": "2026-12-11T16:33:08.899Z",
+    "codigo": "HVP-0048"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "",
+    "modelo": "Pedal dourado",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "Pedal dourado",
+    "slug": "pedal-dourado",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "pedal_dourado_1_200a96617b63.jpg",
+        "m": "pedal_dourado_1_200a96617b63.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:09.899Z",
+    "atualizadoEm": "2026-12-11T16:33:09.899Z",
+    "codigo": "HVP-0049"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Xotic",
+    "modelo": "AC Booster",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Booster"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Xotic AC Booster",
+    "slug": "xotic-ac-booster",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "xotic_ac_booster_1_f1e77fea2a2c.jpg",
+        "m": "xotic_ac_booster_1_f1e77fea2a2c.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:10.899Z",
+    "atualizadoEm": "2026-12-11T16:33:10.899Z",
+    "codigo": "HVP-0050"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "",
+    "modelo": "Musket",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "Musket",
+    "slug": "musket",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "musket_1_7123684be19e.jpg",
+        "m": "musket_1_7123684be19e.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:11.899Z",
+    "atualizadoEm": "2026-12-11T16:33:11.899Z",
+    "codigo": "HVP-0051"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "",
+    "modelo": "AH-1 Distortion",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Distorção"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "AH-1 Distortion",
+    "slug": "ah-1-distortion",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "ah_1_distortion_1_e89307454d29.jpg",
+        "m": "ah_1_distortion_1_e89307454d29.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:12.899Z",
+    "atualizadoEm": "2026-12-11T16:33:12.899Z",
+    "codigo": "HVP-0052"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "TC Electronic",
+    "modelo": "Hall of Fame",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Reverb"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "TC Electronic Hall of Fame",
+    "slug": "tc-electronic-hall-of-fame",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "tc_electronic_hall_of_fame_1_289f538f9a9d.jpg",
+        "m": "tc_electronic_hall_of_fame_1_289f538f9a9d.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:13.899Z",
+    "atualizadoEm": "2026-12-11T16:33:13.899Z",
+    "codigo": "HVP-0053"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Walrus Audio",
+    "modelo": "Mako D1",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Delay"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Walrus Audio Mako D1",
+    "slug": "walrus-audio-mako-d1",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "walrus_audio_mako_d1_1_fce1daf8266d.jpg",
+        "m": "walrus_audio_mako_d1_1_fce1daf8266d.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:14.899Z",
+    "atualizadoEm": "2026-12-11T16:33:14.899Z",
+    "codigo": "HVP-0054"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "RC-30 Loop Station",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Looper"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss RC-30 Loop Station",
+    "slug": "boss-rc-30-loop-station",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "boss_rc_30_loop_station_1_6fffeaef72c4.jpg",
+        "m": "boss_rc_30_loop_station_1_6fffeaef72c4.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:15.899Z",
+    "atualizadoEm": "2026-12-11T16:33:15.899Z",
+    "codigo": "HVP-0055"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Joemeek",
+    "modelo": "Optical Compressor",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Compressor"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Joemeek Optical Compressor",
+    "slug": "joemeek-optical-compressor",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "joemeek_optical_compressor_1_62b72c33824b.jpg",
+        "m": "joemeek_optical_compressor_1_62b72c33824b.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:16.899Z",
+    "atualizadoEm": "2026-12-11T16:33:16.899Z",
+    "codigo": "HVP-0056"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "",
+    "modelo": "Future Impact V4",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "Future Impact V4",
+    "slug": "future-impact-v4",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "future_impact_v4_1_ec582b8e8cf4.jpg",
+        "m": "future_impact_v4_1_ec582b8e8cf4.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:17.899Z",
+    "atualizadoEm": "2026-12-11T16:33:17.899Z",
+    "codigo": "HVP-0057"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Electro-Harmonix",
+    "modelo": "Tone Tattoo",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "Electro-Harmonix Tone Tattoo",
+    "slug": "electro-harmonix-tone-tattoo",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "electro_harmonix_tone_tattoo_1_734426073f7a.jpg",
+        "m": "electro_harmonix_tone_tattoo_1_734426073f7a.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:18.899Z",
+    "atualizadoEm": "2026-12-11T16:33:18.899Z",
+    "codigo": "HVP-0058"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Voodoo Lab",
+    "modelo": "Sparkle Drive MOD",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Voodoo Lab Sparkle Drive MOD",
+    "slug": "voodoo-lab-sparkle-drive-mod",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "voodoo_lab_sparkle_drive_mod_1_77cc5fd39864.jpg",
+        "m": "voodoo_lab_sparkle_drive_mod_1_77cc5fd39864.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:19.899Z",
+    "atualizadoEm": "2026-12-11T16:33:19.899Z",
+    "codigo": "HVP-0059"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Wampler",
+    "modelo": "Dual Fusion",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Wampler Dual Fusion",
+    "slug": "wampler-dual-fusion",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "wampler_dual_fusion_1_f028c46d4dbf.jpg",
+        "m": "wampler_dual_fusion_1_f028c46d4dbf.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:20.899Z",
+    "atualizadoEm": "2026-12-11T16:33:20.899Z",
+    "codigo": "HVP-0060"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Xotic",
+    "modelo": "SP Compressor",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Compressor"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Xotic SP Compressor",
+    "slug": "xotic-sp-compressor",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "xotic_sp_compressor_1_916db5172663.jpg",
+        "m": "xotic_sp_compressor_1_916db5172663.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:21.899Z",
+    "atualizadoEm": "2026-12-11T16:33:21.899Z",
+    "codigo": "HVP-0061"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "",
+    "modelo": "Pedal verde-limão pequeno",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "Pedal verde-limão pequeno",
+    "slug": "pedal-verde-limao-pequeno",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "pedal_verde_limao_pequeno_1_5748f65d7840.jpg",
+        "m": "pedal_verde_limao_pequeno_1_5748f65d7840.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:22.899Z",
+    "atualizadoEm": "2026-12-11T16:33:22.899Z",
+    "codigo": "HVP-0062"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "",
+    "modelo": "Air Lane Drive",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "Air Lane Drive",
+    "slug": "air-lane-drive",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "air_lane_drive_1_581e4d060686.jpg",
+        "m": "air_lane_drive_1_581e4d060686.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:23.899Z",
+    "atualizadoEm": "2026-12-11T16:33:23.899Z",
+    "codigo": "HVP-0063"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "",
+    "modelo": "The Sound",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "The Sound",
+    "slug": "the-sound",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "the_sound_1_436a2c3f4840.jpg",
+        "m": "the_sound_1_436a2c3f4840.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:24.899Z",
+    "atualizadoEm": "2026-12-11T16:33:24.899Z",
+    "codigo": "HVP-0064"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Fender",
+    "modelo": "Bubbler Chorus",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Chorus"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Fender Bubbler Chorus",
+    "slug": "fender-bubbler-chorus",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "fender_bubbler_chorus_1_52dd9a6f7047.jpg",
+        "m": "fender_bubbler_chorus_1_52dd9a6f7047.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:25.899Z",
+    "atualizadoEm": "2026-12-11T16:33:25.899Z",
+    "codigo": "HVP-0065"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "T-Rex",
+    "modelo": "Pedal com estrela (assinado)",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "T-Rex Pedal com estrela (assinado)",
+    "slug": "t-rex-pedal-com-estrela-assinado",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "t_rex_pedal_com_estrela_assinado_1_39e2dda612ce.jpg",
+        "m": "t_rex_pedal_com_estrela_assinado_1_39e2dda612ce.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:26.899Z",
+    "atualizadoEm": "2026-12-11T16:33:26.899Z",
+    "codigo": "HVP-0066"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Vertex",
+    "modelo": "Ultraphonix",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Overdrive"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Vertex Ultraphonix",
+    "slug": "vertex-ultraphonix",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "vertex_ultraphonix_1_7489896c0d1e.jpg",
+        "m": "vertex_ultraphonix_1_7489896c0d1e.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:27.899Z",
+    "atualizadoEm": "2026-12-11T16:33:27.899Z",
+    "codigo": "HVP-0067"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Strymon",
+    "modelo": "Ola",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Chorus e vibrato"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Strymon Ola",
+    "slug": "strymon-ola",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "strymon_ola_1_9ca3effce0d8.jpg",
+        "m": "strymon_ola_1_9ca3effce0d8.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:28.899Z",
+    "atualizadoEm": "2026-12-11T16:33:28.899Z",
+    "codigo": "HVP-0068"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Strymon",
+    "modelo": "TimeLine",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Delay"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Strymon TimeLine",
+    "slug": "strymon-timeline",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "strymon_timeline_1_9ac2d34bbb27.jpg",
+        "m": "strymon_timeline_1_9ac2d34bbb27.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:29.899Z",
+    "atualizadoEm": "2026-12-11T16:33:29.899Z",
+    "codigo": "HVP-0069"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Positive Grid",
+    "modelo": "BIAS Distortion",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Distorção"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Positive Grid BIAS Distortion",
+    "slug": "positive-grid-bias-distortion",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "positive_grid_bias_distortion_1_a97860f707e4.jpg",
+        "m": "positive_grid_bias_distortion_1_a97860f707e4.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:30.899Z",
+    "atualizadoEm": "2026-12-11T16:33:30.899Z",
+    "codigo": "HVP-0070"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Warm Audio",
+    "modelo": "Foxy Tone Box",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Fuzz"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Warm Audio Foxy Tone Box",
+    "slug": "warm-audio-foxy-tone-box",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "warm_audio_foxy_tone_box_1_404bd125f925.jpg",
+        "m": "warm_audio_foxy_tone_box_1_404bd125f925.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:31.899Z",
+    "atualizadoEm": "2026-12-11T16:33:31.899Z",
+    "codigo": "HVP-0071"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "",
+    "modelo": "Toxic Twins",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "Toxic Twins",
+    "slug": "toxic-twins",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "toxic_twins_1_a6522564b100.jpg",
+        "m": "toxic_twins_1_a6522564b100.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:32.899Z",
+    "atualizadoEm": "2026-12-11T16:33:32.899Z",
+    "codigo": "HVP-0072"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "",
+    "modelo": "Pedal verde-limão com trevo",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [],
+    "specs": [],
+    "nomeCompleto": "Pedal verde-limão com trevo",
+    "slug": "pedal-verde-limao-com-trevo",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "pedal_verde_limao_com_trevo_1_40b4c13c773d.jpg",
+        "m": "pedal_verde_limao_com_trevo_1_40b4c13c773d.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:33.899Z",
+    "atualizadoEm": "2026-12-11T16:33:33.899Z",
+    "codigo": "HVP-0073"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Boss",
+    "modelo": "CE-2 Chorus",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Chorus"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Boss CE-2 Chorus",
+    "slug": "boss-ce-2-chorus",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "boss_ce_2_chorus_1_8cdde2e9814f.jpg",
+        "m": "boss_ce_2_chorus_1_8cdde2e9814f.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:34.899Z",
+    "atualizadoEm": "2026-12-11T16:33:34.899Z",
+    "codigo": "HVP-0074"
+  },
+  {
+    "categoria": "pedais",
+    "marca": "Line 6",
+    "modelo": "DL4 Delay Modeler",
+    "sub": "",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 1,
+    "historia": "",
+    "geral": [
+      {
+        "k": "Tipo",
+        "v": "Delay"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Line 6 DL4 Delay Modeler",
+    "slug": "line-6-dl4-delay-modeler",
+    "status": "ativo",
+    "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "line_6_dl4_delay_modeler_1_d1964d3c88f6.jpg",
+        "m": "line_6_dl4_delay_modeler_1_d1964d3c88f6.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T16:33:35.899Z",
+    "atualizadoEm": "2026-12-11T16:33:35.899Z",
+    "codigo": "HVP-0075"
   }
 ]

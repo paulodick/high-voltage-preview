@@ -204,7 +204,7 @@ export function paginaProduto(p, todos, partes) {
     '@type': 'Product',
     name: p.nomeCompleto,
     ...(p.codigo ? { sku: p.codigo } : {}),
-    brand: { '@type': 'Brand', name: p.marca },
+    ...(p.marca ? { brand: { '@type': 'Brand', name: p.marca } } : {}),
     image: imgs,
     description: p.seo?.jsonld ?? p.nomeCompleto,
     offers: {
@@ -256,7 +256,7 @@ ${partes.cabecaFixa}
   <button class="topo__menu" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </header>
 <main id="conteudo" class="pagina">
-  <ol class="migalha"><li><a href="../index.html">Início</a></li><li><a href="../catalogo.html">Acervo</a></li><li><a href="../catalogo.html?cat=${p.categoria}">${catRot}</a></li><li><a href="../catalogo.html?marca=${marcaUrl}">${esc(p.marca)}</a></li></ol>
+  <ol class="migalha"><li><a href="../index.html">Início</a></li><li><a href="../catalogo.html">Acervo</a></li><li><a href="../catalogo.html?cat=${p.categoria}">${catRot}</a></li>${p.marca ? `<li><a href="../catalogo.html?marca=${marcaUrl}">${esc(p.marca)}</a></li>` : ''}</ol>
   <div class="produto">
     <div class="galeria">
       <div class="galeria__principal"><img src="${esc(imgs[0])}" alt="${esc(p.nomeCompleto)} — foto 1"></div>
