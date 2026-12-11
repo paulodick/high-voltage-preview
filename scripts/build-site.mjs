@@ -90,7 +90,7 @@ function cardLi(p, pos) {
   const preco = Number(p.preco);
   const raio = itensRaioX(p).map(([k, v], i) => `<span style="--i:${i}"><b>${esc(k)}</b>${esc(p.card?.raioX ? v : recorta(v, 32))}</span>`).join('');
   const tag = p.card && 'tag' in p.card ? p.card.tag : (p.linhas || [])[0];
-  const busca = p.card?.busca ?? `${p.nomeCompleto} ${p.sub || ''} ${p.marca} ${p.ano || ''}`.toLowerCase().replace(/\s+$/, '') + ' ';
+  const busca = p.card?.busca ?? `${p.nomeCompleto} ${p.sub || ''} ${p.marca} ${p.ano || ''} ${p.codigo || ''}`.toLowerCase().replace(/\s+$/, '') + ' ';
   const foto = p.fotos[0];
   return (
     `<li><a class="card" href="produto/${p.slug}.html" data-cat="${p.categoria}" data-marca="${esc(p.marca)}" data-faixa="${faixaDe(preco)}" data-decada="${decadaDe(p.ano)}" data-origem="${esc(p.origem || '')}" data-linhas="${esc((p.linhas || []).join('|'))}" data-preco="${preco}" data-ano="${p.ano || ''}" data-pos="${p.card?.pos ?? pos}" data-busca="${esc(busca)}">\n` +
@@ -99,7 +99,7 @@ function cardLi(p, pos) {
     (tag ? `    <span class="card__tag">${esc(tag)}</span>` : '    ') + `<span class="card__on" aria-hidden="true">ON</span>\n` +
     `    <span class="card__ver" aria-hidden="true">Ver ficha técnica →</span></div>\n` +
     `  <div class="card__corpo">\n` +
-    `    <span class="card__marca">${esc(p.marca)}</span>\n` +
+    `    <span class="card__marca">${esc(p.marca)}${p.codigo ? `<span class="card__cod">${esc(p.codigo)}</span>` : ''}</span>\n` +
     `    <span class="card__nome">${esc(p.modelo)}</span>\n` +
     `    <span class="card__sub">${esc(subCard(p))}</span>\n` +
     (preco > 0
@@ -202,6 +202,7 @@ export function paginaProduto(p, todos, partes) {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: p.nomeCompleto,
+    ...(p.codigo ? { sku: p.codigo } : {}),
     brand: { '@type': 'Brand', name: p.marca },
     image: imgs,
     description: p.seo?.jsonld ?? p.nomeCompleto,
@@ -213,7 +214,7 @@ export function paginaProduto(p, todos, partes) {
   };
   const meta = p.seo?.meta ?? (preco > 0 ? `${p.nomeCompleto}. ${reais(preco)} ou ${reais(pix)} no Pix. Ficha técnica completa, fotos reais e procedência.` : `${p.nomeCompleto}. Preço sob consulta. Ficha técnica completa, fotos reais e procedência.`);
   const titulo = `${p.nomeCompleto} — High Voltage Custom Shop`;
-  const zapTxt = `Olá, High Voltage! Tenho interesse em: ${p.nomeCompleto}${preco > 0 ? ` (${reais(preco)})` : ''}.` + (p.lojaUrl ? ` ${p.lojaUrl}` : '');
+  const zapTxt = `Olá, High Voltage! Tenho interesse em: ${p.nomeCompleto}${p.codigo ? ` (cód. ${p.codigo})` : ''}${preco > 0 ? ` (${reais(preco)})` : ''}.` + (p.lojaUrl ? ` ${p.lojaUrl}` : '');
   const zap = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(zapTxt)}`;
   const chips = [];
   if (p.ano) chips.push(`<li${(p.anoVerm ?? (p.linhas || []).includes('Vintage')) ? ' class="verm"' : ''}>${esc(p.ano)}</li>`);
@@ -261,7 +262,7 @@ ${partes.cabecaFixa}
       <div class="galeria__miniaturas">${miniaturas}</div>
     </div>
     <div class="info">
-      <span class="card__marca">${esc(p.marca)}</span>
+      <span class="card__marca">${esc(p.marca)}${p.codigo ? `<span class="card__cod">${esc(p.codigo)}</span>` : ''}</span>
       <h1>${esc(p.modelo)}</h1>
       ${p.sub ? `<p class="info__sub">${esc(p.sub)}</p>` : ''}
       <p class="info__nome-completo">${esc(p.nomeCompleto)}</p>
