@@ -18,7 +18,7 @@ function validarProduto(b) {
     linhas: (Array.isArray(b.linhas) ? b.linhas : []).map((x) => txt(x, 40)).filter(Boolean).slice(0, 6),
     acabamento: txt(b.acabamento, 120), acabamentoRotulo: txt(b.acabamentoRotulo, 30),
     prazoDias: Math.max(0, Math.min(30, Number(b.prazoDias) || 0)),
-    lojaUrl: txt(b.lojaUrl, 500), historia: txt(b.historia, 6000),
+    lojaUrl: txt(b.lojaUrl, 500), historia: txt(b.historia, 6000), ...(b.baixo === true && b.categoria === 'guitarras' ? { baixo: true } : {}),
     geral: (Array.isArray(b.geral) ? b.geral : []).map((i) => ({ k: txt(i.k, 60), v: txt(i.v, 200) })).filter((i) => i.k && i.v).slice(0, 12),
     specs: (Array.isArray(b.specs) ? b.specs : []).map((g) => ({ grupo: txt(g.grupo, 60), itens: (Array.isArray(g.itens) ? g.itens : []).map((i) => ({ k: txt(i.k, 60), v: txt(i.v, 300) })).filter((i) => i.k && i.v).slice(0, 25) })).filter((g) => g.grupo && g.itens.length).slice(0, 8),
   };
@@ -26,6 +26,7 @@ function validarProduto(b) {
   if (!CATEGORIAS.includes(p.categoria)) erros.push('Escolha a categoria.');
   if (!p.marca) erros.push('Informe a marca.');
   if (!p.modelo) erros.push('Informe o modelo.');
+  if (p.categoria === 'guitarras' && p.historia.length < 40) erros.push('Preencha a história da guitarra (campo obrigatório, mínimo de 40 letras).');
   if (!(p.preco >= 0) || p.preco > 5000000) erros.push('Informe um preço válido ou deixe em branco (sob consulta).');
   if (p.ano && !/^\d{4}$/.test(p.ano)) erros.push('O ano deve ter 4 dígitos.');
   if (p.lojaUrl && !/^https:\/\/[^\s]+$/.test(p.lojaUrl)) erros.push('O link da loja virtual deve começar com https://');
@@ -34,6 +35,13 @@ function validarProduto(b) {
   p.nomeCompleto = [p.marca, p.modelo, p.sub, p.ano].filter(Boolean).join(' ').replace(/\s+/g, ' ');
   return { p, erros };
 }
+
+// código de estoque: HVG-0001 (guitarras) e HVB-0001 (baixos), só para peças à venda; nunca muda depois de dado
+export function proximoCodigo(lista, prefixo) {
+  const n = lista.map((x) => String(x.codigo || '').match(new RegExp(`^${prefixo}-(\\d+)$`))).filter(Boolean).map((m) => Number(m[1]));
+  return `${prefixo}-${String((n.length ? Math.max(...n) : 0) + 1).padStart(4, '0')}`;
+}
+const prefixoDe = (p) => (p.baixo ? 'HVB' : 'HVG');
 
 function dataUrlParaBuffer(s) {
   const m = String(s || '').match(/^data:image\/jpeg;base64,([A-Za-z0-9+/=]+)$/);
@@ -112,7 +120,9 @@ export function criarApp(cfg) {
           mantidas = [...mantidas, { p: nome, m: nome }];
         }
         if (!mantidas.length) { const e = new Error('Envie pelo menos uma foto.'); e.status = 400; throw e; }
-        const registro = { ...p, slug, status: antigo?.status || 'ativo', fotos: mantidas, criadoEm: antigo?.criadoEm || new Date().toISOString(), atualizadoEm: new Date().toISOString() };
+        const status = antigo?.status || 'ativo';
+        const codigo = antigo?.codigo || (p.categoria === 'guitarras' && status === 'ativo' ? proximoCodigo(lista, prefixoDe(p)) : undefined);
+        const registro = { ...p, ...(codigo ? { codigo } : {}), slug, status, fotos: mantidas, criadoEm: antigo?.criadoEm || new Date().toISOString(), atualizadoEm: new Date().toISOString() };
         const nova = antigo ? lista.map((x) => (x.slug === slug ? registro : x)) : [...lista, registro];
         arquivos.push({ caminho: ARQ_PRODUTOS, conteudo: gravaLista(nova) });
         return arquivos;
@@ -135,7 +145,7 @@ export function criarApp(cfg) {
         if (status === 'removido') {
           nova = lista.filter((x) => x !== p);
           for (const f of p.fotos) arquivos.push({ caminho: `img/prod/${f.p}`, conteudo: null }, { caminho: `img/mini/${f.m}`, conteudo: null });
-        } else nova = lista.map((x) => (x === p ? { ...x, status, atualizadoEm: new Date().toISOString() } : x));
+        } else nova = lista.map((x) => (x === p ? { ...x, status, ...(status === 'ativo' && !x.codigo && x.categoria === 'guitarras' ? { codigo: proximoCodigo(lista, prefixoDe(x)) } : {}), atualizadoEm: new Date().toISOString() } : x));
         arquivos.push({ caminho: ARQ_PRODUTOS, conteudo: gravaLista(nova) });
         return arquivos;
       });
