@@ -39,3 +39,9 @@ O botão **Enviar por e-mail** do painel de orçamentos manda o orçamento (com 
 - No plano gratuito do Render a API "dorme"; o primeiro acesso do dia pode levar ~30 s.
 - Confirme na primeira publicação real se o GitHub Pages republica após o commit do bot do workflow. Se não republicar, troque `GITHUB_TOKEN` do workflow por um token pessoal no passo `git push`.
 - Se editar um arquivo gerado (`produto/<peça>.html` criada pelo painel) à mão, a próxima publicação o sobrescreve: edite pelo painel.
+
+## Etiquetas com QR Code (código por peça)
+- Toda peça tem um **código** que nunca muda: `HVG-0001` (guitarra), `HVB-` (baixo), `HVA-` (amplificador), `HVP-` (pedal), `HVX-` (acessório). Peças novas ganham o código ao publicar; as antigas ganharam na migração. Se o tipo da peça mudar depois, o código continua o mesmo (o QR já está impresso).
+- O QR aponta para `…/p/HVG-0001/`, um endereço curto que redireciona para a ficha da peça (ou para o catálogo, se ela já foi vendida). Preço e ficha vêm sempre do site: mudou o preço no painel, a etiqueta continua valendo.
+- No painel: **Etiquetas** (topo) abre a impressão em lote; o botão **Etiqueta** em cada peça abre só aquela. Tag de 50 × 90 mm, 9 por folha A4, QR de 32 mm. Na impressão use escala 100%.
+- **Antes de imprimir tudo**: o QR grava o endereço do site. Imprima as etiquetas definitivas só quando o domínio final estiver no ar (abra o painel por ele), ou o campo "Endereço do site" da tela de etiquetas avisa quando ainda é endereço de teste.

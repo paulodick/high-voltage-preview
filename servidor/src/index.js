@@ -36,12 +36,13 @@ function validarProduto(b) {
   return { p, erros };
 }
 
-// código de estoque: HVG-0001 (guitarras) e HVB-0001 (baixos), só para peças à venda; nunca muda depois de dado
+// código de estoque por tipo: HVG (guitarra), HVB (baixo), HVA (amplificador), HVP (pedal), HVX (acessório); vai no QR da etiqueta e nunca muda depois de dado
 export function proximoCodigo(lista, prefixo) {
   const n = lista.map((x) => String(x.codigo || '').match(new RegExp(`^${prefixo}-(\\d+)$`))).filter(Boolean).map((m) => Number(m[1]));
   return `${prefixo}-${String((n.length ? Math.max(...n) : 0) + 1).padStart(4, '0')}`;
 }
-const prefixoDe = (p) => (p.baixo ? 'HVB' : 'HVG');
+const PREFIXOS = { guitarras: 'HVG', amplificadores: 'HVA', pedais: 'HVP', acessorios: 'HVX' };
+const prefixoDe = (p) => (p.baixo && p.categoria === 'guitarras' ? 'HVB' : PREFIXOS[p.categoria] || 'HVX');
 
 function dataUrlParaBuffer(s) {
   const m = String(s || '').match(/^data:image\/jpeg;base64,([A-Za-z0-9+/=]+)$/);
@@ -121,7 +122,7 @@ export function criarApp(cfg) {
         }
         if (!mantidas.length) { const e = new Error('Envie pelo menos uma foto.'); e.status = 400; throw e; }
         const status = antigo?.status || 'ativo';
-        const codigo = antigo?.codigo || (p.categoria === 'guitarras' && status === 'ativo' ? proximoCodigo(lista, prefixoDe(p)) : undefined);
+        const codigo = antigo?.codigo || proximoCodigo(lista, prefixoDe(p));
         const registro = { ...p, ...(codigo ? { codigo } : {}), slug, status, fotos: mantidas, criadoEm: antigo?.criadoEm || new Date().toISOString(), atualizadoEm: new Date().toISOString() };
         const nova = antigo ? lista.map((x) => (x.slug === slug ? registro : x)) : [...lista, registro];
         arquivos.push({ caminho: ARQ_PRODUTOS, conteudo: gravaLista(nova) });
@@ -145,7 +146,7 @@ export function criarApp(cfg) {
         if (status === 'removido') {
           nova = lista.filter((x) => x !== p);
           for (const f of p.fotos) arquivos.push({ caminho: `img/prod/${f.p}`, conteudo: null }, { caminho: `img/mini/${f.m}`, conteudo: null });
-        } else nova = lista.map((x) => (x === p ? { ...x, status, ...(status === 'ativo' && !x.codigo && x.categoria === 'guitarras' ? { codigo: proximoCodigo(lista, prefixoDe(x)) } : {}), atualizadoEm: new Date().toISOString() } : x));
+        } else nova = lista.map((x) => (x === p ? { ...x, status, ...(!x.codigo ? { codigo: proximoCodigo(lista, prefixoDe(x)) } : {}), atualizadoEm: new Date().toISOString() } : x));
         arquivos.push({ caminho: ARQ_PRODUTOS, conteudo: gravaLista(nova) });
         return arquivos;
       });

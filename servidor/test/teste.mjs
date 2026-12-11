@@ -76,11 +76,11 @@ const prod = { categoria: 'guitarras', marca: 'Gibson', modelo: 'Les Paul Standa
 r = await api('POST', '/api/publicar', { produto: { ...prod, historia: '' }, fotos: [{ prod: jpeg, mini: jpeg }] }, token);
 assert.equal(r.s, 400); assert.match(r.j.erro, /história/); console.log('✓ guitarra sem história barrada:', r.j.erro);
 r = await api('POST', '/api/publicar', { produto: { categoria: 'pedais', marca: 'Boss', modelo: 'DS-1', preco: 400 }, fotos: [{ prod: jpeg, mini: jpeg }] }, token);
-assert.equal(r.s, 200); console.log('✓ pedal não exige história nem ganha código'); const slugPedal = r.j.slug;
+assert.equal(r.s, 200); console.log('✓ pedal não exige história e ganha código HVP-0001'); assert.equal(JSON.parse(arvoreAtual().get('data/produtos.json')).find((x) => x.slug === r.j.slug).codigo, 'HVP-0001'); const slugPedal = r.j.slug;
 r = await api('POST', '/api/publicar', { produto: prod, fotos: [{ prod: jpeg, mini: jpeg }, { prod: jpeg + 'AA', mini: jpeg }] }, token);
 assert.equal(r.s, 200, JSON.stringify(r.j)); assert.equal(r.j.slug, 'gibson-les-paul-standard-60s-2019');
 let lista = JSON.parse(arvoreAtual().get('data/produtos.json'));
-lista = lista.filter((x) => x.slug !== slugPedal); assert.equal(lista.length, 1); assert.equal(lista[0].fotos.length, 2); assert.equal(lista[0].codigo, 'HVG-0001'); assert.equal(JSON.parse(arvoreAtual().get('data/produtos.json')).find((x) => x.slug === slugPedal).codigo, undefined); await api('POST', `/api/produtos/${slugPedal}/status`, { status: 'removido' }, token);
+lista = lista.filter((x) => x.slug !== slugPedal); assert.equal(lista.length, 1); assert.equal(lista[0].fotos.length, 2); assert.equal(lista[0].codigo, 'HVG-0001'); assert.equal(JSON.parse(arvoreAtual().get('data/produtos.json')).find((x) => x.slug === slugPedal).codigo, 'HVP-0001'); await api('POST', `/api/produtos/${slugPedal}/status`, { status: 'removido' }, token);
 for (const f of lista[0].fotos) { assert.ok(arvoreAtual().has('img/prod/' + f.p)); assert.ok(arvoreAtual().has('img/mini/' + f.m)); }
 console.log('✓ publicou em UM commit (com conflito repetido sozinho):', commits.get(head).message);
 

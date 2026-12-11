@@ -57,7 +57,8 @@
    "pos": 31
   },
   "criadoEm": "099969",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVX-0001"
  },
  {
   "slug": "encordoamento-guitarra-la-bella-pure-vintage-1046-nickel",
@@ -159,7 +160,8 @@
    "pos": 30
   },
   "criadoEm": "099970",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVX-0002"
  },
  {
   "slug": "encordoamento-la-bella-pure-vintage-p-guitarra-xl-9-42",
@@ -261,7 +263,8 @@
    "pos": 29
   },
   "criadoEm": "099971",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVX-0003"
  },
  {
   "slug": "orange-ad30-twin-channel-made-in-uk-2005",
@@ -408,7 +411,8 @@
    "pos": 28
   },
   "criadoEm": "099972",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVA-0001"
  },
  {
   "slug": "marshall-jvm210c-100-watts-2x12-combo-made-in-england-2014",
@@ -576,7 +580,8 @@
    "pos": 27
   },
   "criadoEm": "099973",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVA-0002"
  },
  {
   "slug": "gabinete-k-amp-k-4x12-vox-style-celestion-uk",
@@ -708,7 +713,8 @@
    "pos": 26
   },
   "criadoEm": "099974",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVA-0003"
  },
  {
   "slug": "laney-ironheart-30-irt30-112-made-in-uk",
@@ -796,7 +802,8 @@
    "pos": 25
   },
   "criadoEm": "099975",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVA-0004"
  },
  {
   "slug": "orange-dual-terror-30w-tube-head",
@@ -933,7 +940,8 @@
    "pos": 24
   },
   "criadoEm": "099976",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVA-0005"
  },
  {
   "slug": "peavey-windsor-412-cabinet",
@@ -1009,7 +1017,8 @@
    "pos": 23
   },
   "criadoEm": "099977",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVA-0006"
  },
  {
   "slug": "two-notes-revolt-guitar-analog-amp-sim",
@@ -1091,7 +1100,8 @@
    "pos": 22
   },
   "criadoEm": "099978",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVP-0001"
  },
  {
   "slug": "dunlop-cry-baby-classic-wah-gcb-95f-fasel-inductor",
@@ -1159,7 +1169,8 @@
    "pos": 21
   },
   "criadoEm": "099979",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVP-0002"
  },
  {
   "slug": "barber-electronics-direct-drive",
@@ -1237,7 +1248,8 @@
    "pos": 20
   },
   "criadoEm": "099980",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVP-0003"
  },
  {
   "slug": "carl-martin-dual-injection-dual-boost",
@@ -1315,7 +1327,8 @@
    "pos": 19
   },
   "criadoEm": "099981",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVP-0004"
  },
  {
   "slug": "suhr-dual-boost-pedal",
@@ -1385,7 +1398,8 @@
    "pos": 18
   },
   "criadoEm": "099982",
-  "origemMigracao": true
+  "origemMigracao": true,
+  "codigo": "HVP-0005"
  },
  {
   "slug": "gibson-les-paul-custom-wr-wine-red-1986",
@@ -1538,7 +1552,8 @@
   },
   "criadoEm": "099983",
   "origemMigracao": true,
-  "atualizadoEm": "2026-12-07T22:06:45.788Z"
+  "atualizadoEm": "2026-12-07T22:06:45.788Z",
+  "codigo": "HVG-0038"
  },
  {
   "slug": "fender-american-professional-dark-night-2022",
@@ -1717,7 +1732,8 @@
   },
   "criadoEm": "099984",
   "origemMigracao": true,
-  "atualizadoEm": "2026-12-07T22:06:45.788Z"
+  "atualizadoEm": "2026-12-07T22:06:45.788Z",
+  "codigo": "HVG-0039"
  },
  {
   "slug": "washburn-mg-142fr-natural-1995-u-s-a",
@@ -2269,7 +2285,8 @@
   },
   "criadoEm": "099987",
   "origemMigracao": true,
-  "atualizadoEm": "2026-12-07T22:06:45.788Z"
+  "atualizadoEm": "2026-12-07T22:06:45.788Z",
+  "codigo": "HVG-0040"
  },
  {
   "slug": "gibson-les-paul-standard-high-performance-mojave-fade-2018",
@@ -2455,7 +2472,8 @@
   },
   "criadoEm": "099988",
   "origemMigracao": true,
-  "atualizadoEm": "2026-12-07T22:06:45.788Z"
+  "atualizadoEm": "2026-12-07T22:06:45.788Z",
+  "codigo": "HVG-0041"
  },
  {
   "slug": "fender-custom-shop-1956-stratocaster-nos-white-blonde-2006",
@@ -2822,7 +2840,8 @@
   },
   "criadoEm": "099990",
   "origemMigracao": true,
-  "atualizadoEm": "2026-12-07T22:06:45.788Z"
+  "atualizadoEm": "2026-12-07T22:06:45.788Z",
+  "codigo": "HVG-0042"
  },
  {
   "slug": "fender-american-standard-stratocaster-3-color-sunburst-1991",
@@ -3003,7 +3022,8 @@
   },
   "criadoEm": "099991",
   "origemMigracao": true,
-  "atualizadoEm": "2026-12-07T22:06:45.788Z"
+  "atualizadoEm": "2026-12-07T22:06:45.788Z",
+  "codigo": "HVG-0043"
  },
  {
   "slug": "gretsch-fsr-g5420tg-white-electromatic-hollowbody-singlecut-made-in-korea-2016",
@@ -3537,7 +3557,8 @@
   },
   "criadoEm": "099994",
   "origemMigracao": true,
-  "atualizadoEm": "2026-12-07T22:06:45.788Z"
+  "atualizadoEm": "2026-12-07T22:06:45.788Z",
+  "codigo": "HVG-0044"
  },
  {
   "slug": "washburn-nuno-bettencourt-n4xx-aniverssary-limited-edition-production-run-29100",
@@ -4224,7 +4245,8 @@
   },
   "criadoEm": "099998",
   "origemMigracao": true,
-  "atualizadoEm": "2026-12-07T22:06:45.788Z"
+  "atualizadoEm": "2026-12-07T22:06:45.788Z",
+  "codigo": "HVG-0045"
  },
  {
   "slug": "ibanez-rg652ahm-prestige-made-in-japan",
@@ -5427,7 +5449,8 @@
    }
   ],
   "criadoEm": "2026-12-08T18:06:39.000Z",
-  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+  "atualizadoEm": "2026-12-08T18:06:39.000Z",
+  "codigo": "HVP-0006"
  },
  {
   "categoria": "pedais",
@@ -5475,7 +5498,8 @@
    }
   ],
   "criadoEm": "2026-12-08T18:06:39.000Z",
-  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+  "atualizadoEm": "2026-12-08T18:06:39.000Z",
+  "codigo": "HVP-0007"
  },
  {
   "categoria": "pedais",
@@ -5525,7 +5549,8 @@
    }
   ],
   "criadoEm": "2026-12-08T18:06:39.000Z",
-  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+  "atualizadoEm": "2026-12-08T18:06:39.000Z",
+  "codigo": "HVP-0008"
  },
  {
   "categoria": "pedais",
@@ -5569,7 +5594,8 @@
    }
   ],
   "criadoEm": "2026-12-08T18:06:39.000Z",
-  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+  "atualizadoEm": "2026-12-08T18:06:39.000Z",
+  "codigo": "HVP-0009"
  },
  {
   "categoria": "pedais",
@@ -5617,7 +5643,8 @@
    }
   ],
   "criadoEm": "2026-12-08T18:06:39.000Z",
-  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+  "atualizadoEm": "2026-12-08T18:06:39.000Z",
+  "codigo": "HVP-0010"
  },
  {
   "categoria": "pedais",
@@ -5667,7 +5694,8 @@
    }
   ],
   "criadoEm": "2026-12-08T18:06:39.000Z",
-  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+  "atualizadoEm": "2026-12-08T18:06:39.000Z",
+  "codigo": "HVP-0011"
  },
  {
   "categoria": "pedais",
@@ -5715,7 +5743,8 @@
    }
   ],
   "criadoEm": "2026-12-08T18:06:39.000Z",
-  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+  "atualizadoEm": "2026-12-08T18:06:39.000Z",
+  "codigo": "HVP-0012"
  },
  {
   "categoria": "pedais",
@@ -5759,7 +5788,8 @@
    }
   ],
   "criadoEm": "2026-12-08T18:06:39.000Z",
-  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+  "atualizadoEm": "2026-12-08T18:06:39.000Z",
+  "codigo": "HVP-0013"
  },
  {
   "categoria": "pedais",
@@ -5803,7 +5833,8 @@
    }
   ],
   "criadoEm": "2026-12-08T18:06:39.000Z",
-  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+  "atualizadoEm": "2026-12-08T18:06:39.000Z",
+  "codigo": "HVP-0014"
  },
  {
   "categoria": "pedais",
@@ -5851,7 +5882,8 @@
    }
   ],
   "criadoEm": "2026-12-08T18:06:39.000Z",
-  "atualizadoEm": "2026-12-08T18:06:39.000Z"
+  "atualizadoEm": "2026-12-08T18:06:39.000Z",
+  "codigo": "HVP-0015"
  },
  {
   "categoria": "pedais",
@@ -5895,7 +5927,8 @@
    }
   ],
   "criadoEm": "2026-12-08T18:06:39.000Z",
-  "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  "atualizadoEm": "2026-12-08T20:14:21.000Z",
+  "codigo": "HVP-0016"
  },
  {
   "categoria": "pedais",
@@ -5939,7 +5972,8 @@
    }
   ],
   "criadoEm": "2026-12-08T19:03:53.000Z",
-  "atualizadoEm": "2026-12-08T19:03:53.000Z"
+  "atualizadoEm": "2026-12-08T19:03:53.000Z",
+  "codigo": "HVP-0017"
  },
  {
   "categoria": "pedais",
@@ -5983,7 +6017,8 @@
    }
   ],
   "criadoEm": "2026-12-08T19:03:53.000Z",
-  "atualizadoEm": "2026-12-08T19:03:53.000Z"
+  "atualizadoEm": "2026-12-08T19:03:53.000Z",
+  "codigo": "HVP-0018"
  },
  {
   "categoria": "pedais",
@@ -6027,7 +6062,8 @@
    }
   ],
   "criadoEm": "2026-12-08T19:03:53.000Z",
-  "atualizadoEm": "2026-12-08T19:03:53.000Z"
+  "atualizadoEm": "2026-12-08T19:03:53.000Z",
+  "codigo": "HVP-0019"
  },
  {
   "categoria": "pedais",
@@ -6071,7 +6107,8 @@
    }
   ],
   "criadoEm": "2026-12-08T19:03:53.000Z",
-  "atualizadoEm": "2026-12-08T19:03:53.000Z"
+  "atualizadoEm": "2026-12-08T19:03:53.000Z",
+  "codigo": "HVP-0020"
  },
  {
   "categoria": "pedais",
@@ -6115,7 +6152,8 @@
    }
   ],
   "criadoEm": "2026-12-08T19:03:53.000Z",
-  "atualizadoEm": "2026-12-08T19:03:53.000Z"
+  "atualizadoEm": "2026-12-08T19:03:53.000Z",
+  "codigo": "HVP-0021"
  },
  {
   "categoria": "pedais",
@@ -6159,7 +6197,8 @@
    }
   ],
   "criadoEm": "2026-12-08T20:14:21.000Z",
-  "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  "atualizadoEm": "2026-12-08T20:14:21.000Z",
+  "codigo": "HVP-0022"
  },
  {
   "categoria": "pedais",
@@ -6203,7 +6242,8 @@
    }
   ],
   "criadoEm": "2026-12-08T20:14:21.000Z",
-  "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  "atualizadoEm": "2026-12-08T20:14:21.000Z",
+  "codigo": "HVP-0023"
  },
  {
   "categoria": "pedais",
@@ -6247,7 +6287,8 @@
    }
   ],
   "criadoEm": "2026-12-08T20:14:21.000Z",
-  "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  "atualizadoEm": "2026-12-08T20:14:21.000Z",
+  "codigo": "HVP-0024"
  },
  {
   "categoria": "pedais",
@@ -6291,7 +6332,8 @@
    }
   ],
   "criadoEm": "2026-12-08T20:14:21.000Z",
-  "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  "atualizadoEm": "2026-12-08T20:14:21.000Z",
+  "codigo": "HVP-0025"
  },
  {
   "categoria": "pedais",
@@ -6335,7 +6377,8 @@
    }
   ],
   "criadoEm": "2026-12-08T20:14:21.000Z",
-  "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  "atualizadoEm": "2026-12-08T20:14:21.000Z",
+  "codigo": "HVP-0026"
  },
  {
   "categoria": "pedais",
@@ -6375,7 +6418,8 @@
    }
   ],
   "criadoEm": "2026-12-08T20:14:21.000Z",
-  "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  "atualizadoEm": "2026-12-08T20:14:21.000Z",
+  "codigo": "HVP-0027"
  },
  {
   "categoria": "pedais",
@@ -6419,7 +6463,8 @@
    }
   ],
   "criadoEm": "2026-12-08T20:14:21.000Z",
-  "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  "atualizadoEm": "2026-12-08T20:14:21.000Z",
+  "codigo": "HVP-0028"
  },
  {
   "categoria": "pedais",
@@ -6467,7 +6512,8 @@
    }
   ],
   "criadoEm": "2026-12-08T20:14:21.000Z",
-  "atualizadoEm": "2026-12-08T20:14:21.000Z"
+  "atualizadoEm": "2026-12-08T20:14:21.000Z",
+  "codigo": "HVP-0029"
  },
  {
   "categoria": "pedais",
@@ -6511,7 +6557,8 @@
    }
   ],
   "criadoEm": "2026-12-09T02:01:52.000Z",
-  "atualizadoEm": "2026-12-09T02:01:52.000Z"
+  "atualizadoEm": "2026-12-09T02:01:52.000Z",
+  "codigo": "HVP-0030"
  },
  {
   "categoria": "guitarras",

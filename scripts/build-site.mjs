@@ -15,6 +15,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { atribuirCodigos } from './sku.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const WHATSAPP = '5511994735899';
@@ -397,14 +398,42 @@ export function escolherDestaques(ativos, dest, dia) {
   return { peca, raiox, carrossel };
 }
 
+/* ---------- endereço curto do QR Code ---------- */
+export function paginaCodigo(p) {
+  const ativa = (p.status || 'ativo') === 'ativo';
+  const destino = ativa ? `../../produto/${p.slug}.html` : `../../catalogo.html`;
+  const nome = esc(p.nomeCompleto || p.slug);
+  return `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=${destino}">
+<link rel="canonical" href="${destino}">
+<title>${nome} · High Voltage Custom Shop</title>
+<script>location.replace(${JSON.stringify(destino)}+location.search);</script>
+</head>
+<body style="font-family:system-ui,sans-serif;background:#121212;color:#f2f2f2;padding:2rem">
+<p>${ativa ? 'Abrindo' : 'Esta peça já foi vendida. Abrindo o catálogo'}: <a href="${destino}" style="color:#ef3b46">${nome}</a></p>
+</body>
+</html>
+`;
+}
+
 /* ---------- build principal ---------- */
 export function construir(raiz) {
   const R = (...p) => path.join(raiz, ...p);
+  const mudou = [];
   const arqProdutos = R('data', 'produtos.json');
   const produtos = fs.existsSync(arqProdutos) ? JSON.parse(ler(arqProdutos)) : [];
+  // toda peça precisa de um código estável para o QR Code da etiqueta
+  if (atribuirCodigos(produtos)) {
+    const recuo = (ler(arqProdutos).match(/\n( +)\S/) || [, ' '])[1].length; // mantém o recuo do arquivo, para o diff mostrar só os códigos
+    if (gravar(arqProdutos, JSON.stringify(produtos, null, recuo) + '\n')) mudou.push('data/produtos.json (códigos das peças)');
+  }
   const ativos = produtos.filter((p) => (p.status || 'ativo') === 'ativo');
   const antigos = fs.existsSync(R('data', 'gerados.json')) ? JSON.parse(ler(R('data', 'gerados.json'))) : { arquivos: [] };
-  const mudou = [];
 
   // partes fixas copiadas de uma ficha original (cabeçalho de fontes/estilos e rodapé)
   const modelo = ler(R('produto', 'suhr-dual-boost-pedal.html'));
@@ -474,6 +503,13 @@ export function construir(raiz) {
     for (const f of p.fotos) { esperados.add(`img/prod/${f.p}`); esperados.add(`img/mini/${f.m}`); }
     for (const f of p.fotos) for (const d of [`img/prod/${f.p}`, `img/mini/${f.m}`]) if (!fs.existsSync(R(d))) console.warn(`aviso: imagem ausente ${d}`);
     if (gravar(R(arq), paginaProduto(p, finais, partes))) mudou.push(arq);
+  }
+
+  // endereço curto do QR Code: p/HVG-0001/ leva para a ficha (ou para o catálogo, se a peça já foi vendida)
+  for (const p of produtos) {
+    const arq = `p/${p.codigo}/index.html`;
+    esperados.add(arq);
+    if (gravar(R(arq), paginaCodigo(p))) mudou.push(arq);
   }
 
   // limpeza: o que foi gerado antes e não é mais esperado
