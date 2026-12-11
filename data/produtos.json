@@ -9629,5 +9629,405 @@
     "criadoEm": "2026-12-11T21:14:41.167Z",
     "atualizadoEm": "2026-12-11T21:14:41.167Z",
     "codigo": "HVG-0048"
+  },
+  {
+    "categoria": "guitarras",
+    "marca": "Jackson",
+    "modelo": "Ultra Plus",
+    "sub": "Azul Metálico HSH Floyd",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [
+      "Ultra Plus"
+    ],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 0,
+    "historia": "A Jackson nasceu na Califórnia, nos Estados Unidos, no fim dos anos 1970, e se firmou como uma das marcas preferidas do rock pesado e do metal, com braços rápidos, ferragens preparadas para tremolo e acabamento de alto nível.\n\nEsta unidade traz o headstock pontudo com a inscrição Ultra Plus, acabamento azul metálico, três captadores Seymour Duncan em HSH, tremolo Floyd Rose e escala com marcadores em barbatana de tubarão em madrepérola.",
+    "geral": [
+      {
+        "k": "Cor",
+        "v": "Azul metálico escuro, brilhante"
+      },
+      {
+        "k": "Corpo",
+        "v": "Formato superstrato com recortes profundos"
+      },
+      {
+        "k": "Braço",
+        "v": "Maple com parte traseira em maple flamed, escala escura com marcadores em formato de barbatana de tubarão em madrepérola"
+      },
+      {
+        "k": "Captadores",
+        "v": "Configuração HSH: 2 humbuckers (zebra) e 1 single coil, todos Seymour Duncan"
+      },
+      {
+        "k": "Ponte",
+        "v": "Tremolo Floyd Rose preto"
+      },
+      {
+        "k": "Afinadores",
+        "v": "Pretos com logo Jackson"
+      },
+      {
+        "k": "Headstock",
+        "v": "Pontudo, preto, com logo Jackson dourado e inscrição Ultra Plus"
+      },
+      {
+        "k": "Controles",
+        "v": "2 knobs pretos e chave seletora"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Jackson Ultra Plus Azul Metálico HSH Floyd",
+    "slug": "jackson-ultra-plus-azul-metalico-hsh-floyd",
+    "status": "ativo",
+    "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_1_b197f5d46cf5.jpg",
+        "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_1_b197f5d46cf5.jpg"
+      },
+      {
+        "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_2_b8e6f8a46f53.jpg",
+        "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_2_b8e6f8a46f53.jpg"
+      },
+      {
+        "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_3_4185a29ca1e5.jpg",
+        "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_3_4185a29ca1e5.jpg"
+      },
+      {
+        "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_4_233832db5a06.jpg",
+        "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_4_233832db5a06.jpg"
+      },
+      {
+        "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_5_e5ec273288f6.jpg",
+        "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_5_e5ec273288f6.jpg"
+      },
+      {
+        "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_6_7f75e2ac762e.jpg",
+        "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_6_7f75e2ac762e.jpg"
+      },
+      {
+        "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_7_eb0cd82d7c84.jpg",
+        "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_7_eb0cd82d7c84.jpg"
+      },
+      {
+        "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_8_9eb10e45fa93.jpg",
+        "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_8_9eb10e45fa93.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T21:57:49.304Z",
+    "atualizadoEm": "2026-12-11T21:57:49.304Z",
+    "codigo": "HVG-0049"
+  },
+  {
+    "categoria": "guitarras",
+    "marca": "Gretsch",
+    "modelo": "Chet Atkins Country Gentleman",
+    "sub": "Marrom Bigsby",
+    "ano": "",
+    "origem": "Estados Unidos",
+    "preco": 0,
+    "linhas": [
+      "Made in U.S.A."
+    ],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 0,
+    "historia": "A Gretsch foi fundada em 1883, no Brooklyn, em Nova York, e ficou conhecida pelas hollow bodies de timbre próprio. O modelo Country Gentleman leva o nome do guitarrista Chet Atkins, que participou do desenho do instrumento.\n\nEsta unidade traz o acabamento marrom, o escudo verde-menta com a assinatura de Chet Atkins, ferragens douradas, o vibrato Bigsby e a almofada de vinil nas costas, com a inscrição Made in U.S.A. atrás do headstock.",
+    "geral": [
+      {
+        "k": "Cor",
+        "v": "Marrom avermelhado (walnut), brilhante"
+      },
+      {
+        "k": "Corpo",
+        "v": "Hollow body com dois f-holes e acabamento com filetes"
+      },
+      {
+        "k": "Costas",
+        "v": "Almofada de vinil preto presa com tachas, na parte de trás"
+      },
+      {
+        "k": "Braço",
+        "v": "Escala escura com marcadores discretos"
+      },
+      {
+        "k": "Captadores",
+        "v": "2 captadores com capas douradas e inscrição U.S. PAT. 2892371"
+      },
+      {
+        "k": "Escudo",
+        "v": "Verde-menta metálico, com assinatura Chet Atkins, Country Gentleman e logo Gretsch"
+      },
+      {
+        "k": "Ponte",
+        "v": "Dourada, com cavalete de madeira"
+      },
+      {
+        "k": "Vibrato",
+        "v": "Bigsby dourado, com inscrição Gretsch by Bigsby"
+      },
+      {
+        "k": "Afinadores",
+        "v": "Dourados fosco"
+      },
+      {
+        "k": "Headstock",
+        "v": "Preto, com logo Gretsch e placa Chet Atkins Country Gentleman"
+      },
+      {
+        "k": "Nº de série",
+        "v": "49429 (estampado atrás do headstock, com Made in U.S.A.)"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Gretsch Chet Atkins Country Gentleman Marrom Bigsby",
+    "slug": "gretsch-chet-atkins-country-gentleman-marrom-bigsby",
+    "status": "ativo",
+    "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_1_63c5bf515e83.jpg",
+        "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_1_63c5bf515e83.jpg"
+      },
+      {
+        "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_2_c81a866449ef.jpg",
+        "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_2_c81a866449ef.jpg"
+      },
+      {
+        "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_3_3bb65bfa2f68.jpg",
+        "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_3_3bb65bfa2f68.jpg"
+      },
+      {
+        "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_4_27becd6dab78.jpg",
+        "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_4_27becd6dab78.jpg"
+      },
+      {
+        "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_5_9b610a6e3677.jpg",
+        "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_5_9b610a6e3677.jpg"
+      },
+      {
+        "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_6_9bb8dfa8e233.jpg",
+        "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_6_9bb8dfa8e233.jpg"
+      },
+      {
+        "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_7_36a55b3002d4.jpg",
+        "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_7_36a55b3002d4.jpg"
+      },
+      {
+        "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_8_7679e0bee61d.jpg",
+        "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_8_7679e0bee61d.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T21:57:50.304Z",
+    "atualizadoEm": "2026-12-11T21:57:50.304Z",
+    "codigo": "HVG-0050"
+  },
+  {
+    "categoria": "guitarras",
+    "marca": "Gibson",
+    "modelo": "Firebird 50th Anniversary",
+    "sub": "Dourada",
+    "ano": "",
+    "origem": "Estados Unidos",
+    "preco": 0,
+    "linhas": [
+      "50th Anniversary 1963-2013"
+    ],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 0,
+    "historia": "A Gibson foi fundada em 1902, em Kalamazoo, nos Estados Unidos, e a Firebird apareceu em 1963 com um desenho de corpo inconfundível, criado pelo designer Ray Dietrich.\n\nEsta unidade é a edição comemorativa dos 50 anos do modelo, com a inscrição 50th Anniversary 1963-2013 no escudo preto, acabamento dourado, ferragens douradas envelhecidas e a inscrição Made in USA atrás do headstock.",
+    "geral": [
+      {
+        "k": "Cor",
+        "v": "Dourada fosca, com veios da madeira aparentes"
+      },
+      {
+        "k": "Corpo",
+        "v": "Formato Firebird, com construção em duas partes e faixa central"
+      },
+      {
+        "k": "Braço",
+        "v": "Escala escura com marcadores trapezoidais em madrepérola"
+      },
+      {
+        "k": "Captadores",
+        "v": "2 captadores humbucker com capas envelhecidas"
+      },
+      {
+        "k": "Escudo",
+        "v": "Preto, com a ave Firebird e a inscrição 50th Anniversary 1963-2013"
+      },
+      {
+        "k": "Ponte",
+        "v": "Tune-o-matic com tailpiece dourado envelhecido"
+      },
+      {
+        "k": "Afinadores",
+        "v": "Dourados, com botões fosco"
+      },
+      {
+        "k": "Controles",
+        "v": "2 volumes, 2 tons e chave seletora"
+      },
+      {
+        "k": "Headstock",
+        "v": "Estilo Firebird, preto com bordas douradas"
+      },
+      {
+        "k": "Detalhe",
+        "v": "Inscrição Made in USA gravada atrás do headstock"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Gibson Firebird 50th Anniversary Dourada",
+    "slug": "gibson-firebird-50th-anniversary-dourada",
+    "status": "ativo",
+    "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "gibson_firebird_50th_anniversary_dourada_1_5adf002daed1.jpg",
+        "m": "gibson_firebird_50th_anniversary_dourada_1_5adf002daed1.jpg"
+      },
+      {
+        "p": "gibson_firebird_50th_anniversary_dourada_2_9a91a9e4f6a1.jpg",
+        "m": "gibson_firebird_50th_anniversary_dourada_2_9a91a9e4f6a1.jpg"
+      },
+      {
+        "p": "gibson_firebird_50th_anniversary_dourada_3_7d8b576fb000.jpg",
+        "m": "gibson_firebird_50th_anniversary_dourada_3_7d8b576fb000.jpg"
+      },
+      {
+        "p": "gibson_firebird_50th_anniversary_dourada_4_ae0db9fe6a0e.jpg",
+        "m": "gibson_firebird_50th_anniversary_dourada_4_ae0db9fe6a0e.jpg"
+      },
+      {
+        "p": "gibson_firebird_50th_anniversary_dourada_5_4d65f27253df.jpg",
+        "m": "gibson_firebird_50th_anniversary_dourada_5_4d65f27253df.jpg"
+      },
+      {
+        "p": "gibson_firebird_50th_anniversary_dourada_6_e025c6390689.jpg",
+        "m": "gibson_firebird_50th_anniversary_dourada_6_e025c6390689.jpg"
+      },
+      {
+        "p": "gibson_firebird_50th_anniversary_dourada_7_c10adc9a45e0.jpg",
+        "m": "gibson_firebird_50th_anniversary_dourada_7_c10adc9a45e0.jpg"
+      },
+      {
+        "p": "gibson_firebird_50th_anniversary_dourada_8_517fa52f85b6.jpg",
+        "m": "gibson_firebird_50th_anniversary_dourada_8_517fa52f85b6.jpg"
+      },
+      {
+        "p": "gibson_firebird_50th_anniversary_dourada_9_3a798a25a73d.jpg",
+        "m": "gibson_firebird_50th_anniversary_dourada_9_3a798a25a73d.jpg"
+      },
+      {
+        "p": "gibson_firebird_50th_anniversary_dourada_10_59d8bbaaa30d.jpg",
+        "m": "gibson_firebird_50th_anniversary_dourada_10_59d8bbaaa30d.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T21:57:51.304Z",
+    "atualizadoEm": "2026-12-11T21:57:51.304Z",
+    "codigo": "HVG-0051"
+  },
+  {
+    "categoria": "guitarras",
+    "marca": "Vigier",
+    "modelo": "Excalibur",
+    "sub": "Cinza Metálico 7 Cordas HSH",
+    "ano": "",
+    "origem": "França",
+    "preco": 0,
+    "linhas": [
+      "Made in France"
+    ],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 0,
+    "historia": "A Vigier é uma marca francesa fundada por Patrice Vigier, conhecida pelos instrumentos de construção refinada, braços em materiais modernos e desenho próprio, que a diferenciam das guitarras tradicionais.\n\nEsta Excalibur é de 7 cordas, com configuração HSH, tremolo cromado, acabamento cinza metálico desgastado de forma uniforme e headstock em maple flamed com o logo Vigier.",
+    "geral": [
+      {
+        "k": "Cor",
+        "v": "Cinza metálico degradê com bordas escuras, acabamento acetinado"
+      },
+      {
+        "k": "Corpo",
+        "v": "Formato superstrato"
+      },
+      {
+        "k": "Braço",
+        "v": "Maple com escala em madeira clara e marcadores redondos"
+      },
+      {
+        "k": "Cordas",
+        "v": "7 cordas"
+      },
+      {
+        "k": "Captadores",
+        "v": "Configuração HSH: 2 humbuckers e 1 single coil, pretos"
+      },
+      {
+        "k": "Ponte",
+        "v": "Tremolo cromado com braço"
+      },
+      {
+        "k": "Afinadores",
+        "v": "Cromados, 7 unidades alinhadas"
+      },
+      {
+        "k": "Headstock",
+        "v": "Maple flamed, com logo Vigier e inscrição Excalibur"
+      },
+      {
+        "k": "Controles",
+        "v": "2 knobs cromados e chave seletora"
+      },
+      {
+        "k": "Detalhe",
+        "v": "Placa do braço com o logo Vigier e a inscrição Made in France"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Vigier Excalibur Cinza Metálico 7 Cordas HSH",
+    "slug": "vigier-excalibur-cinza-metalico-7-cordas-hsh",
+    "status": "ativo",
+    "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "vigier_excalibur_cinza_metalico_7_cordas_hsh_1_c16cb7ab23ae.jpg",
+        "m": "vigier_excalibur_cinza_metalico_7_cordas_hsh_1_c16cb7ab23ae.jpg"
+      },
+      {
+        "p": "vigier_excalibur_cinza_metalico_7_cordas_hsh_2_b0c5f2044702.jpg",
+        "m": "vigier_excalibur_cinza_metalico_7_cordas_hsh_2_b0c5f2044702.jpg"
+      },
+      {
+        "p": "vigier_excalibur_cinza_metalico_7_cordas_hsh_3_617aa7cefea6.jpg",
+        "m": "vigier_excalibur_cinza_metalico_7_cordas_hsh_3_617aa7cefea6.jpg"
+      },
+      {
+        "p": "vigier_excalibur_cinza_metalico_7_cordas_hsh_4_79efa480e295.jpg",
+        "m": "vigier_excalibur_cinza_metalico_7_cordas_hsh_4_79efa480e295.jpg"
+      },
+      {
+        "p": "vigier_excalibur_cinza_metalico_7_cordas_hsh_5_2784f51e8139.jpg",
+        "m": "vigier_excalibur_cinza_metalico_7_cordas_hsh_5_2784f51e8139.jpg"
+      },
+      {
+        "p": "vigier_excalibur_cinza_metalico_7_cordas_hsh_6_db46062bfdcf.jpg",
+        "m": "vigier_excalibur_cinza_metalico_7_cordas_hsh_6_db46062bfdcf.jpg"
+      },
+      {
+        "p": "vigier_excalibur_cinza_metalico_7_cordas_hsh_7_3a74186ec17d.jpg",
+        "m": "vigier_excalibur_cinza_metalico_7_cordas_hsh_7_3a74186ec17d.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T21:57:52.304Z",
+    "atualizadoEm": "2026-12-11T21:57:52.304Z",
+    "codigo": "HVG-0052"
   }
 ]
