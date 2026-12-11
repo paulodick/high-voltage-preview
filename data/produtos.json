@@ -9246,5 +9246,296 @@
     "criadoEm": "2026-12-11T16:33:35.899Z",
     "atualizadoEm": "2026-12-11T16:33:35.899Z",
     "codigo": "HVP-0075"
+  },
+  {
+    "categoria": "guitarras",
+    "marca": "Gretsch",
+    "modelo": "Electromatic Hollow Body",
+    "sub": "Dois Tons Bigsby",
+    "ano": "",
+    "origem": "China",
+    "preco": 0,
+    "linhas": [
+      "Hollow body",
+      "Made in China"
+    ],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 0,
+    "historia": "A Gretsch foi fundada em 1883, no Brooklyn, em Nova York, e se tornou uma das marcas mais associadas às guitarras hollow body, ao rockabilly, ao country e ao rock clássico, com timbre brilhante e cheio de presença.\n\nA linha Electromatic mantém o visual e a construção semiacústica clássicos. Esta unidade vem em dois tons, com o topo creme e o fundo cinza-azulado metálico, escudo preto, ferragens cromadas e vibrato Bigsby.",
+    "geral": [
+      {
+        "k": "Cor",
+        "v": "Topo creme (vintage white) com laterais, fundo e braço em cinza-azulado metálico"
+      },
+      {
+        "k": "Corpo",
+        "v": "Hollow body com furos em F, single cutaway"
+      },
+      {
+        "k": "Braço",
+        "v": "Escala escura"
+      },
+      {
+        "k": "Captadores",
+        "v": "2 humbuckers estilo Filter'Tron, com capas cromadas"
+      },
+      {
+        "k": "Escudo",
+        "v": "Preto, com logo Gretsch Electromatic"
+      },
+      {
+        "k": "Ponte",
+        "v": "Cavalete de madeira com vibrato Bigsby (licenciado)"
+      },
+      {
+        "k": "Afinadores",
+        "v": "Estilo vintage, niquelados"
+      },
+      {
+        "k": "Ferragens",
+        "v": "Cromadas"
+      },
+      {
+        "k": "Nº de série",
+        "v": "CYGC24050806 (Crafted in China)"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Gretsch Electromatic Hollow Body Dois Tons Bigsby",
+    "slug": "gretsch-electromatic-hollow-body-dois-tons-bigsby",
+    "status": "ativo",
+    "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "gretsch_electromatic_hollow_body_dois_tons_bigsby_1_2b0233d43d02.jpg",
+        "m": "gretsch_electromatic_hollow_body_dois_tons_bigsby_1_2b0233d43d02.jpg"
+      },
+      {
+        "p": "gretsch_electromatic_hollow_body_dois_tons_bigsby_2_fd48d2e4fbc2.jpg",
+        "m": "gretsch_electromatic_hollow_body_dois_tons_bigsby_2_fd48d2e4fbc2.jpg"
+      },
+      {
+        "p": "gretsch_electromatic_hollow_body_dois_tons_bigsby_3_a1c90c41d74f.jpg",
+        "m": "gretsch_electromatic_hollow_body_dois_tons_bigsby_3_a1c90c41d74f.jpg"
+      },
+      {
+        "p": "gretsch_electromatic_hollow_body_dois_tons_bigsby_4_ac5c6a8b6c24.jpg",
+        "m": "gretsch_electromatic_hollow_body_dois_tons_bigsby_4_ac5c6a8b6c24.jpg"
+      },
+      {
+        "p": "gretsch_electromatic_hollow_body_dois_tons_bigsby_5_845e411fdf37.jpg",
+        "m": "gretsch_electromatic_hollow_body_dois_tons_bigsby_5_845e411fdf37.jpg"
+      },
+      {
+        "p": "gretsch_electromatic_hollow_body_dois_tons_bigsby_6_6e5d33fbec37.jpg",
+        "m": "gretsch_electromatic_hollow_body_dois_tons_bigsby_6_6e5d33fbec37.jpg"
+      },
+      {
+        "p": "gretsch_electromatic_hollow_body_dois_tons_bigsby_7_9f373c30249d.jpg",
+        "m": "gretsch_electromatic_hollow_body_dois_tons_bigsby_7_9f373c30249d.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T21:11:57.619Z",
+    "atualizadoEm": "2026-12-11T21:11:57.619Z",
+    "codigo": "HVG-0030"
+  },
+  {
+    "categoria": "guitarras",
+    "marca": "D'Angelico",
+    "modelo": "Premier SS",
+    "sub": "Honey Burst",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [
+      "Premier",
+      "Semi-hollow"
+    ],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 0,
+    "historia": "A D'Angelico é uma marca de Nova York que carrega o nome do luthier John D'Angelico, conhecido pelas guitarras archtop feitas à mão, e leva esse desenho para instrumentos de produção.\n\nA Premier SS é uma semi-hollow de corpo single cutaway, com humbuckers, tampo de maple flamed em honey burst, friso creme em volta do corpo e headstock preto com a inscrição Premier.",
+    "geral": [
+      {
+        "k": "Cor",
+        "v": "Honey burst, com tampo de maple flamed"
+      },
+      {
+        "k": "Corpo",
+        "v": "Semi-hollow com furos em F, single cutaway"
+      },
+      {
+        "k": "Braço",
+        "v": "Escala escura com marcadores retangulares de madrepérola"
+      },
+      {
+        "k": "Captadores",
+        "v": "2 humbuckers com capas niqueladas"
+      },
+      {
+        "k": "Escudo",
+        "v": "Preto, com friso creme"
+      },
+      {
+        "k": "Ponte",
+        "v": "Tune-o-matic com stop tailpiece niquelados"
+      },
+      {
+        "k": "Afinadores",
+        "v": "Grover, niquelados"
+      },
+      {
+        "k": "Controles",
+        "v": "2 volumes, 2 tones e chave seletora"
+      },
+      {
+        "k": "Headstock",
+        "v": "Preto, com a inscrição Premier em madrepérola"
+      },
+      {
+        "k": "Nº de série",
+        "v": "KP240107 (Premier SS)"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "D'Angelico Premier SS Honey Burst",
+    "slug": "d-angelico-premier-ss-honey-burst",
+    "status": "ativo",
+    "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "d_angelico_premier_ss_honey_burst_1_9d3f3ef8e846.jpg",
+        "m": "d_angelico_premier_ss_honey_burst_1_9d3f3ef8e846.jpg"
+      },
+      {
+        "p": "d_angelico_premier_ss_honey_burst_2_d310b6b6674a.jpg",
+        "m": "d_angelico_premier_ss_honey_burst_2_d310b6b6674a.jpg"
+      },
+      {
+        "p": "d_angelico_premier_ss_honey_burst_3_669dc2480d75.jpg",
+        "m": "d_angelico_premier_ss_honey_burst_3_669dc2480d75.jpg"
+      },
+      {
+        "p": "d_angelico_premier_ss_honey_burst_4_c8b82df7368f.jpg",
+        "m": "d_angelico_premier_ss_honey_burst_4_c8b82df7368f.jpg"
+      },
+      {
+        "p": "d_angelico_premier_ss_honey_burst_5_033beb53bd93.jpg",
+        "m": "d_angelico_premier_ss_honey_burst_5_033beb53bd93.jpg"
+      },
+      {
+        "p": "d_angelico_premier_ss_honey_burst_6_8a878051e8b0.jpg",
+        "m": "d_angelico_premier_ss_honey_burst_6_8a878051e8b0.jpg"
+      },
+      {
+        "p": "d_angelico_premier_ss_honey_burst_7_35f8fea739f8.jpg",
+        "m": "d_angelico_premier_ss_honey_burst_7_35f8fea739f8.jpg"
+      },
+      {
+        "p": "d_angelico_premier_ss_honey_burst_8_df423b92a43c.jpg",
+        "m": "d_angelico_premier_ss_honey_burst_8_df423b92a43c.jpg"
+      },
+      {
+        "p": "d_angelico_premier_ss_honey_burst_9_72814f08ef28.jpg",
+        "m": "d_angelico_premier_ss_honey_burst_9_72814f08ef28.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T21:11:58.619Z",
+    "atualizadoEm": "2026-12-11T21:11:58.619Z",
+    "codigo": "HVG-0046"
+  },
+  {
+    "categoria": "guitarras",
+    "marca": "Ibanez",
+    "modelo": "Artcore",
+    "sub": "Azul Translúcido Bigsby",
+    "ano": "",
+    "origem": "",
+    "preco": 0,
+    "linhas": [
+      "Artcore",
+      "Hollow body"
+    ],
+    "acabamento": "",
+    "acabamentoRotulo": "",
+    "prazoDias": 0,
+    "historia": "A série Artcore da Ibanez traz guitarras hollow body e semi-hollow inspiradas nos desenhos clássicos de jazz e rock, com construção acessível e visual de instrumento de palco.\n\nEsta unidade tem corpo hollow single cutaway em azul translúcido com tons esverdeados, dois humbuckers, escudo preto e vibrato estilo Bigsby com o logo Ibanez, além do friso creme em volta do corpo.",
+    "geral": [
+      {
+        "k": "Cor",
+        "v": "Azul translúcido com tons esverdeados, deixando o veio da madeira aparente"
+      },
+      {
+        "k": "Corpo",
+        "v": "Hollow body com furos em F, single cutaway, friso creme"
+      },
+      {
+        "k": "Braço",
+        "v": "Escala escura com marcadores retangulares de madrepérola"
+      },
+      {
+        "k": "Captadores",
+        "v": "2 humbuckers com capas niqueladas envelhecidas"
+      },
+      {
+        "k": "Escudo",
+        "v": "Preto"
+      },
+      {
+        "k": "Ponte",
+        "v": "Tune-o-matic com vibrato estilo Bigsby, com logo Ibanez"
+      },
+      {
+        "k": "Afinadores",
+        "v": "Niquelados, estilo vintage"
+      },
+      {
+        "k": "Controles",
+        "v": "3 knobs com centro dourado e chave seletora"
+      },
+      {
+        "k": "Headstock",
+        "v": "Preto, com logo Ibanez e emblema Artcore"
+      }
+    ],
+    "specs": [],
+    "nomeCompleto": "Ibanez Artcore Azul Translúcido Bigsby",
+    "slug": "ibanez-artcore-azul-translucido-bigsby",
+    "status": "ativo",
+    "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+    "fotos": [
+      {
+        "p": "ibanez_artcore_azul_translucido_bigsby_1_85647c38677b.jpg",
+        "m": "ibanez_artcore_azul_translucido_bigsby_1_85647c38677b.jpg"
+      },
+      {
+        "p": "ibanez_artcore_azul_translucido_bigsby_2_8e7856e2044b.jpg",
+        "m": "ibanez_artcore_azul_translucido_bigsby_2_8e7856e2044b.jpg"
+      },
+      {
+        "p": "ibanez_artcore_azul_translucido_bigsby_3_853ed7842297.jpg",
+        "m": "ibanez_artcore_azul_translucido_bigsby_3_853ed7842297.jpg"
+      },
+      {
+        "p": "ibanez_artcore_azul_translucido_bigsby_4_abadfbf3f09d.jpg",
+        "m": "ibanez_artcore_azul_translucido_bigsby_4_abadfbf3f09d.jpg"
+      },
+      {
+        "p": "ibanez_artcore_azul_translucido_bigsby_5_4a45b47cdc6c.jpg",
+        "m": "ibanez_artcore_azul_translucido_bigsby_5_4a45b47cdc6c.jpg"
+      },
+      {
+        "p": "ibanez_artcore_azul_translucido_bigsby_6_29b525082bd4.jpg",
+        "m": "ibanez_artcore_azul_translucido_bigsby_6_29b525082bd4.jpg"
+      },
+      {
+        "p": "ibanez_artcore_azul_translucido_bigsby_7_b7207e9150c5.jpg",
+        "m": "ibanez_artcore_azul_translucido_bigsby_7_b7207e9150c5.jpg"
+      }
+    ],
+    "criadoEm": "2026-12-11T21:11:59.619Z",
+    "atualizadoEm": "2026-12-11T21:11:59.619Z",
+    "codigo": "HVG-0047"
   }
 ]
