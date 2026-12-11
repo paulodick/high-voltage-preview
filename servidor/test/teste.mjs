@@ -38,7 +38,18 @@ const gh = http.createServer((q, r) => {
   });
 });
 await new Promise((ok) => gh.listen(0, ok));
-const app = criarApp({ usuario: 'loja', senha: 'senha-forte', segredo: 'x'.repeat(32), githubApi: `http://127.0.0.1:${gh.address().port}`, githubToken: 'tok', repo: 'o/r', branch: 'main', origens: [] });
+// ---- Brevo falso ----
+const enviados = [];
+const brevo = http.createServer((q, r) => { let c = ''; q.on('data', (d) => (c += d)); q.on('end', () => {
+  const j = JSON.parse(c); const out = (s, o) => { r.writeHead(s, { 'content-type': 'application/json' }); r.end(JSON.stringify(o)); };
+  if (q.headers['api-key'] !== 'chave-brevo') return out(401, { message: 'Key not found' });
+  if (j.to[0].email === 'recusa@x.com') return out(400, { message: 'invalid recipient' });
+  enviados.push({ ...j, rota: q.url }); out(201, { messageId: '<1@x>' });
+}); });
+await new Promise((ok) => brevo.listen(0, ok));
+const cfgBase = { usuario: 'loja', senha: 'senha-forte', segredo: 'x'.repeat(32), githubApi: `http://127.0.0.1:${gh.address().port}`, githubToken: 'tok', repo: 'o/r', branch: 'main', origens: [] };
+const appSemEmail = criarApp(cfgBase);
+const app = criarApp({ ...cfgBase, brevoKey: 'chave-brevo', brevoApi: `http://127.0.0.1:${brevo.address().port}`, remetenteEmail: 'orcamentos@loja.com', remetenteNome: 'High Voltage', responderPara: 'contato@loja.com' });
 const srv = await new Promise((ok) => { const s = app.listen(0, () => ok(s)); });
 const B = `http://127.0.0.1:${srv.address().port}`;
 const api = async (m, rota, corpo, token) => { const r = await fetch(B + rota, { method: m, headers: { 'content-type': 'application/json', ...(token ? { authorization: 'Bearer ' + token } : {}) }, body: corpo ? JSON.stringify(corpo) : undefined }); return { s: r.status, j: await r.json() }; };
@@ -98,7 +109,32 @@ assert.deepEqual(JSON.parse(arvoreAtual().get('data/destaques.json')), { peca: g
 assert.equal((await api('POST', '/api/destaques', { peca: 'nao-existe' }, token)).s, 400);
 assert.equal((await api('POST', '/api/destaques', { carrossel: Array.from({ length: 11 }, (_, i) => 'x' + i) }, token)).s, 400);
 console.log('✓ destaques: grava, tira repetidos, barra peça inexistente e mais de 10 no carrossel');
-srv.close(); gh.close(); console.log('\nTODOS OS TESTES PASSARAM');
+// ---- envio de orçamento por e-mail (Brevo) ----
+assert.equal((await api('POST', '/api/orcamentos/email', {})).s, 401);
+assert.equal((await api('GET', '/api/email/status', null, token)).j.configurado, true);
+const pdf = { nome: 'Orcamento 0001 João.pdf', base64: Buffer.concat([Buffer.from('%PDF-1.4\n'), crypto.randomBytes(300)]).toString('base64') };
+const base = { assunto: 'Orçamento 0001 — High Voltage', pdf, envios: [{ nome: 'João', email: 'Joao@Cliente.com', texto: 'Olá, João! *Total: R$ 100*\nobrigado <b>' }, { nome: 'Maria', email: 'maria@cliente.com', texto: 'Olá, Maria!' }] };
+r = await api('POST', '/api/orcamentos/email', base, token);
+assert.equal(r.s, 200, JSON.stringify(r.j)); assert.equal(r.j.ok, true); assert.equal(r.j.resultados.length, 2);
+assert.equal(enviados.length, 2); assert.equal(enviados[0].to[0].email, 'joao@cliente.com'); assert.equal(enviados[0].sender.email, 'orcamentos@loja.com');
+assert.equal(enviados[0].replyTo.email, 'contato@loja.com'); assert.equal(enviados[0].attachment[0].name, 'Orcamento 0001 João.pdf'.replace(/[^\w.\- ]+/g, '_'));
+assert.ok(enviados[0].htmlContent.includes('<b>Total: R$ 100</b>') && enviados[0].htmlContent.includes('&lt;b&gt;'), 'html escapado e negrito');
+assert.ok(enviados[0].textContent.includes('Total: R$ 100') && !enviados[0].textContent.includes('*'));
+assert.equal(enviados[1].to[0].name, 'Maria'); assert.ok(enviados[1].textContent.startsWith('Olá, Maria'));
+console.log('✓ e-mail: um envio por destinatário, remetente, responder-para, PDF anexado, HTML escapado');
+r = await api('POST', '/api/orcamentos/email', { ...base, pdf: null, envios: [base.envios[0]] }, token); assert.equal(r.s, 200); assert.equal(enviados.at(-1).attachment, undefined);
+r = await api('POST', '/api/orcamentos/email', { ...base, envios: [base.envios[0], { nome: 'X', email: 'recusa@x.com', texto: 'oi' }] }, token);
+assert.equal(r.s, 200); assert.equal(r.j.ok, false); assert.equal(r.j.resultados[0].ok, true); assert.equal(r.j.resultados[1].ok, false); assert.match(r.j.resultados[1].erro, /invalid recipient/);
+console.log('✓ e-mail: sem PDF funciona; falha de um destinatário não derruba os outros');
+for (const [corpo, esperado] of [[{ ...base, envios: [{ nome: 'A', email: 'sem-arroba', texto: 'oi' }] }, /E-mail inválido/], [{ ...base, envios: [] }, /pelo menos um/], [{ ...base, assunto: '' }, /assunto/], [{ ...base, envios: [{ nome: 'A', email: 'a@b.com', texto: '' }] }, /vazia/], [{ ...base, pdf: { nome: 'x.pdf', base64: Buffer.from('nao e pdf, ' + 'x'.repeat(200)).toString('base64') } }, /PDF/], [{ ...base, envios: Array.from({ length: 11 }, (_, i) => ({ nome: 'n', email: `a${i}@b.com`, texto: 'oi' })) }, /No máximo 10/]]) {
+  r = await api('POST', '/api/orcamentos/email', corpo, token); assert.equal(r.s, 400, JSON.stringify(corpo).slice(0, 80)); assert.match(r.j.erro, esperado);
+}
+const antes = enviados.length;
+const srv2 = await new Promise((ok) => { const s = appSemEmail.listen(0, () => ok(s)); });
+const r2 = await fetch(`http://127.0.0.1:${srv2.address().port}/api/orcamentos/email`, { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + token }, body: JSON.stringify(base) });
+assert.equal(r2.status, 503); assert.equal(enviados.length, antes); srv2.close();
+console.log('✓ e-mail: validações (e-mail, assunto, mensagem, PDF falso, 11 destinatários) e 503 quando o Brevo não está configurado');
+srv.close(); brevo.close(); gh.close(); console.log('\nTODOS OS TESTES PASSARAM');
 
 // exporta o estado final para o teste do gerador
 import fs from 'node:fs';

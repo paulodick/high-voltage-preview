@@ -272,12 +272,11 @@ input[type=checkbox]{width:auto}
   <p class="minfo" id="sValid"></p>
   <div class="btns">
     <button class="btn pri full" data-act="salvar" type="button">Salvar orçamento</button>
-    <button class="btn" data-act="preview" type="button">Pré-visualizar</button>
+    <button class="btn" id="btnMail" data-act="mail" type="button" title="Abre a tela de envio: confira os destinatários e o orçamento antes de enviar">Enviar por e-mail</button>
     <a class="btn" id="btnWa" href="#" target="_blank" rel="noopener" data-act="wa" title="Abre o WhatsApp (Web no computador) com a mensagem pronta para o cliente">Enviar por WhatsApp</a>
-    <a class="btn" id="btnMail" href="#" data-act="mail" title="Abre o seu programa de e-mail com o orçamento pronto para o cliente">Enviar por e-mail</a>
-    <button class="btn" data-act="pdf" type="button" title="Só baixa o PDF do orçamento">Baixar PDF</button>
-    <button class="btn" data-act="copiar" type="button">Copiar texto</button>
-    <label class="hint" style="grid-column:1/-1;flex:1 1 100%;order:9;display:flex;gap:8px;align-items:flex-start;margin:0"><input type="checkbox" id="chkPdf" checked style="width:auto;margin-top:3px"><span>Enviar com PDF. No celular o PDF já vai anexado; no computador ele é baixado e você arrasta para a conversa ou e-mail.</span></label>
+    <button class="btn full" data-act="pdf" type="button" title="Só baixa o PDF do orçamento">Baixar PDF</button>
+    <label class="hint" style="grid-column:1/-1;flex:1 1 100%;order:9;display:flex;gap:8px;align-items:flex-start;margin:0"><input type="checkbox" id="chkPdf" checked style="width:auto;margin-top:3px"><span>WhatsApp com PDF. No celular o PDF já vai anexado; no computador ele é baixado e você arrasta para a conversa.</span></label>
+    <button class="btn" data-act="preview" type="button">Pré-visualizar</button>
     <button class="btn ghost" data-act="novo" type="button">Novo</button>
   </div>
 </aside>
@@ -367,6 +366,7 @@ input[type=checkbox]{width:auto}
 }
 </style>
 
+<script src="../config.js?v=2"></script>
 <script>
 (function(){
 'use strict';
@@ -833,13 +833,6 @@ function mailUrl(o){
   var assunto='Orçamento '+(o.numero||'')+' — '+cfg.nome;
   return {url:'mailto:'+encodeURIComponent(para)+'?subject='+encodeURIComponent(assunto)+'&body='+encodeURIComponent(corpo).replace(/%0A/g,'%0D%0A'),texto:corpo,semEmail:!para};
 }
-function enviarEmail(o){
-  var m=mailUrl(o);
-  if(m.url.length>1900){copiarTexto(m.texto,'Texto longo: copiado. Cole no corpo do e-mail se ele abrir cortado.')}
-  else if(m.semEmail)toast('Cliente sem e-mail cadastrado: preencha o destinatário no seu programa de e-mail.');
-  if(o.status==='rascunho'){o.status='enviado';salvar(true);fillForm()}
-  return m.url;
-}
 var LIBS=['https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js','https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'];
 function carregarLib(u,ok){return ok()?Promise.resolve():new Promise(function(res,rej){var sc=document.createElement('script');sc.src=u;sc.onload=res;sc.onerror=function(){rej(new Error('Não foi possível carregar o gerador de PDF (sem internet?).'))};document.head.appendChild(sc)})}
 function nomePdf(o){return ('Orcamento-'+(o.numero||'')+'-'+(o.cliente.nome||'cliente')).replace(/[^\w\-]+/g,'_')+'.pdf'}
@@ -863,20 +856,19 @@ function gerarPdf(o){
   });
 }
 function baixarArquivo(file){var a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=file.name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},4000)}
-/* canal: 'wa' | 'mail' | 'pdf'. No celular/Safari: compartilha o PDF já anexado. No computador: baixa o PDF e abre a mensagem. */
+/* canal: 'wa' | 'pdf'. No celular/Safari: compartilha o PDF já anexado. No computador: baixa o PDF e abre a mensagem. */
 function enviarComPdf(canal,aba){
   var o=orc;toast('Gerando o PDF…');
   return gerarPdf(o).then(function(file){
     if(canal!=='pdf'&&navigator.canShare&&navigator.canShare({files:[file]})){
       if(aba)aba.close();
-      return navigator.share({files:[file],title:'Orçamento '+(o.numero||'')+' — '+cfg.nome,text:canal==='mail'?mailUrl(o).texto:buildTexto(o)}).then(function(){marcarEnviado(o)},function(e){if(e&&e.name!=='AbortError')throw e});
+      return navigator.share({files:[file],title:'Orçamento '+(o.numero||'')+' — '+cfg.nome,text:buildTexto(o)}).then(function(){marcarEnviado(o)},function(e){if(e&&e.name!=='AbortError')throw e});
     }
     baixarArquivo(file);
     if(canal==='pdf'){toast('PDF baixado: '+file.name);return}
     marcarEnviado(o);
     if(canal==='wa'){var u=waUrl(o);aba?(aba.location.href=u):window.open(u,'_blank','noopener')}
-    else location.href=mailUrl(o).url;
-    toast('PDF baixado ('+file.name+'). Arraste-o para a conversa / e-mail como anexo.');
+    toast('PDF baixado ('+file.name+'). Arraste-o para a conversa como anexo.');
   }).catch(function(e){if(aba)aba.close();toast('Erro: '+(e&&e.message||e))});
 }
 function marcarEnviado(o){if(o.status==='rascunho'){o.status='enviado';salvar(true);fillForm()}}
@@ -885,13 +877,123 @@ function copiarTexto(txt,ok){
   try{navigator.clipboard.writeText(txt).then(function(){toast(ok||'Copiado')},fallback)}catch(e){fallback()}
 }
 
+/* ================= envio por e-mail (Brevo, via API do painel) ================= */
+var API=(window.HV_CONFIG&&window.HV_CONFIG.API||'').replace(/\/$/,'');
+function tokenApi(){try{return sessionStorage.getItem('hv_tk')}catch(e){return null}}
+function apiCall(metodo,rota,corpo){
+  var tk=tokenApi();
+  return fetch(API+rota,{method:metodo,headers:Object.assign({'Content-Type':'application/json'},tk?{Authorization:'Bearer '+tk}:{}),body:corpo?JSON.stringify(corpo):undefined})
+    .catch(function(){throw new Error('Não consegui falar com o servidor. Verifique a internet.')})
+    .then(function(r){return r.json().catch(function(){return{}}).then(function(j){
+      if(r.status===401){try{sessionStorage.removeItem('hv_tk')}catch(e){}var er=new Error(j.erro||'Sessão expirada. Entre de novo.');er.sessao=true;throw er}
+      if(!r.ok){var e2=new Error(j.erro||('Erro '+r.status));e2.dados=j;throw e2}return j})});
+}
+function primeiroNome(n){return String(n||'').trim().split(/\s+/)[0]||''}
+function blobBase64(file){return new Promise(function(res,rej){var fr=new FileReader();fr.onload=function(){res(String(fr.result).split(',')[1])};fr.onerror=function(){rej(new Error('Falha ao ler o PDF.'))};fr.readAsDataURL(file)})}
+function emRow(d,i){
+  return '<div class="em-row" data-i="'+i+'">'+
+    '<label class="f">Nome<input type="text" data-k="nome" value="'+esc(d.nome)+'" placeholder="Nome" autocomplete="off"></label>'+
+    '<label class="f">Telefone<input type="tel" data-k="tel" value="'+esc(d.tel)+'" placeholder="(11) 90000-0000"></label>'+
+    '<label class="f">Cargo<input type="text" data-k="cargo" value="'+esc(d.cargo)+'" placeholder="Opcional"></label>'+
+    '<label class="f">E-mail<input type="email" data-k="email" value="'+esc(d.email)+'" placeholder="nome@empresa.com" autocomplete="off"></label>'+
+    (i>0?'<button type="button" class="btn sm em-x" data-em="rm" aria-label="Remover destinatário" title="Remover">×</button>':'<span class="em-x"></span>')+'</div>';
+}
+function abrirEnvioEmail(){
+  var o=orc,c=o.cliente;
+  var linhas=[{nome:c.nome||'',tel:c.tel||'',cargo:c.cargo||'',email:c.email||''}].concat((o.destinos||[]).map(function(d){return {nome:d.nome||'',tel:d.tel||'',cargo:d.cargo||'',email:d.email||''}}));
+  var corpo=
+   '<style>.em-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.em-top h4{margin:0;font:700 17px var(--display);letter-spacing:.08em;text-transform:uppercase}'+
+   '.em-row{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.5fr 34px;gap:8px;align-items:end;margin-top:8px}.em-x{width:34px;height:36px;padding:0}'+
+   '.em-add{width:36px;height:36px;padding:0;font-size:22px;line-height:1}.em-msg{margin:0;font-size:13px}.em-msg.er{color:var(--bad)}.em-msg.ok{color:var(--ok)}'+
+   '@media (max-width:700px){.em-row{grid-template-columns:1fr 1fr}.em-row .em-x{grid-column:1/-1;width:auto}}</style>'+
+   '<div id="emLogin" hidden style="border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:12px"><p class="hint" style="margin:0 0 8px">Entre com o mesmo usuário e senha do painel para liberar o envio.</p>'+
+   '<div style="display:grid;grid-template-columns:1fr 1fr auto;gap:8px;align-items:end"><label class="f">Usuário<input type="text" id="emUser" autocomplete="username"></label><label class="f">Senha<input type="password" id="emPass" autocomplete="current-password"></label><button type="button" class="btn sm pri" data-em="login">Entrar</button></div></div>'+
+   '<div class="em-top"><h4>Enviar para</h4><button type="button" class="btn em-add" data-em="add" title="Adicionar outra pessoa" aria-label="Adicionar destinatário">+</button></div>'+
+   '<div id="emRows">'+linhas.map(emRow).join('')+'</div>'+
+   '<div style="display:grid;gap:10px;margin-top:12px"><label class="f">Assunto<input type="text" id="emAssunto" value="'+esc('Orçamento '+(o.numero||'')+' — '+cfg.nome)+'"></label>'+
+   '<label class="f">Mensagem<textarea id="emTexto" style="min-height:190px">'+esc(mailUrl(o).texto)+'</textarea></label>'+
+   '<label class="hint" style="display:flex;gap:8px;align-items:center;margin:0"><input type="checkbox" id="emPdf" checked style="width:auto"><span>Anexar o orçamento em PDF</span></label>'+
+   '<p class="hint em-msg" id="emStatus" role="status" style="margin:0">Cada pessoa recebe a própria cópia, com o primeiro nome dela na saudação.</p></div>'+
+   '<div class="em-top" style="margin-top:16px"><h4>Pré-visualização do orçamento</h4></div><div id="pvWrap" style="margin-top:8px">'+buildDoc(o)+'</div>';
+  var ov=openDlg('Enviar orçamento por e-mail',corpo,[{t:'Cancelar'},{t:'Enviar por e-mail',cls:'pri',fn:function(){enviar();return false}}],true);
+  var $o=function(q){return $(q,ov)},$$o=function(q){return $$(q,ov)};
+  var st=function(t,tipo){var el=$o('#emStatus');el.textContent=t;el.className='hint em-msg'+(tipo?' '+tipo:'')};
+  var btnEnviar=function(){return $$o('.acts2 .btn')[1]};
+  function ler(){return $$o('.em-row').map(function(r){var d={};$$('input',r).forEach(function(i){d[i.dataset.k]=i.value.trim()});return d})}
+  function precisaLogin(sim){$o('#emLogin').hidden=!sim}
+  function checarServidor(){
+    if(!API){st('Endereço do servidor não configurado (admin/config.js).','er');return}
+    if(!tokenApi()){precisaLogin(true);st('Faça login para enviar.','');return}
+    apiCall('GET','/api/email/status').then(function(j){
+      if(!j.configurado)st('O Brevo ainda não foi configurado no servidor (BREVO_API_KEY e BREVO_REMETENTE_EMAIL no Render). Veja o LEIA-ME-ADMIN.','er')
+    }).catch(function(e){if(e.sessao){precisaLogin(true);st('Sessão expirada. Entre de novo.','er')}else st(e.message,'er')});
+  }
+  function enviar(){
+    var rows=ler().filter(function(d){return d.nome||d.tel||d.cargo||d.email});
+    if(!rows.length){st('Preencha pelo menos um destinatário.','er');return}
+    var sem=rows.filter(function(d){return !d.email});
+    if(sem.length){st('Falta o e-mail de '+(sem[0].nome||'um destinatário')+'.','er');return}
+    var ruim=rows.filter(function(d){return !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]{2,}$/.test(d.email)})[0];
+    if(ruim){st('E-mail inválido: '+ruim.email,'er');return}
+    var assunto=$o('#emAssunto').value.trim(),texto=$o('#emTexto').value.trim();
+    if(!assunto){st('Informe o assunto.','er');return}
+    if(!texto){st('A mensagem está vazia.','er');return}
+    if(!tokenApi()){precisaLogin(true);st('Faça login para enviar.','er');return}
+    var base=primeiroNome(c.nome),bt=btnEnviar();bt.disabled=true;st($o('#emPdf').checked?'Gerando o PDF…':'Enviando…','');
+    var pdfP=$o('#emPdf').checked?gerarPdf(o).then(function(f){return blobBase64(f).then(function(b64){return {nome:f.name,base64:b64}})}):Promise.resolve(null);
+    pdfP.then(function(pdf){
+      st('Enviando…','');
+      var envios=rows.map(function(d,i){
+        var t=texto,pn=primeiroNome(d.nome);
+        if(i>0&&pn&&base&&pn!==base)t=t.replace('Olá, '+base,'Olá, '+pn);
+        return {nome:d.nome,email:d.email,texto:t};
+      });
+      return apiCall('POST','/api/orcamentos/email',{assunto:assunto,pdf:pdf,envios:envios});
+    }).then(function(j){
+      if(!j.ok){
+        var ok=j.resultados.filter(function(x){return x.ok}).map(function(x){return x.email}),mal=j.resultados.filter(function(x){return !x.ok});
+        if(ok.length){marcarEnviado(o);$$o('.em-row').forEach(function(r){var em=$('[data-k="email"]',r).value.trim().toLowerCase();if(ok.indexOf(em)>-1&&r.dataset.i!=='0')r.remove()})}
+        bt.disabled=false;st((ok.length?'Enviado para '+ok.join(', ')+'. ':'')+'Não foi enviado para '+mal.map(function(x){return x.email+' ('+x.erro+')'}).join('; ')+'.','er');return;
+      }
+      o.cliente.cargo=rows[0].cargo||o.cliente.cargo||'';
+      o.destinos=rows.slice(1).map(function(d){return {nome:d.nome,tel:d.tel,cargo:d.cargo,email:d.email}});
+      dirty=true;marcarEnviado(o);salvar(true);
+      ov.remove();toast('Orçamento enviado para '+rows.map(function(d){return d.email}).join(', '));
+    }).catch(function(e){
+      bt.disabled=false;
+      if(e.sessao){precisaLogin(true);st(e.message,'er');return}
+      st(e.message,'er');
+    });
+  }
+  ov.addEventListener('click',function(e){
+    var el=e.target.closest('[data-em]');if(!el)return;
+    var a=el.dataset.em;
+    if(a==='add'){
+      var box=$o('#emRows'),n=$$o('.em-row').length;
+      if(n>=10){st('No máximo 10 destinatários por envio.','er');return}
+      box.insertAdjacentHTML('beforeend',emRow({nome:'',tel:'',cargo:'',email:''},n));
+      var ins=$$o('.em-row')[n];$('input',ins).focus();
+    }
+    else if(a==='rm'){el.closest('.em-row').remove();$$o('.em-row').forEach(function(r,i){r.dataset.i=i})}
+    else if(a==='login'){
+      var u=$o('#emUser').value.trim(),pw=$o('#emPass').value;
+      st('Entrando…','');
+      fetch(API+'/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({usuario:u,senha:pw})})
+        .then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.erro||'Usuário ou senha incorretos.');return j})})
+        .then(function(j){try{sessionStorage.setItem('hv_tk',j.token)}catch(e){}$o('#emPass').value='';precisaLogin(false);st('Pronto. Confira os dados e envie.','ok');checarServidor()})
+        .catch(function(er){st(er.message==='Failed to fetch'?'Não consegui falar com o servidor.':er.message,'er')});
+    }
+  });
+  checarServidor();
+}
+
 /* ================= janelas: preview, loja, preços, backup ================= */
 function abrirPreview(){
   if(!salvar(true))return;
   var ov=openDlg('','<div id="pvWrap">'+buildDoc(orc)+'</div>',[
     {t:'Fechar'},
     {t:'WhatsApp',fn:function(){window.open(waUrl(orc),'_blank','noopener');return false}},
-    {t:'E-mail',fn:function(){location.href=enviarEmail(orc);return false}},
+    {t:'E-mail',fn:function(ov){ov.remove();abrirEnvioEmail();return false}},
     {t:'Copiar texto',fn:function(){copiarTexto(buildTexto(orc));return false}},
     {t:'Imprimir / PDF',cls:'pri',fn:function(){try{window.print()}catch(e){}toast('Se a janela de impressão não abrir, use Ctrl+P (Cmd+P no Mac).');return false}}
   ],true);
@@ -1008,9 +1110,8 @@ document.addEventListener('click',function(e){
   else if(a==='preview')abrirPreview();
   else if(a==='pdf'){if(salvar(true))enviarComPdf('pdf')}
   else if(a==='wa'&&$('#chkPdf')&&$('#chkPdf').checked){e.preventDefault();if(!salvar(true))return;enviarComPdf('wa',window.open('','_blank'))}
-  else if(a==='mail'&&$('#chkPdf')&&$('#chkPdf').checked){e.preventDefault();if(!salvar(true))return;enviarComPdf('mail')}
   else if(a==='wa'){if(!salvar(true)){e.preventDefault();return}el.href=waUrl(orc);orc.status==='rascunho'&&(orc.status='enviado',salvar(true),fillForm())}
-  else if(a==='mail'){if(!salvar(true)){e.preventDefault();return}el.href=enviarEmail(orc)}
+  else if(a==='mail'){if(salvar(true))abrirEnvioEmail()}
   else if(a==='copiar'){if(salvar(true))copiarTexto(buildTexto(orc),'Texto do orçamento copiado')}
   else if(a==='novo')novo();
   else if(a==='loja')abrirLoja();

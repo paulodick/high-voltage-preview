@@ -20,6 +20,17 @@ As 32 peças originais continuam como HTML estático, não são alteradas e entr
 3. Edite `admin/config.js` com o endereço da API do Render (`https://....onrender.com`) e faça commit.
 4. Em Settings → Actions → General, permita **Read and write permissions** para o workflow.
 
+## Enviar orçamento por e-mail (Brevo)
+O botão **Enviar por e-mail** do painel de orçamentos manda o orçamento (com o PDF anexado) pelo Brevo. A chave do Brevo fica só no servidor (Render), nunca no navegador.
+
+1. No Brevo: crie uma chave de API (SMTP e API → Chaves de API) e valide o remetente (Remetentes e IPs → Remetentes, de preferência com o domínio autenticado em SPF/DKIM, senão cai em spam).
+2. No Render (serviço `high-voltage-admin-api` → Environment), crie:
+   - `BREVO_API_KEY` — a chave de API do Brevo
+   - `BREVO_REMETENTE_EMAIL` — o e-mail validado no Brevo, de onde sai o orçamento
+   - `BREVO_REMETENTE_NOME` — opcional (padrão: High Voltage Custom Shop)
+   - `BREVO_RESPONDER_PARA` — opcional: e-mail que recebe as respostas do cliente (padrão: o remetente)
+3. Na tela de envio, a primeira vez pede o mesmo usuário e senha do painel. Cada destinatário recebe a própria cópia. Limites: 10 destinatários por envio e PDF de até 4 MB (limite do Brevo).
+
 ## Rodar/testar localmente
 - Gerador: `node scripts/build-site.mjs` (sem peças cadastradas não altera nada).
 - API: `cd servidor && npm install && npm test` (usa um GitHub simulado).

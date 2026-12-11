@@ -168,6 +168,51 @@ export function criarApp(cfg) {
       r.json({ ok: true, commit: sha });
     } catch (e) { r.status(e.status && e.status < 500 && e.status !== 422 ? e.status : 502).json({ erro: e.message }); }
   });
+  // envio do orçamento por e-mail (Brevo). A chave fica só no servidor, nunca no navegador.
+  const EMAIL_OK = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]{2,}$/;
+  const emailConfigurado = () => Boolean(cfg.brevoKey && cfg.remetenteEmail);
+  const htmlDoTexto = (t) => `<div style="font:15px/1.5 Arial,Helvetica,sans-serif;color:#222;white-space:normal">${String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\*([^*\n]+)\*/g, '<b>$1</b>').replace(/\n/g, '<br>')}</div>`;
+  app.get('/api/email/status', auth, (_q, r) => r.json({ configurado: emailConfigurado(), remetente: emailConfigurado() ? cfg.remetenteEmail : '' }));
+  app.post('/api/orcamentos/email', auth, async (q, r) => {
+    try {
+      if (!emailConfigurado()) return r.status(503).json({ erro: 'O envio de e-mail ainda não está configurado no servidor (faltam BREVO_API_KEY e BREVO_REMETENTE_EMAIL).' });
+      const b = q.body || {};
+      const assunto = txt(b.assunto, 200);
+      const envios = (Array.isArray(b.envios) ? b.envios : []).slice(0, 11).map((e) => ({ nome: txt(e.nome, 120), email: txt(e.email, 200).toLowerCase(), texto: txt(e.texto, 20000) }));
+      if (!assunto) return r.status(400).json({ erro: 'Informe o assunto.' });
+      if (!envios.length) return r.status(400).json({ erro: 'Informe pelo menos um destinatário.' });
+      if (envios.length > 10) return r.status(400).json({ erro: 'No máximo 10 destinatários por envio.' });
+      const ruim = envios.find((e) => !EMAIL_OK.test(e.email));
+      if (ruim) return r.status(400).json({ erro: `E-mail inválido: ${ruim.email || '(vazio)'}.` });
+      if (envios.some((e) => !e.texto)) return r.status(400).json({ erro: 'A mensagem está vazia.' });
+      let anexo = null;
+      if (b.pdf && b.pdf.base64) {
+        const bin = Buffer.from(String(b.pdf.base64), 'base64');
+        if (bin.length < 100 || bin.slice(0, 4).toString() !== '%PDF') return r.status(400).json({ erro: 'O PDF do orçamento veio inválido.' });
+        if (bin.length > 4 * 1024 * 1024) return r.status(400).json({ erro: 'O PDF passa de 4 MB, limite do Brevo. Envie sem o PDF ou reduza o orçamento.' });
+        anexo = { content: bin.toString('base64'), name: txt(b.pdf.nome, 120).replace(/[^\w.\- ]+/g, '_') || 'orcamento.pdf' };
+      }
+      const resultados = [];
+      for (const e of envios) {
+        try {
+          const resp = await fetch(`${cfg.brevoApi}/v3/smtp/email`, {
+            method: 'POST',
+            headers: { 'api-key': cfg.brevoKey, 'content-type': 'application/json', accept: 'application/json' },
+            body: JSON.stringify({
+              sender: { name: cfg.remetenteNome, email: cfg.remetenteEmail },
+              replyTo: { name: cfg.remetenteNome, email: cfg.responderPara || cfg.remetenteEmail },
+              to: [e.nome ? { email: e.email, name: e.nome } : { email: e.email }],
+              subject: assunto, htmlContent: htmlDoTexto(e.texto), textContent: e.texto.replace(/\*/g, ''),
+              ...(anexo ? { attachment: [anexo] } : {}),
+            }),
+          });
+          const j = await resp.json().catch(() => ({}));
+          resultados.push(resp.ok ? { email: e.email, ok: true } : { email: e.email, ok: false, erro: j.message || `Brevo respondeu ${resp.status}` });
+        } catch { resultados.push({ email: e.email, ok: false, erro: 'Não consegui falar com o Brevo.' }); }
+      }
+      r.json({ ok: resultados.every((x) => x.ok), resultados });
+    } catch (e) { r.status(500).json({ erro: e.message }); }
+  });
   return app;
 }
 
@@ -179,6 +224,8 @@ export function configDoAmbiente(env = process.env) {
     usuario: env.ADMIN_USUARIO, senha: env.ADMIN_SENHA, segredo: env.JWT_SEGREDO,
     githubToken: env.GITHUB_TOKEN, githubApi: env.GITHUB_API || 'https://api.github.com',
     repo: env.GITHUB_REPO || 'paulodick/high-voltage-preview', branch: env.GITHUB_BRANCH || 'main',
+    brevoKey: env.BREVO_API_KEY || '', brevoApi: (env.BREVO_API || 'https://api.brevo.com').replace(/\/$/, ''),
+    remetenteEmail: env.BREVO_REMETENTE_EMAIL || '', remetenteNome: env.BREVO_REMETENTE_NOME || 'High Voltage Custom Shop', responderPara: env.BREVO_RESPONDER_PARA || '',
     origens: (env.ORIGENS_PERMITIDAS || '').split(',').map((s) => s.trim()).filter(Boolean),
   };
 }
