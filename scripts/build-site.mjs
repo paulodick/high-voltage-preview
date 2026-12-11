@@ -507,6 +507,7 @@ export function construir(raiz) {
 
   // endereço curto do QR Code: p/HVG-0001/ leva para a ficha (ou para o catálogo, se a peça já foi vendida)
   for (const p of produtos) {
+    if (!p.codigo) continue; // peça removida sem código: não há QR
     const arq = `p/${p.codigo}/index.html`;
     esperados.add(arq);
     if (gravar(R(arq), paginaCodigo(p))) mudou.push(arq);

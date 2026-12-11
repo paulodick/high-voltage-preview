@@ -39,7 +39,10 @@ function validarProduto(b) {
 // código de estoque por tipo: HVG (guitarra), HVB (baixo), HVA (amplificador), HVP (pedal), HVX (acessório); vai no QR da etiqueta e nunca muda depois de dado
 export function proximoCodigo(lista, prefixo) {
   const n = lista.map((x) => String(x.codigo || '').match(new RegExp(`^${prefixo}-(\\d+)$`))).filter(Boolean).map((m) => Number(m[1]));
-  return `${prefixo}-${String((n.length ? Math.max(...n) : 0) + 1).padStart(4, '0')}`;
+  const usados = new Set(n);
+  let livre = 1;
+  while (usados.has(livre)) livre++; // menor número livre: um código liberado de peça removida é o próximo a ser usado
+  return `${prefixo}-${String(livre).padStart(4, '0')}`;
 }
 const PREFIXOS = { guitarras: 'HVG', amplificadores: 'HVA', pedais: 'HVP', acessorios: 'HVX' };
 const prefixoDe = (p) => (p.baixo && p.categoria === 'guitarras' ? 'HVB' : PREFIXOS[p.categoria] || 'HVX');
