@@ -7115,5 +7115,107 @@
   "criadoEm": "2026-12-11T15:42:49.269Z",
   "atualizadoEm": "2026-12-11T15:42:49.269Z",
   "codigo": "HVG-0030"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Fender",
+  "modelo": "Custom Shop 52 Telecaster Relic",
+  "sub": "Nocaster Blonde",
+  "ano": "2010",
+  "origem": "Estados Unidos",
+  "preco": 0,
+  "linhas": [
+   "Custom Shop",
+   "Heavy Relic",
+   "Nocaster Blonde"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A Telecaster foi a primeira guitarra elétrica de corpo sólido fabricada em série, lançada pela Fender em 1950 como Broadcaster e rebatizada logo depois. O desenho simples, com corpo de freixo, braço de maple parafusado e dois captadores single coil, virou referência no country, no blues e no rock.\n\nA Fender Custom Shop, de Corona, na Califórnia, reproduz os modelos clássicos da marca com construção artesanal. Esta 52 Telecaster Relic é o acabamento Nocaster Blonde envelhecido à mão, com craquelado na laca, desgaste nas bordas e ferragens com aparência de uso. Acompanha estojo G&G tweed, certificado de autenticidade e a ficha Shop Floor Traveler de fábrica.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Nocaster Blonde, laca de nitrocelulose, acabamento relic"
+   },
+   {
+    "k": "Corpo",
+    "v": "Freixo (ash)"
+   },
+   {
+    "k": "Braço",
+    "v": "Maple, perfil Nocaster \"U\", raio de 9,5\", trastes medium jumbo"
+   },
+   {
+    "k": "Escala",
+    "v": "Maple"
+   },
+   {
+    "k": "Captadores",
+    "v": "Fender Custom Shop 51 Nocaster"
+   },
+   {
+    "k": "Escudo",
+    "v": "Preto, relic"
+   },
+   {
+    "k": "Ferragens",
+    "v": "Cromadas, com envelhecimento relic"
+   },
+   {
+    "k": "Estojo",
+    "v": "G&G tweed com forro vermelho"
+   },
+   {
+    "k": "Acessórios",
+    "v": "Certificado de autenticidade, Shop Floor Traveler, manual e flanela Fender"
+   },
+   {
+    "k": "Nº de série",
+    "v": "R9413 (certificado Custom Shop de 22/02/2010)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Fender Custom Shop 52 Telecaster Relic Nocaster Blonde 2010",
+  "slug": "fender-custom-shop-52-telecaster-relic-nocaster-blonde-2010",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_1_d85d50d5da5f.jpg",
+    "m": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_1_d85d50d5da5f.jpg"
+   },
+   {
+    "p": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_2_e4585890c62a.jpg",
+    "m": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_2_e4585890c62a.jpg"
+   },
+   {
+    "p": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_3_382b8bd6c270.jpg",
+    "m": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_3_382b8bd6c270.jpg"
+   },
+   {
+    "p": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_4_e29582fcce45.jpg",
+    "m": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_4_e29582fcce45.jpg"
+   },
+   {
+    "p": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_5_4d3d6891cecc.jpg",
+    "m": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_5_4d3d6891cecc.jpg"
+   },
+   {
+    "p": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_6_5e1de41ec6aa.jpg",
+    "m": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_6_5e1de41ec6aa.jpg"
+   },
+   {
+    "p": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_7_9c2c63de90a0.jpg",
+    "m": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_7_9c2c63de90a0.jpg"
+   },
+   {
+    "p": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_8_90b8c64619a3.jpg",
+    "m": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_8_90b8c64619a3.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:49:09.299Z",
+  "atualizadoEm": "2026-12-11T15:49:09.299Z",
+  "codigo": "HVG-0031"
  }
 ]
