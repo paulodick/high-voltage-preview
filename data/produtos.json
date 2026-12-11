@@ -6756,5 +6756,185 @@
   "criadoEm": "2026-12-11T15:30:24.634Z",
   "atualizadoEm": "2026-12-11T15:30:24.634Z",
   "codigo": "HVG-0026"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Fender",
+  "modelo": "Telecaster",
+  "sub": "Vermelha Metálica",
+  "ano": "",
+  "origem": "México",
+  "preco": 0,
+  "linhas": [
+   "Made in Mexico"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A Telecaster é um dos modelos mais antigos e duradouros da Fender: lançada no início dos anos 1950, é considerada a primeira guitarra de corpo sólido produzida em série, e seu desenho quase não mudou desde então. Corpo simples, braço de maple parafusado e captadores single coil deram a ela o timbre brilhante e articulado que marcou o country, o blues e o rock.\n\nEsta unidade foi fabricada pela Fender no México, como indicam o headstock e o número de série, em acabamento vermelho metálico com escudo branco.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Vermelho metálico"
+   },
+   {
+    "k": "Braço",
+    "v": "Maple, escala maple com marcadores pretos"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 single coils"
+   },
+   {
+    "k": "Escudo",
+    "v": "Branco (creme)"
+   },
+   {
+    "k": "Ponte",
+    "v": "Cromada, de 6 selas, com cordas passando pelo corpo"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Cromados"
+   },
+   {
+    "k": "Nº de série",
+    "v": "MZ2014557 (prefixo MZ: Fender México)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Fender Telecaster Vermelha Metálica",
+  "slug": "fender-telecaster-vermelha-metalica",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "fender_telecaster_vermelha_metalica_1_a42d40208f89.jpg",
+    "m": "fender_telecaster_vermelha_metalica_1_a42d40208f89.jpg"
+   },
+   {
+    "p": "fender_telecaster_vermelha_metalica_2_bc405cb8150d.jpg",
+    "m": "fender_telecaster_vermelha_metalica_2_bc405cb8150d.jpg"
+   },
+   {
+    "p": "fender_telecaster_vermelha_metalica_3_6ab02355a43f.jpg",
+    "m": "fender_telecaster_vermelha_metalica_3_6ab02355a43f.jpg"
+   },
+   {
+    "p": "fender_telecaster_vermelha_metalica_4_28b6a25db984.jpg",
+    "m": "fender_telecaster_vermelha_metalica_4_28b6a25db984.jpg"
+   },
+   {
+    "p": "fender_telecaster_vermelha_metalica_5_0e376b02b2bf.jpg",
+    "m": "fender_telecaster_vermelha_metalica_5_0e376b02b2bf.jpg"
+   },
+   {
+    "p": "fender_telecaster_vermelha_metalica_6_e213bd2a40ee.jpg",
+    "m": "fender_telecaster_vermelha_metalica_6_e213bd2a40ee.jpg"
+   },
+   {
+    "p": "fender_telecaster_vermelha_metalica_7_d6175e622fd4.jpg",
+    "m": "fender_telecaster_vermelha_metalica_7_d6175e622fd4.jpg"
+   },
+   {
+    "p": "fender_telecaster_vermelha_metalica_8_d3377718ea52.jpg",
+    "m": "fender_telecaster_vermelha_metalica_8_d3377718ea52.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:32:32.406Z",
+  "atualizadoEm": "2026-12-11T15:32:32.406Z",
+  "codigo": "HVG-0027"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Fender",
+  "modelo": "Telecaster",
+  "sub": "Branca Seymour Duncan",
+  "ano": "",
+  "origem": "México",
+  "preco": 0,
+  "linhas": [
+   "Made in Mexico"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A Telecaster é um dos modelos mais antigos e duradouros da Fender: lançada no início dos anos 1950, é considerada a primeira guitarra de corpo sólido produzida em série, e seu desenho quase não mudou desde então. Corpo simples, braço de maple parafusado e captadores single coil deram a ela o timbre brilhante e articulado que marcou o country, o blues e o rock.\n\nEsta unidade foi fabricada pela Fender no México e traz captadores Seymour Duncan, em corpo branco com escudo preto, uma combinação clássica para quem quer o visual da Telecaster com mais variedade de timbres.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Branco (Olympic White)"
+   },
+   {
+    "k": "Braço",
+    "v": "Maple, escala maple com marcadores pretos"
+   },
+   {
+    "k": "Captadores",
+    "v": "3 captadores Seymour Duncan (ponte, meio e braço)"
+   },
+   {
+    "k": "Escudo",
+    "v": "Preto"
+   },
+   {
+    "k": "Ponte",
+    "v": "Cromada, de 6 selas, com cordas passando pelo corpo"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Fender, cromados"
+   },
+   {
+    "k": "Nº de série",
+    "v": "MX18152069 (prefixo MX: Fender México)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Fender Telecaster Branca Seymour Duncan",
+  "slug": "fender-telecaster-branca-seymour-duncan",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "fender_telecaster_branca_seymour_duncan_1_65351c69e138.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_1_65351c69e138.jpg"
+   },
+   {
+    "p": "fender_telecaster_branca_seymour_duncan_2_cd2cf9d63cbc.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_2_cd2cf9d63cbc.jpg"
+   },
+   {
+    "p": "fender_telecaster_branca_seymour_duncan_3_1af966c68c34.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_3_1af966c68c34.jpg"
+   },
+   {
+    "p": "fender_telecaster_branca_seymour_duncan_4_2f70b6339996.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_4_2f70b6339996.jpg"
+   },
+   {
+    "p": "fender_telecaster_branca_seymour_duncan_5_30d99d2a8472.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_5_30d99d2a8472.jpg"
+   },
+   {
+    "p": "fender_telecaster_branca_seymour_duncan_6_adca9056e263.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_6_adca9056e263.jpg"
+   },
+   {
+    "p": "fender_telecaster_branca_seymour_duncan_7_257c46826d6b.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_7_257c46826d6b.jpg"
+   },
+   {
+    "p": "fender_telecaster_branca_seymour_duncan_8_b6f6e40fd176.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_8_b6f6e40fd176.jpg"
+   },
+   {
+    "p": "fender_telecaster_branca_seymour_duncan_9_8b6362b98647.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_9_8b6362b98647.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:32:32.406Z",
+  "atualizadoEm": "2026-12-11T15:32:32.406Z",
+  "codigo": "HVG-0028"
  }
 ]
