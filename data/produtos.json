@@ -6936,5 +6936,184 @@
   "criadoEm": "2026-12-11T15:32:32.406Z",
   "atualizadoEm": "2026-12-11T15:32:32.406Z",
   "codigo": "HVG-0028"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Gretsch",
+  "modelo": "Electromatic Hollow Body",
+  "sub": "Branca Bigsby",
+  "ano": "",
+  "origem": "Coreia do Sul",
+  "preco": 0,
+  "linhas": [
+   "Hollow body",
+   "Made in Korea"
+  ],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A Gretsch foi fundada em 1883, no Brooklyn, em Nova York, e se tornou uma das marcas mais associadas às guitarras hollow body, ao rockabilly, ao country e ao rock clássico, com seu timbre brilhante e cheio de presença.\n\nA linha Electromatic é a opção mais acessível da marca, mantendo o visual e a construção semiacústica clássicos. Esta unidade, feita na Coreia, vem em acabamento branco com escudo e ferragens douradas e vibrato Bigsby, a combinação que define o visual das Gretsch de palco.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Branco, com detalhes dourados"
+   },
+   {
+    "k": "Corpo",
+    "v": "Hollow body com furos em F, single cutaway"
+   },
+   {
+    "k": "Braço",
+    "v": "Escala escura com marcadores de madrepérola"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers"
+   },
+   {
+    "k": "Escudo",
+    "v": "Dourado, com logo Gretsch Electromatic"
+   },
+   {
+    "k": "Ponte",
+    "v": "Tune-o-matic com cavalete de madeira e vibrato Bigsby (licenciado)"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Dourados, estilo vintage"
+   },
+   {
+    "k": "Ferragens",
+    "v": "Douradas"
+   },
+   {
+    "k": "Nº de série",
+    "v": "KS16043688 (Made in Korea)"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Gretsch Electromatic Hollow Body Branca Bigsby",
+  "slug": "gretsch-electromatic-hollow-body-branca-bigsby",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_1_43e80a8d7eda.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_1_43e80a8d7eda.jpg"
+   },
+   {
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_2_fbe1e4805581.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_2_fbe1e4805581.jpg"
+   },
+   {
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_3_96a9a6ac4f33.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_3_96a9a6ac4f33.jpg"
+   },
+   {
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_4_f87eea7e08d0.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_4_f87eea7e08d0.jpg"
+   },
+   {
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_5_36246807ece0.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_5_36246807ece0.jpg"
+   },
+   {
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_6_782e204b3479.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_6_782e204b3479.jpg"
+   },
+   {
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_7_a62c6c31a39b.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_7_a62c6c31a39b.jpg"
+   },
+   {
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_8_e7a8593eda18.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_8_e7a8593eda18.jpg"
+   },
+   {
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_9_3d0649142682.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_9_3d0649142682.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:42:49.269Z",
+  "atualizadoEm": "2026-12-11T15:42:49.269Z",
+  "codigo": "HVG-0029"
+ },
+ {
+  "categoria": "guitarras",
+  "marca": "Gibson",
+  "modelo": "Explorer",
+  "sub": "Vermelha",
+  "ano": "",
+  "origem": "",
+  "preco": 0,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
+  "prazoDias": 0,
+  "historia": "A Gibson Explorer foi lançada em 1958, junto com a Flying V, como parte de uma aposta ousada da Gibson em formatos modernos de guitarra. O desenho angular, que na época vendeu pouco, foi relançado nos anos 1970 e se tornou um dos formatos mais marcantes do hard rock e do heavy metal.\n\nO conjunto de dois humbuckers, ponte tune-o-matic e braço parafusado com escala escura segue a receita clássica da marca, em um corpo de linhas inconfundíveis. Esta unidade vem em acabamento vermelho com escudo creme.",
+  "geral": [
+   {
+    "k": "Cor",
+    "v": "Vermelho, com bordas em creme"
+   },
+   {
+    "k": "Corpo",
+    "v": "Formato Explorer"
+   },
+   {
+    "k": "Braço",
+    "v": "Escala escura com marcadores de pontos"
+   },
+   {
+    "k": "Captadores",
+    "v": "2 humbuckers com capas cremes"
+   },
+   {
+    "k": "Escudo",
+    "v": "Creme"
+   },
+   {
+    "k": "Ponte",
+    "v": "Tune-o-matic com stop tailpiece cromado"
+   },
+   {
+    "k": "Afinadores",
+    "v": "Grover, cromados"
+   },
+   {
+    "k": "Controles",
+    "v": "2 volumes, 1 tone e chave seletora na asa do corpo"
+   }
+  ],
+  "specs": [],
+  "nomeCompleto": "Gibson Explorer Vermelha",
+  "slug": "gibson-explorer-vermelha",
+  "status": "ativo",
+  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "fotos": [
+   {
+    "p": "gibson_explorer_vermelha_1_23e2d56b1cb5.jpg",
+    "m": "gibson_explorer_vermelha_1_23e2d56b1cb5.jpg"
+   },
+   {
+    "p": "gibson_explorer_vermelha_2_281e13390a23.jpg",
+    "m": "gibson_explorer_vermelha_2_281e13390a23.jpg"
+   },
+   {
+    "p": "gibson_explorer_vermelha_3_26d7088721de.jpg",
+    "m": "gibson_explorer_vermelha_3_26d7088721de.jpg"
+   },
+   {
+    "p": "gibson_explorer_vermelha_4_98cf6861b3d7.jpg",
+    "m": "gibson_explorer_vermelha_4_98cf6861b3d7.jpg"
+   },
+   {
+    "p": "gibson_explorer_vermelha_5_2ad3af409b6e.jpg",
+    "m": "gibson_explorer_vermelha_5_2ad3af409b6e.jpg"
+   }
+  ],
+  "criadoEm": "2026-12-11T15:42:49.269Z",
+  "atualizadoEm": "2026-12-11T15:42:49.269Z",
+  "codigo": "HVG-0030"
  }
 ]
