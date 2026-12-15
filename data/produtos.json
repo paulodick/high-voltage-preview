@@ -8998,7 +8998,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 1280,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9012,9 +9012,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Warm Audio Foxy Tone Box",
+  "codigo": "HVP-0071",
   "slug": "warm-audio-foxy-tone-box",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "warm_audio_foxy_tone_box_1_404bd125f925.jpg",
@@ -9022,8 +9022,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:31.899Z",
-  "atualizadoEm": "2026-12-11T16:33:31.899Z",
-  "codigo": "HVP-0071"
+  "atualizadoEm": "2026-12-15T22:16:10.663Z"
  },
  {
   "categoria": "pedais",
