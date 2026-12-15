@@ -3026,19 +3026,19 @@
   "codigo": "HVG-0043"
  },
  {
-  "slug": "gretsch-fsr-g5420tg-white-electromatic-hollowbody-singlecut-made-in-korea-2016",
-  "status": "ativo",
   "categoria": "guitarras",
   "marca": "Gretsch",
   "modelo": "G5420TG Electromatic",
   "sub": "FSR White · Hollowbody",
-  "nomeCompleto": "Gretsch FSR G5420TG White Electromatic Hollowbody Singlecut Made in Korea 2016",
   "ano": "2016",
   "origem": "Coreia",
-  "linhas": [],
   "preco": 12800,
+  "linhas": [],
+  "acabamento": "",
+  "acabamentoRotulo": "",
   "prazoDias": 1,
   "lojaUrl": "https://www.highvoltageguitarshop.com/guitarra/gretsch/gretsch-fsr-g5420tg-white-electromatic-hollowbody-singlecut-made-in-korea-2016",
+  "historia": "Vibrante e ressonante, a G5420TG FSR Electromatic Single-Cut possui construção totalmente oca com a autêntica sonoridade Filter'Tron™, que explode com um punch poderoso e uma presença clara e marcante. Como todas as guitarras Electromatic, ela oferece a autenticidade destemida e eletrizante que, desde o início, consagrou a Gretsch como a guitarra de rock 'n' roll por excelência.\n\nA guitarra está toda original e em ótimo estado de conservação, possui detalhes mínimos de uso. Acompanha Gig Bag Road Runner",
   "geral": [
    {
     "k": "Ano",
@@ -3057,7 +3057,6 @@
     "v": "Gloss Urethane"
    }
   ],
-  "geralCompleto": true,
   "specs": [
    {
     "grupo": "Corpo",
@@ -3132,15 +3131,15 @@
     ]
    }
   ],
-  "historia": "Vibrante e ressonante, a G5420TG FSR Electromatic Single-Cut possui construção totalmente oca com a autêntica sonoridade Filter'Tron™, que explode com um punch poderoso e uma presença clara e marcante. Como todas as guitarras Electromatic, ela oferece a autenticidade destemida e eletrizante que, desde o início, consagrou a Gretsch como a guitarra de rock 'n' roll por excelência.\n\nA guitarra está toda original e em ótimo estado de conservação, possui detalhes mínimos de uso. Acompanha Gig Bag Road Runner",
-  "nota": "",
-  "anoVerm": false,
-  "notaAntes": false,
-  "seo": {
-   "meta": "Gretsch FSR G5420TG White Electromatic Hollowbody Singlecut Made in Korea 2016. R$ 12.800 ou R$ 11.264 no Pix. Ficha técnica completa, fotos reais e procedência.",
-   "jsonld": "Vibrante e ressonante, a G5420TG FSR Electromatic Single-Cut possui construção totalmente oca com a autêntica sonoridade Filter'Tron™, que explode com um punch poderoso e uma presença clara e marcante. Como todas as guitarras Electromatic, ela oferece a autenticidade destemida e eletrizante que, desde o início, consagrou a Gretsch como a guitarra de rock 'n' roll por excelência."
-  },
+  "nomeCompleto": "Gretsch G5420TG Electromatic FSR White · Hollowbody 2016",
+  "codigo": "HVG-0004",
+  "slug": "gretsch-fsr-g5420tg-white-electromatic-hollowbody-singlecut-made-in-korea-2016",
+  "status": "ativo",
   "fotos": [
+   {
+    "p": "gretsch_fsr_g5420tg_white_electromatic_hollowbody_4_20260416143550_5cca14f8848b.jpeg",
+    "m": "gretsch_fsr_g5420tg_white_electromatic_hollowbody_4_20260416143550_5cca14f8848b.jpg"
+   },
    {
     "p": "gretsch_fsr_g5420tg_white_electromatic_hollowbody_1_20260416143550_9872661381d8.jpeg",
     "m": "gretsch_fsr_g5420tg_white_electromatic_hollowbody_1_20260416143550_9872661381d8.jpg"
@@ -3152,10 +3151,6 @@
    {
     "p": "gretsch_fsr_g5420tg_white_electromatic_hollowbody_3_20260416143550_2cf6c6e1a78a.jpeg",
     "m": "gretsch_fsr_g5420tg_white_electromatic_hollowbody_3_20260416143550_2cf6c6e1a78a.jpg"
-   },
-   {
-    "p": "gretsch_fsr_g5420tg_white_electromatic_hollowbody_4_20260416143550_5cca14f8848b.jpeg",
-    "m": "gretsch_fsr_g5420tg_white_electromatic_hollowbody_4_20260416143550_5cca14f8848b.jpg"
    },
    {
     "p": "gretsch_fsr_g5420tg_white_electromatic_hollowbody_5_20260416143550_f3b03ccbbc02.jpeg",
@@ -3170,34 +3165,8 @@
     "m": "gretsch_fsr_g5420tg_white_electromatic_hollowbody_7_20260416143550_7ea7ed566a56.jpg"
    }
   ],
-  "card": {
-   "raioX": [
-    [
-     "braço",
-     "Maple Set-Neck"
-    ],
-    [
-     "Escala",
-     "Rosewood 24.6”"
-    ],
-    [
-     "Captadores",
-     "2x Blacktop Filter'Tron Humbuckers"
-    ],
-    [
-     "Acabamento",
-     "Gloss Urethane"
-    ]
-   ],
-   "tag": "",
-   "sub": "FSR White · Hollowbody — 2016 · Coreia",
-   "busca": "gretsch fsr g5420tg white electromatic hollowbody singlecut made in korea 2016 fsr white · hollowbody gretsch 2016",
-   "semAno": false,
-   "pos": 8
-  },
   "criadoEm": "099992",
-  "origemMigracao": true,
-  "codigo": "HVG-0004"
+  "atualizadoEm": "2026-12-15T15:38:39.887Z"
  },
  {
   "categoria": "guitarras",
