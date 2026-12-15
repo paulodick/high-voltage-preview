@@ -208,14 +208,15 @@ var FCATS=[['','Todas'],['guitarras','Guitarras'],['baixos','Baixos'],['amplific
 estado.fcat='';estado.q='';
 function norm(t){return String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
 function ehBaixo(p){return p.categoria==='guitarras'&&(p.baixo===true||/^HVB-/i.test(p.codigo||''))}
-function passa(p,c){if(c==='')return true;if(c==='vendidas')return p.status==='vendido';if(c==='baixos')return ehBaixo(p);if(c==='guitarras')return p.categoria==='guitarras'&&!ehBaixo(p);return p.categoria===c}
+function passa(p,c){if(p.status==='removido')return false;if(c==='vendidas')return p.status==='vendido';if(p.status==='vendido')return false;if(c==='')return true;if(c==='baixos')return ehBaixo(p);if(c==='guitarras')return p.categoria==='guitarras'&&!ehBaixo(p);return p.categoria===c}
 function desenharFiltros(){$('fcats').innerHTML='';FCATS.forEach(function(c){var n=estado.produtos.filter(function(p){return passa(p,c[0])}).length;if(c[0]&&!n&&estado.fcat!==c[0])return;
   var b=document.createElement('button');b.type='button';b.textContent=c[1]+' ('+n+')';b.setAttribute('aria-pressed',estado.fcat===c[0]?'true':'false');b.onclick=function(){estado.fcat=c[0];desenharLista()};$('fcats').appendChild(b)})}
 $('busca').oninput=function(){estado.q=this.value;desenharLista()};
 function desenharLista(){var l=$('lista');l.innerHTML='';$('vazio').hidden=estado.produtos.length>0;desenharFiltros();
   var termos=norm(estado.q).split(/\s+/).filter(Boolean);
   var vis=estado.produtos.slice().reverse().filter(function(p){if(!passa(p,estado.fcat))return false;var alvo=norm((p.codigo||'')+' '+p.nomeCompleto+' '+(p.marca||'')+' '+(p.modelo||''));return termos.every(function(t){return alvo.indexOf(t)>=0})});
-  $('contagem').textContent=estado.produtos.length?(vis.length===estado.produtos.length?vis.length+' peças':vis.length+' de '+estado.produtos.length+' peças')+(vis.length?'':' — nada encontrado com esse filtro'):'';
+  var total=estado.produtos.filter(function(p){return passa(p,estado.fcat)}).length,nv=estado.produtos.filter(function(p){return p.status==='vendido'}).length;
+  $('contagem').textContent=total?(vis.length===total?vis.length+' peças':vis.length+' de '+total+' peças')+(vis.length?'':' — nada encontrado com esse filtro')+(estado.fcat!=='vendidas'&&nv?' · '+nv+' vendida(s) ocultas (veja em "Vendidas")':''):(estado.fcat==='vendidas'?'Nenhuma peça vendida.':'');
   vis.forEach(function(p){
     var d=document.createElement('div');d.className='item';
     d.innerHTML='<img alt="" src="../img/mini/'+esc(p.fotos[0].m)+'"><div><b>'+esc(p.nomeCompleto)+'</b>'+(p.codigo?' <span class="tag">'+esc(p.codigo)+'</span>':'')+(p.status==='vendido'?'<span class="tag v">Vendida (oculta no site)</span>':'')+'<br><small>'+(p.preco>0?reais(p.preco):'sob consulta')+' · '+esc(p.categoria)+'</small></div><div class="acoes"></div>';
@@ -226,7 +227,7 @@ function desenharLista(){var l=$('lista');l.innerHTML='';$('vazio').hidden=estad
     if(p.status==='vendido')b('Voltar ao site',function(){status(p,'ativo')});else b('Marcar vendida',function(){if(confirm('Marcar como vendida? Ela sai do site.'))status(p,'vendido')});
     b('Excluir',function(){if(confirm('Excluir de vez "'+p.nomeCompleto+'"? Isso apaga também as fotos e não dá para desfazer pelo painel.'))status(p,'removido')});
     l.appendChild(d)})}
-function status(p,s){msg('msgLista','ok','Enviando…');api('POST','/api/produtos/'+encodeURIComponent(p.slug)+'/status',{status:s}).then(function(){msg('msgLista','ok','Feito. O site se atualiza sozinho em cerca de 1 a 2 minutos.');return api('GET','/api/produtos')}).then(function(l){estado.produtos=l;desenharLista()}).catch(function(er){msg('msgLista','er',er.message)})}
+function status(p,s){msg('msgLista','ok','Enviando…');api('POST','/api/produtos/'+encodeURIComponent(p.slug)+'/status',{status:s}).then(function(){msg('msgLista','ok','Feito. O site se atualiza sozinho em cerca de 1 a 2 minutos.');return api('GET','/api/produtos')}).then(function(l){estado.produtos=l;desenharLista()}).catch(function(er){msg('msgLista','er','Não consegui concluir: '+er.message)})}
 $('novo').onclick=function(){abrirForm(null)};
 function sugerirMarcas(){var m={};estado.produtos.forEach(function(p){m[p.marca]=1});['Fender','Gibson','Ibanez','PRS','Squier','Epiphany','Gretsch','Rickenbacker','Music Man','Marshall','Vox','Orange','Boss','Strymon','Electro-Harmonix','Dunlop','D\'Addario','Suhr','Mesa Boogie'].forEach(function(x){m[x]=1});$('marcas').innerHTML=Object.keys(m).sort().map(function(x){return '<option value="'+esc(x)+'">'}).join('')}
 
