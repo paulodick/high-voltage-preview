@@ -9572,11 +9572,12 @@
   "marca": "Jackson",
   "modelo": "Ultra Plus",
   "sub": "Azul Metálico HSH Floyd",
-  "ano": "",
-  "origem": "",
-  "preco": 0,
+  "ano": "1999",
+  "origem": "Japão",
+  "preco": 15990,
   "linhas": [
-   "Ultra Plus"
+   "Ultra Plus",
+   "Made in Japan"
   ],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9617,47 +9618,38 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Jackson Ultra Plus Azul Metálico HSH Floyd",
+  "nomeCompleto": "Jackson Ultra Plus Azul Metálico HSH Floyd 1999",
+  "codigo": "HVG-0049",
   "slug": "jackson-ultra-plus-azul-metalico-hsh-floyd",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_1_b197f5d46cf5.jpg",
     "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_1_b197f5d46cf5.jpg"
    },
    {
-    "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_2_b8e6f8a46f53.jpg",
-    "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_2_b8e6f8a46f53.jpg"
-   },
-   {
     "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_3_4185a29ca1e5.jpg",
     "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_3_4185a29ca1e5.jpg"
-   },
-   {
-    "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_4_233832db5a06.jpg",
-    "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_4_233832db5a06.jpg"
    },
    {
     "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_5_e5ec273288f6.jpg",
     "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_5_e5ec273288f6.jpg"
    },
    {
-    "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_6_7f75e2ac762e.jpg",
-    "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_6_7f75e2ac762e.jpg"
+    "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_8_9eb10e45fa93.jpg",
+    "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_8_9eb10e45fa93.jpg"
+   },
+   {
+    "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_4_233832db5a06.jpg",
+    "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_4_233832db5a06.jpg"
    },
    {
     "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_7_eb0cd82d7c84.jpg",
     "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_7_eb0cd82d7c84.jpg"
-   },
-   {
-    "p": "jackson_ultra_plus_azul_metalico_hsh_floyd_8_9eb10e45fa93.jpg",
-    "m": "jackson_ultra_plus_azul_metalico_hsh_floyd_8_9eb10e45fa93.jpg"
    }
   ],
   "criadoEm": "2026-12-11T21:57:49.304Z",
-  "atualizadoEm": "2026-12-11T21:57:49.304Z",
-  "codigo": "HVG-0049"
+  "atualizadoEm": "2026-12-15T16:47:07.384Z"
  },
  {
   "categoria": "guitarras",
