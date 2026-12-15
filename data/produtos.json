@@ -7375,7 +7375,7 @@
   "sub": "Wildwood Spec",
   "ano": "",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 120000,
   "linhas": [
    "Custom Shop",
    "Wildwood Spec",
@@ -7429,9 +7429,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Gibson Les Paul 57 Reissue Goldtop Wildwood Spec",
+  "codigo": "HVG-0034",
   "slug": "gibson-les-paul-57-reissue-goldtop-wildwood-spec",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_1_3c243b85edf9.jpg",
@@ -7459,8 +7459,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0034"
+  "atualizadoEm": "2026-12-15T22:07:46.490Z"
  },
  {
   "categoria": "guitarras",
