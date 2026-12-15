@@ -9860,9 +9860,11 @@
   "sub": "Cinza Metálico 7 Cordas HSH",
   "ano": "",
   "origem": "França",
-  "preco": 0,
+  "preco": 320000,
   "linhas": [
-   "Made in France"
+   "Made in France",
+   "Boutique",
+   "Seminova"
   ],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9946,6 +9948,6 @@
    }
   ],
   "criadoEm": "2026-12-11T21:57:52.304Z",
-  "atualizadoEm": "2026-12-15T15:14:52.167Z"
+  "atualizadoEm": "2026-12-15T16:07:34.412Z"
  }
 ]
