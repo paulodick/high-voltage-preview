@@ -24,6 +24,8 @@ select, input[type="search"] { font: 500 var(--t-15)/1 var(--f-texto); color: va
 .btn-texto { background: none; border: 0; padding: 0; font: 600 var(--t-13)/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--verm); cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
 .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: var(--e3); list-style: none; margin: 0; padding: 0; }
 .grade li[hidden] { display: none; }
+.grade > li { display: flex; min-width: 0; }
+.grade > li > .card { flex: 1; min-width: 0; }
 .catalogo__vazio { padding: var(--e6) 0; text-align: center; color: var(--suave); }
 .catalogo__vazio p { font: 800 var(--t-36)/1 var(--f-display); text-transform: uppercase; color: var(--osso); margin: 0 0 var(--e2); }
 .abre-filtros { display: none; }

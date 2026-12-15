@@ -18,7 +18,7 @@ function validarProduto(b) {
     linhas: (Array.isArray(b.linhas) ? b.linhas : []).map((x) => txt(x, 40)).filter(Boolean).slice(0, 6),
     acabamento: txt(b.acabamento, 120), acabamentoRotulo: txt(b.acabamentoRotulo, 30),
     prazoDias: Math.max(0, Math.min(30, Number(b.prazoDias) || 0)),
-    lojaUrl: txt(b.lojaUrl, 500), historia: txt(b.historia, 6000),
+    lojaUrl: txt(b.lojaUrl, 500), historia: txt(b.historia, 6000), ...(b.baixo === true && b.categoria === 'guitarras' ? { baixo: true } : {}),
     geral: (Array.isArray(b.geral) ? b.geral : []).map((i) => ({ k: txt(i.k, 60), v: txt(i.v, 200) })).filter((i) => i.k && i.v).slice(0, 12),
     specs: (Array.isArray(b.specs) ? b.specs : []).map((g) => ({ grupo: txt(g.grupo, 60), itens: (Array.isArray(g.itens) ? g.itens : []).map((i) => ({ k: txt(i.k, 60), v: txt(i.v, 300) })).filter((i) => i.k && i.v).slice(0, 25) })).filter((g) => g.grupo && g.itens.length).slice(0, 8),
   };
@@ -26,6 +26,7 @@ function validarProduto(b) {
   if (!CATEGORIAS.includes(p.categoria)) erros.push('Escolha a categoria.');
   if (!p.marca) erros.push('Informe a marca.');
   if (!p.modelo) erros.push('Informe o modelo.');
+  if (p.categoria === 'guitarras' && p.historia.length < 40) erros.push('Preencha a história da guitarra (campo obrigatório, mínimo de 40 letras).');
   if (!(p.preco >= 0) || p.preco > 5000000) erros.push('Informe um preço válido ou deixe em branco (sob consulta).');
   if (p.ano && !/^\d{4}$/.test(p.ano)) erros.push('O ano deve ter 4 dígitos.');
   if (p.lojaUrl && !/^https:\/\/[^\s]+$/.test(p.lojaUrl)) erros.push('O link da loja virtual deve começar com https://');
@@ -34,6 +35,17 @@ function validarProduto(b) {
   p.nomeCompleto = [p.marca, p.modelo, p.sub, p.ano].filter(Boolean).join(' ').replace(/\s+/g, ' ');
   return { p, erros };
 }
+
+// código de estoque por tipo: HVG (guitarra), HVB (baixo), HVA (amplificador), HVP (pedal), HVX (acessório); vai no QR da etiqueta e nunca muda depois de dado
+export function proximoCodigo(lista, prefixo) {
+  const n = lista.map((x) => String(x.codigo || '').match(new RegExp(`^${prefixo}-(\\d+)$`))).filter(Boolean).map((m) => Number(m[1]));
+  const usados = new Set(n);
+  let livre = 1;
+  while (usados.has(livre)) livre++; // menor número livre: um código liberado de peça removida é o próximo a ser usado
+  return `${prefixo}-${String(livre).padStart(4, '0')}`;
+}
+const PREFIXOS = { guitarras: 'HVG', amplificadores: 'HVA', pedais: 'HVP', acessorios: 'HVX' };
+const prefixoDe = (p) => (p.baixo && p.categoria === 'guitarras' ? 'HVB' : PREFIXOS[p.categoria] || 'HVX');
 
 function dataUrlParaBuffer(s) {
   const m = String(s || '').match(/^data:image\/jpeg;base64,([A-Za-z0-9+/=]+)$/);
@@ -112,7 +124,9 @@ export function criarApp(cfg) {
           mantidas = [...mantidas, { p: nome, m: nome }];
         }
         if (!mantidas.length) { const e = new Error('Envie pelo menos uma foto.'); e.status = 400; throw e; }
-        const registro = { ...p, slug, status: antigo?.status || 'ativo', fotos: mantidas, criadoEm: antigo?.criadoEm || new Date().toISOString(), atualizadoEm: new Date().toISOString() };
+        const status = antigo?.status || 'ativo';
+        const codigo = antigo?.codigo || proximoCodigo(lista, prefixoDe(p));
+        const registro = { ...p, ...(codigo ? { codigo } : {}), slug, status, fotos: mantidas, criadoEm: antigo?.criadoEm || new Date().toISOString(), atualizadoEm: new Date().toISOString() };
         const nova = antigo ? lista.map((x) => (x.slug === slug ? registro : x)) : [...lista, registro];
         arquivos.push({ caminho: ARQ_PRODUTOS, conteudo: gravaLista(nova) });
         return arquivos;
@@ -135,7 +149,7 @@ export function criarApp(cfg) {
         if (status === 'removido') {
           nova = lista.filter((x) => x !== p);
           for (const f of p.fotos) arquivos.push({ caminho: `img/prod/${f.p}`, conteudo: null }, { caminho: `img/mini/${f.m}`, conteudo: null });
-        } else nova = lista.map((x) => (x === p ? { ...x, status, atualizadoEm: new Date().toISOString() } : x));
+        } else nova = lista.map((x) => (x === p ? { ...x, status, ...(!x.codigo ? { codigo: proximoCodigo(lista, prefixoDe(x)) } : {}), atualizadoEm: new Date().toISOString() } : x));
         arquivos.push({ caminho: ARQ_PRODUTOS, conteudo: gravaLista(nova) });
         return arquivos;
       });
@@ -168,6 +182,51 @@ export function criarApp(cfg) {
       r.json({ ok: true, commit: sha });
     } catch (e) { r.status(e.status && e.status < 500 && e.status !== 422 ? e.status : 502).json({ erro: e.message }); }
   });
+  // envio do orçamento por e-mail (Brevo). A chave fica só no servidor, nunca no navegador.
+  const EMAIL_OK = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]{2,}$/;
+  const emailConfigurado = () => Boolean(cfg.brevoKey && cfg.remetenteEmail);
+  const htmlDoTexto = (t) => `<div style="font:15px/1.5 Arial,Helvetica,sans-serif;color:#222;white-space:normal">${String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\*([^*\n]+)\*/g, '<b>$1</b>').replace(/\n/g, '<br>')}</div>`;
+  app.get('/api/email/status', auth, (_q, r) => r.json({ configurado: emailConfigurado(), remetente: emailConfigurado() ? cfg.remetenteEmail : '' }));
+  app.post('/api/orcamentos/email', auth, async (q, r) => {
+    try {
+      if (!emailConfigurado()) return r.status(503).json({ erro: 'O envio de e-mail ainda não está configurado no servidor (faltam BREVO_API_KEY e BREVO_REMETENTE_EMAIL).' });
+      const b = q.body || {};
+      const assunto = txt(b.assunto, 200);
+      const envios = (Array.isArray(b.envios) ? b.envios : []).slice(0, 11).map((e) => ({ nome: txt(e.nome, 120), email: txt(e.email, 200).toLowerCase(), texto: txt(e.texto, 20000) }));
+      if (!assunto) return r.status(400).json({ erro: 'Informe o assunto.' });
+      if (!envios.length) return r.status(400).json({ erro: 'Informe pelo menos um destinatário.' });
+      if (envios.length > 10) return r.status(400).json({ erro: 'No máximo 10 destinatários por envio.' });
+      const ruim = envios.find((e) => !EMAIL_OK.test(e.email));
+      if (ruim) return r.status(400).json({ erro: `E-mail inválido: ${ruim.email || '(vazio)'}.` });
+      if (envios.some((e) => !e.texto)) return r.status(400).json({ erro: 'A mensagem está vazia.' });
+      let anexo = null;
+      if (b.pdf && b.pdf.base64) {
+        const bin = Buffer.from(String(b.pdf.base64), 'base64');
+        if (bin.length < 100 || bin.slice(0, 4).toString() !== '%PDF') return r.status(400).json({ erro: 'O PDF do orçamento veio inválido.' });
+        if (bin.length > 4 * 1024 * 1024) return r.status(400).json({ erro: 'O PDF passa de 4 MB, limite do Brevo. Envie sem o PDF ou reduza o orçamento.' });
+        anexo = { content: bin.toString('base64'), name: txt(b.pdf.nome, 120).replace(/[^\w.\- ]+/g, '_') || 'orcamento.pdf' };
+      }
+      const resultados = [];
+      for (const e of envios) {
+        try {
+          const resp = await fetch(`${cfg.brevoApi}/v3/smtp/email`, {
+            method: 'POST',
+            headers: { 'api-key': cfg.brevoKey, 'content-type': 'application/json', accept: 'application/json' },
+            body: JSON.stringify({
+              sender: { name: cfg.remetenteNome, email: cfg.remetenteEmail },
+              replyTo: { name: cfg.remetenteNome, email: cfg.responderPara || cfg.remetenteEmail },
+              to: [e.nome ? { email: e.email, name: e.nome } : { email: e.email }],
+              subject: assunto, htmlContent: htmlDoTexto(e.texto), textContent: e.texto.replace(/\*/g, ''),
+              ...(anexo ? { attachment: [anexo] } : {}),
+            }),
+          });
+          const j = await resp.json().catch(() => ({}));
+          resultados.push(resp.ok ? { email: e.email, ok: true } : { email: e.email, ok: false, erro: j.message || `Brevo respondeu ${resp.status}` });
+        } catch { resultados.push({ email: e.email, ok: false, erro: 'Não consegui falar com o Brevo.' }); }
+      }
+      r.json({ ok: resultados.every((x) => x.ok), resultados });
+    } catch (e) { r.status(500).json({ erro: e.message }); }
+  });
   return app;
 }
 
@@ -179,6 +238,8 @@ export function configDoAmbiente(env = process.env) {
     usuario: env.ADMIN_USUARIO, senha: env.ADMIN_SENHA, segredo: env.JWT_SEGREDO,
     githubToken: env.GITHUB_TOKEN, githubApi: env.GITHUB_API || 'https://api.github.com',
     repo: env.GITHUB_REPO || 'paulodick/high-voltage-preview', branch: env.GITHUB_BRANCH || 'main',
+    brevoKey: env.BREVO_API_KEY || '', brevoApi: (env.BREVO_API || 'https://api.brevo.com').replace(/\/$/, ''),
+    remetenteEmail: env.BREVO_REMETENTE_EMAIL || '', remetenteNome: env.BREVO_REMETENTE_NOME || 'High Voltage Custom Shop', responderPara: env.BREVO_RESPONDER_PARA || '',
     origens: (env.ORIGENS_PERMITIDAS || '').split(',').map((s) => s.trim()).filter(Boolean),
   };
 }
