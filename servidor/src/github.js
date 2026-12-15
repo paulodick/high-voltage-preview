@@ -28,7 +28,14 @@ export function criarGithub({ api, token, repo, branch }) {
       const commitBase = await chamar('GET', `/git/commits/${baseSha}`);
       const arquivos = await montar(); // roda de novo a cada tentativa, com o estado mais recente
       const itens = [];
+      // apagar um caminho que não existe faz o GitHub recusar o commit inteiro: só apaga o que existe
+      let existentes = null;
+      if (arquivos.some((a) => a.conteudo === null)) {
+        const t = await chamar('GET', `/git/trees/${commitBase.tree.sha}?recursive=1`);
+        if (!t.truncated) existentes = new Set(t.tree.map((x) => x.path));
+      }
       for (const a of arquivos) {
+        if (a.conteudo === null && existentes && !existentes.has(a.caminho)) continue;
         if (a.conteudo === null) { itens.push({ path: a.caminho, mode: '100644', type: 'blob', sha: null }); continue; }
         const buf = Buffer.isBuffer(a.conteudo) ? a.conteudo : Buffer.from(a.conteudo, 'utf8');
         const b = await chamar('POST', '/git/blobs', { content: buf.toString('base64'), encoding: 'base64' });

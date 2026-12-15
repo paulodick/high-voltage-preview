@@ -23,10 +23,11 @@ const gh = http.createServer((q, r) => {
       const f = decodeURIComponent(p.slice(10)); const t = trees.get(commits.get(head).tree);
       return t.has(f) ? out(200, { content: t.get(f).toString('base64') }) : out(404, { message: 'Not Found' });
     }
+    if (q.method === 'GET' && (m = p.match(/^\/git\/trees\/(\w+)$/)) && u.searchParams.get('recursive')) return out(200, { truncated: false, tree: [...trees.get(m[1]).keys()].map((path) => ({ path, type: 'blob' })) });
     if (q.method === 'POST' && p === '/git/blobs') { const id = sha('b'); blobs.set(id, Buffer.from(j.content, 'base64')); return out(201, { sha: id }); }
     if (q.method === 'POST' && p === '/git/trees') {
       const nova = new Map(trees.get(j.base_tree));
-      for (const i of j.tree) i.sha === null ? nova.delete(i.path) : nova.set(i.path, blobs.get(i.sha));
+      for (const i of j.tree) { if (i.sha === null) { if (!nova.has(i.path)) return out(422, { message: 'GitRPC::BadObjectState' }); nova.delete(i.path); } else nova.set(i.path, blobs.get(i.sha)); }
       return out(201, { sha: mkTree(nova) });
     }
     if (q.method === 'POST' && p === '/git/commits') { const id = sha('c'); commits.set(id, { tree: j.tree, parents: j.parents, message: j.message }); return out(201, { sha: id }); }
@@ -108,10 +109,12 @@ console.log('✓ edição: preço novo, foto removida do repositório');
 // vendido / reativar / remover
 r = await api('POST', `/api/produtos/${lista[0].slug}/status`, { status: 'vendido' }, token); assert.equal(r.s, 200);
 assert.equal(JSON.parse(arvoreAtual().get('data/produtos.json'))[0].status, 'vendido');
+// peça antiga: as fotos dela já não existem no repositório (o GitHub recusaria apagar) — remover tem que funcionar mesmo assim
+for (const f of lista[1].fotos) { arvoreAtual().delete('img/prod/' + f.p); arvoreAtual().delete('img/mini/' + f.m); }
 r = await api('POST', `/api/produtos/${lista[1].slug}/status`, { status: 'removido' }, token); assert.equal(r.s, 200);
 lista = JSON.parse(arvoreAtual().get('data/produtos.json')); assert.equal(lista.length, 1);
 assert.equal((await api('POST', '/api/produtos/nao-existe/status', { status: 'vendido' }, token)).s, 404);
-console.log('✓ vendido, remover (apaga fotos) e 404');
+console.log('✓ vendido, remover (apaga fotos, mesmo as que já não existem) e 404');
 assert.equal((await api('GET', '/api/produtos', null, token)).j.length, 1);
 // ---- destaques da home ----
 const guit = JSON.parse(arvoreAtual().get('data/produtos.json'))[0];
