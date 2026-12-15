@@ -7375,7 +7375,7 @@
   "sub": "Wildwood Spec",
   "ano": "",
   "origem": "Estados Unidos",
-  "preco": 120000,
+  "preco": 0,
   "linhas": [
    "Custom Shop",
    "Wildwood Spec",
@@ -7459,7 +7459,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-15T22:07:46.490Z"
+  "atualizadoEm": "2026-12-15T22:08:05.099Z"
  },
  {
   "categoria": "guitarras",
