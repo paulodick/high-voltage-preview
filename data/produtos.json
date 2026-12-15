@@ -9389,7 +9389,7 @@
   "sub": "Azul Translúcido Bigsby",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 6000,
   "linhas": [
    "Artcore",
    "Hollow body"
@@ -9438,9 +9438,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Ibanez Artcore Azul Translúcido Bigsby",
+  "codigo": "HVG-0047",
   "slug": "ibanez-artcore-azul-translucido-bigsby",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "ibanez_artcore_azul_translucido_bigsby_1_85647c38677b.jpg",
@@ -9463,17 +9463,12 @@
     "m": "ibanez_artcore_azul_translucido_bigsby_5_4a45b47cdc6c.jpg"
    },
    {
-    "p": "ibanez_artcore_azul_translucido_bigsby_6_29b525082bd4.jpg",
-    "m": "ibanez_artcore_azul_translucido_bigsby_6_29b525082bd4.jpg"
-   },
-   {
     "p": "ibanez_artcore_azul_translucido_bigsby_7_b7207e9150c5.jpg",
     "m": "ibanez_artcore_azul_translucido_bigsby_7_b7207e9150c5.jpg"
    }
   ],
   "criadoEm": "2026-12-11T21:11:59.619Z",
-  "atualizadoEm": "2026-12-11T21:11:59.619Z",
-  "codigo": "HVG-0047"
+  "atualizadoEm": "2026-12-15T16:57:58.507Z"
  },
  {
   "categoria": "guitarras",
