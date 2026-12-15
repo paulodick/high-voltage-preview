@@ -3676,28 +3676,27 @@
   "codigo": "HVG-0006"
  },
  {
-  "slug": "gibson-murphy-lab-wildwood-specs-1957-les-paul-standard-reissue-goldtop-heavy-aged-2022",
-  "status": "ativo",
   "categoria": "guitarras",
   "marca": "Gibson",
   "modelo": "Les Paul '57 Goldtop",
   "sub": "Murphy Lab · Wildwood Spec · Heavy Aged",
-  "nomeCompleto": "Gibson Murphy Lab Wildwood Specs 1957 Les Paul Standard Reissue Goldtop Heavy Aged 2022",
   "ano": "2022",
   "origem": "EUA",
+  "preco": 120000,
   "linhas": [
    "Custom Shop",
    "Murphy Lab",
    "Relic / Aged"
   ],
-  "preco": 180000,
+  "acabamento": "",
+  "acabamentoRotulo": "",
   "prazoDias": 1,
   "lojaUrl": "https://www.highvoltageguitarshop.com/guitarra/gibson/gibson-murphy-lab-wildwood-specs-1957-les-paul-standard-reissue-goldtop-heavy-aged-2022",
+  "historia": "A já conhecida maestria de Tom Murphy somada as especificações de uma das maiores lojas de guitarras do mundo, a Wildwood Guitars.\n\nA Wildwood Spec 1957 Les Paul Reissue Goldtop possui um shape de braço um pouco mais gordinho na região das primeiras casas, começando com a medida de .900 ao invés de .890 da True Historic.\n\nOs captadores Wildwood Spec Custombucker recebem um tratamento um pouco diferente dos tradicionais Custombucker Alnico III, entregando mais articulação, dinâmica e clareza.\n\nPara quem já conhece os níveis dentro da Murphy Lab sabe que conforme o Aged vai ficando mais pesado, as guitarras são mais leves e ressonantes, mas calma, o que faz isso não é o Aged, mas sim madeiras extremamente bem selecionadas para entregar o nível máximo para os colecionadores e fanáticos por Gibson.",
   "geral": [
    {
     "k": "Fabricante",
-    "v": "Gibson Custom Shop, Nashville (Tennessee)",
-    "fab": true
+    "v": "Gibson Custom Shop, Nashville (Tennessee)"
    },
    {
     "k": "Ano",
@@ -3716,7 +3715,6 @@
     "v": "Heavy Aged Nitrocellulose Lacquer"
    }
   ],
-  "geralCompleto": true,
   "specs": [
    {
     "grupo": "Corpo",
@@ -3792,14 +3790,10 @@
     ]
    }
   ],
-  "historia": "A já conhecida maestria de Tom Murphy somada as especificações de uma das maiores lojas de guitarras do mundo, a Wildwood Guitars.\n\nA Wildwood Spec 1957 Les Paul Reissue Goldtop possui um shape de braço um pouco mais gordinho na região das primeiras casas, começando com a medida de .900 ao invés de .890 da True Historic.\n\nOs captadores Wildwood Spec Custombucker recebem um tratamento um pouco diferente dos tradicionais Custombucker Alnico III, entregando mais articulação, dinâmica e clareza.\n\nPara quem já conhece os níveis dentro da Murphy Lab sabe que conforme o Aged vai ficando mais pesado, as guitarras são mais leves e ressonantes, mas calma, o que faz isso não é o Aged, mas sim madeiras extremamente bem selecionadas para entregar o nível máximo para os colecionadores e fanáticos por Gibson.",
-  "nota": "◆ Especificação de fábrica do modelo, não detalhada no anúncio. Confirme com a loja.",
-  "anoVerm": false,
-  "notaAntes": true,
-  "seo": {
-   "meta": "Gibson Murphy Lab Wildwood Specs 1957 Les Paul Standard Reissue Goldtop Heavy Aged 2022. R$ 180.000 ou R$ 158.400 no Pix. Ficha técnica completa, fotos reais e procedência.",
-   "jsonld": "A já conhecida maestria de Tom Murphy somada as especificações de uma das maiores lojas de guitarras do mundo, a Wildwood Guitars."
-  },
+  "nomeCompleto": "Gibson Les Paul '57 Goldtop Murphy Lab · Wildwood Spec · Heavy Aged 2022",
+  "codigo": "HVG-0007",
+  "slug": "gibson-murphy-lab-wildwood-specs-1957-les-paul-standard-reissue-goldtop-heavy-aged-2022",
+  "status": "ativo",
   "fotos": [
    {
     "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_1_20260929161001_10bb49f9c702.jpg",
@@ -3842,34 +3836,8 @@
     "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_10_20260929161211_2e1645650947.jpg"
    }
   ],
-  "card": {
-   "raioX": [
-    [
-     "corpo",
-     "1pc Lightweight Mahogany"
-    ],
-    [
-     "braço",
-     "Mogno"
-    ],
-    [
-     "Escala",
-     "Indian Rosewood 24.75”"
-    ],
-    [
-     "Captadores",
-     "Gibson Custombucker Wildwood Spec"
-    ]
-   ],
-   "tag": "Murphy Lab",
-   "sub": "Murphy Lab · Wildwood Spec · Heavy Aged — 2022 · EUA",
-   "busca": "gibson murphy lab wildwood specs 1957 les paul standard reissue goldtop heavy aged 2022 murphy lab · wildwood spec · heavy aged gibson 2022",
-   "semAno": false,
-   "pos": 4
-  },
   "criadoEm": "099996",
-  "origemMigracao": true,
-  "codigo": "HVG-0007"
+  "atualizadoEm": "2026-12-15T22:08:26.018Z"
  },
  {
   "slug": "stratocaster-60-john-cruz",
