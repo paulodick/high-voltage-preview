@@ -81,7 +81,7 @@ h2.titulo { font: 800 clamp(2.6rem, 6.4vw, var(--t-96))/.9 var(--f-display); tex
   transition: background .3s;
 }
 .topo.solido { background: rgba(13, 13, 11, .94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--linha); }
-.topo__logo { display: block; width: 92px; flex: none; }
+.topo__logo { display: block; width: 112px; flex: none; }
 .topo__logo img { width: 100%; height: auto; }
 .topo__nav { display: flex; gap: var(--e3); margin-right: auto; }
 .topo__nav a { font: 600 var(--t-13)/1 var(--f-texto); letter-spacing: .1em; text-transform: uppercase; text-decoration: none; color: #CFC9BB; padding: 8px 0; border-bottom: 2px solid transparent; }

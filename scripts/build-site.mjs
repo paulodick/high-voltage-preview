@@ -246,7 +246,7 @@ ${partes.cabecaFixa}
 <body class="tem-barra">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo">
-  <a class="topo__logo" href="../index.html" aria-label="High Voltage Custom Shop — início"><img src="../img/logo.png" alt="High Voltage Custom Shop" width="320" height="180"></a>
+  <a class="topo__logo" href="../index.html" aria-label="High Voltage Custom Shop — início"><img src="../img/logo-hv.svg" alt="High Voltage Custom Shop" width="760" height="400"></a>
   <nav class="topo__nav" id="menu" aria-label="Principal">
     ${nav}
     <a href="../catalogo.html">Acervo completo</a>
