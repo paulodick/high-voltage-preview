@@ -9090,7 +9090,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 4500,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9104,9 +9104,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Boss CE-2 Chorus",
+  "codigo": "HVP-0074",
   "slug": "boss-ce-2-chorus",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "boss_ce_2_chorus_1_8cdde2e9814f.jpg",
@@ -9114,8 +9114,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:34.899Z",
-  "atualizadoEm": "2026-12-11T16:33:34.899Z",
-  "codigo": "HVP-0074"
+  "atualizadoEm": "2026-12-15T22:09:28.301Z"
  },
  {
   "categoria": "pedais",
