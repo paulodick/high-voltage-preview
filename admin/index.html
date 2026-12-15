@@ -48,6 +48,7 @@ a.btn{color:var(--tx)}
 .chips button{border:1px solid var(--fio);background:var(--card2);border-radius:99px;padding:6px 12px;cursor:pointer;min-height:34px}
 .chips button[aria-pressed=true]{border-color:var(--verm2);background:#2b1517}
 .lista{display:grid;gap:10px}
+.filtros{margin-bottom:12px}.filtros input{width:100%}.filtros .dica{display:block;margin-top:8px}
 .item{display:grid;grid-template-columns:80px 1fr auto;gap:12px;align-items:center;border:1px solid var(--fio);border-radius:10px;padding:8px;background:var(--card2)}
 .item img{width:80px;height:64px;object-fit:cover;border-radius:6px;background:#000}
 .item small{color:var(--mut)}.tag{font-size:.72rem;border-radius:99px;padding:2px 8px;border:1px solid var(--fio);margin-left:6px}
@@ -76,6 +77,11 @@ a.btn{color:var(--tx)}
 <section id="telaLista" hidden>
   <div style="display:flex;gap:10px;align-items:center;margin-bottom:12px"><h2 style="flex:1">Peças cadastradas pelo painel</h2><button class="btn" id="novo">+ Nova peça</button></div>
   <div id="msgLista"></div>
+  <div class="filtros">
+    <input type="search" id="busca" placeholder="Buscar por código (ex.: HVG-0012) ou nome" autocomplete="off" aria-label="Buscar peça">
+    <div class="chips" id="fcats"></div>
+    <small class="dica" id="contagem"></small>
+  </div>
   <div class="lista" id="lista"></div>
   <p class="dica" id="vazio" hidden>Nenhuma peça cadastrada por aqui ainda. As 32 peças originais do site continuam como estão.</p>
 </section>
@@ -198,8 +204,19 @@ $('formLogin').onsubmit=function(e){e.preventDefault();msg('msgLogin','','');
 /* ---- lista ---- */
 function abrirLista(){tela('telaLista');msg('msgLista','','');
   api('GET','/api/produtos').then(function(l){estado.produtos=l;desenharLista();sugerirMarcas()}).catch(function(er){msg('msgLista','er',er.message)})}
-function desenharLista(){var l=$('lista');l.innerHTML='';$('vazio').hidden=estado.produtos.length>0;
-  estado.produtos.slice().reverse().forEach(function(p){
+var FCATS=[['','Todas'],['guitarras','Guitarras'],['baixos','Baixos'],['amplificadores','Amplificadores'],['pedais','Pedais'],['acessorios','Acessórios'],['vendidas','Vendidas']];
+estado.fcat='';estado.q='';
+function norm(t){return String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function ehBaixo(p){return p.categoria==='guitarras'&&(p.baixo===true||/^HVB-/i.test(p.codigo||''))}
+function passa(p,c){if(c==='')return true;if(c==='vendidas')return p.status==='vendido';if(c==='baixos')return ehBaixo(p);if(c==='guitarras')return p.categoria==='guitarras'&&!ehBaixo(p);return p.categoria===c}
+function desenharFiltros(){$('fcats').innerHTML='';FCATS.forEach(function(c){var n=estado.produtos.filter(function(p){return passa(p,c[0])}).length;if(c[0]&&!n&&estado.fcat!==c[0])return;
+  var b=document.createElement('button');b.type='button';b.textContent=c[1]+' ('+n+')';b.setAttribute('aria-pressed',estado.fcat===c[0]?'true':'false');b.onclick=function(){estado.fcat=c[0];desenharLista()};$('fcats').appendChild(b)})}
+$('busca').oninput=function(){estado.q=this.value;desenharLista()};
+function desenharLista(){var l=$('lista');l.innerHTML='';$('vazio').hidden=estado.produtos.length>0;desenharFiltros();
+  var termos=norm(estado.q).split(/\s+/).filter(Boolean);
+  var vis=estado.produtos.slice().reverse().filter(function(p){if(!passa(p,estado.fcat))return false;var alvo=norm((p.codigo||'')+' '+p.nomeCompleto+' '+(p.marca||'')+' '+(p.modelo||''));return termos.every(function(t){return alvo.indexOf(t)>=0})});
+  $('contagem').textContent=estado.produtos.length?(vis.length===estado.produtos.length?vis.length+' peças':vis.length+' de '+estado.produtos.length+' peças')+(vis.length?'':' — nada encontrado com esse filtro'):'';
+  vis.forEach(function(p){
     var d=document.createElement('div');d.className='item';
     d.innerHTML='<img alt="" src="../img/mini/'+esc(p.fotos[0].m)+'"><div><b>'+esc(p.nomeCompleto)+'</b>'+(p.codigo?' <span class="tag">'+esc(p.codigo)+'</span>':'')+(p.status==='vendido'?'<span class="tag v">Vendida (oculta no site)</span>':'')+'<br><small>'+(p.preco>0?reais(p.preco):'sob consulta')+' · '+esc(p.categoria)+'</small></div><div class="acoes"></div>';
     var ac=d.querySelector('.acoes');
