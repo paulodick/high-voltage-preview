@@ -31,16 +31,17 @@
 }
 
 /* ===== Cena 2 — A peça da vez ===== */
-.peca { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--e5); align-items: center; padding: var(--e7) var(--borda) var(--e6) 0; }
-.peca__foto { position: relative; }
-.peca__foto img { width: 100%; aspect-ratio: 4 / 5; max-height: 88vh; object-fit: cover; object-position: 50% 30%; }
+.peca { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--e5); align-items: stretch; padding: var(--e7) var(--borda) var(--e6) 0; }
+.peca__foto { position: relative; margin: 0; min-height: 70vh; }
+.peca__texto { align-self: center; }
+.peca__foto img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
 .peca__foto figcaption { position: absolute; left: var(--borda); bottom: var(--e3); }
 .peca h2 { font: 900 clamp(2.8rem, 5.6vw, 5.6rem)/.86 var(--f-display); text-transform: uppercase; margin: var(--e2) 0 var(--e2); }
 .peca__sub { font: 500 var(--t-15)/1.4 var(--f-mono); color: var(--suave); letter-spacing: .02em; margin-bottom: var(--e4); }
 .peca__acoes { display: flex; flex-wrap: wrap; gap: var(--e2); }
 .peca__minis { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e1); margin-top: var(--e4); }
 .peca__minis img { aspect-ratio: 1; object-fit: cover; width: 100%; }
-@media (max-width: 900px) { .peca { grid-template-columns: 1fr; padding: var(--e6) 0; gap: var(--e4); } .peca__texto { padding: 0 var(--borda); } }
+@media (max-width: 900px) { .peca { grid-template-columns: 1fr; padding: var(--e6) 0; gap: var(--e4); } .peca__foto { min-height: 0; } .peca__foto img { position: static; height: auto; aspect-ratio: 4 / 5; max-height: 88vh; } .peca__texto { padding: 0 var(--borda); } }
 
 /* ===== Cena 3 — Na parede agora (trilho) ===== */
 .parede .fx-palco { flex-direction: column; align-items: stretch; justify-content: center; gap: var(--e4); padding: var(--topo) 0 var(--e4); }
