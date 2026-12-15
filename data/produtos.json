@@ -8964,7 +8964,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 1500,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -8978,9 +8978,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Positive Grid BIAS Distortion",
+  "codigo": "HVP-0070",
   "slug": "positive-grid-bias-distortion",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "positive_grid_bias_distortion_1_a97860f707e4.jpg",
@@ -8988,8 +8988,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:30.899Z",
-  "atualizadoEm": "2026-12-11T16:33:30.899Z",
-  "codigo": "HVP-0070"
+  "atualizadoEm": "2026-12-15T22:17:55.422Z"
  },
  {
   "categoria": "pedais",
