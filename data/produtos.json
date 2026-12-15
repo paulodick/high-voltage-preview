@@ -9785,17 +9785,13 @@
   ],
   "specs": [],
   "nomeCompleto": "Gretsch Chet Atkins Country Gentleman Marrom Bigsby",
+  "codigo": "HVG-0050",
   "slug": "gretsch-chet-atkins-country-gentleman-marrom-bigsby",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
-    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_1_63c5bf515e83.jpg",
-    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_1_63c5bf515e83.jpg"
-   },
-   {
-    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_2_c81a866449ef.jpg",
-    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_2_c81a866449ef.jpg"
+    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_5_9b610a6e3677.jpg",
+    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_5_9b610a6e3677.jpg"
    },
    {
     "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_3_3bb65bfa2f68.jpg",
@@ -9806,25 +9802,20 @@
     "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_4_27becd6dab78.jpg"
    },
    {
-    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_5_9b610a6e3677.jpg",
-    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_5_9b610a6e3677.jpg"
-   },
-   {
-    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_6_9bb8dfa8e233.jpg",
-    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_6_9bb8dfa8e233.jpg"
-   },
-   {
     "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_7_36a55b3002d4.jpg",
     "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_7_36a55b3002d4.jpg"
    },
    {
-    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_8_7679e0bee61d.jpg",
-    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_8_7679e0bee61d.jpg"
+    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_1_63c5bf515e83.jpg",
+    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_1_63c5bf515e83.jpg"
+   },
+   {
+    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_2_c81a866449ef.jpg",
+    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_2_c81a866449ef.jpg"
    }
   ],
   "criadoEm": "2026-12-11T21:57:50.304Z",
-  "atualizadoEm": "2026-12-11T21:57:50.304Z",
-  "codigo": "HVG-0050"
+  "atualizadoEm": "2026-12-15T15:15:29.271Z"
  },
  {
   "categoria": "guitarras",
