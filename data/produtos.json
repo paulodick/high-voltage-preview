@@ -6939,14 +6939,10 @@
   ],
   "specs": [],
   "nomeCompleto": "Fender Telecaster Branca Seymour Duncan",
+  "codigo": "HVG-0028",
   "slug": "fender-telecaster-branca-seymour-duncan",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
-   {
-    "p": "fender_telecaster_branca_seymour_duncan_1_65351c69e138.jpg",
-    "m": "fender_telecaster_branca_seymour_duncan_1_65351c69e138.jpg"
-   },
    {
     "p": "fender_telecaster_branca_seymour_duncan_2_cd2cf9d63cbc.jpg",
     "m": "fender_telecaster_branca_seymour_duncan_2_cd2cf9d63cbc.jpg"
@@ -6954,6 +6950,10 @@
    {
     "p": "fender_telecaster_branca_seymour_duncan_3_1af966c68c34.jpg",
     "m": "fender_telecaster_branca_seymour_duncan_3_1af966c68c34.jpg"
+   },
+   {
+    "p": "fender_telecaster_branca_seymour_duncan_1_65351c69e138.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_1_65351c69e138.jpg"
    },
    {
     "p": "fender_telecaster_branca_seymour_duncan_4_2f70b6339996.jpg",
@@ -6981,8 +6981,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:32:32.406Z",
-  "atualizadoEm": "2026-12-11T15:32:32.406Z",
-  "codigo": "HVG-0028"
+  "atualizadoEm": "2026-12-15T15:37:42.228Z"
  },
  {
   "categoria": "guitarras",
