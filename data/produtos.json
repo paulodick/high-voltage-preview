@@ -9876,14 +9876,10 @@
   ],
   "specs": [],
   "nomeCompleto": "Gibson Firebird 50th Anniversary Dourada",
+  "codigo": "HVG-0051",
   "slug": "gibson-firebird-50th-anniversary-dourada",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
-   {
-    "p": "gibson_firebird_50th_anniversary_dourada_1_5adf002daed1.jpg",
-    "m": "gibson_firebird_50th_anniversary_dourada_1_5adf002daed1.jpg"
-   },
    {
     "p": "gibson_firebird_50th_anniversary_dourada_2_9a91a9e4f6a1.jpg",
     "m": "gibson_firebird_50th_anniversary_dourada_2_9a91a9e4f6a1.jpg"
@@ -9893,12 +9889,16 @@
     "m": "gibson_firebird_50th_anniversary_dourada_3_7d8b576fb000.jpg"
    },
    {
-    "p": "gibson_firebird_50th_anniversary_dourada_4_ae0db9fe6a0e.jpg",
-    "m": "gibson_firebird_50th_anniversary_dourada_4_ae0db9fe6a0e.jpg"
+    "p": "gibson_firebird_50th_anniversary_dourada_1_5adf002daed1.jpg",
+    "m": "gibson_firebird_50th_anniversary_dourada_1_5adf002daed1.jpg"
    },
    {
     "p": "gibson_firebird_50th_anniversary_dourada_5_4d65f27253df.jpg",
     "m": "gibson_firebird_50th_anniversary_dourada_5_4d65f27253df.jpg"
+   },
+   {
+    "p": "gibson_firebird_50th_anniversary_dourada_4_ae0db9fe6a0e.jpg",
+    "m": "gibson_firebird_50th_anniversary_dourada_4_ae0db9fe6a0e.jpg"
    },
    {
     "p": "gibson_firebird_50th_anniversary_dourada_6_e025c6390689.jpg",
@@ -9913,17 +9913,12 @@
     "m": "gibson_firebird_50th_anniversary_dourada_8_517fa52f85b6.jpg"
    },
    {
-    "p": "gibson_firebird_50th_anniversary_dourada_9_3a798a25a73d.jpg",
-    "m": "gibson_firebird_50th_anniversary_dourada_9_3a798a25a73d.jpg"
-   },
-   {
     "p": "gibson_firebird_50th_anniversary_dourada_10_59d8bbaaa30d.jpg",
     "m": "gibson_firebird_50th_anniversary_dourada_10_59d8bbaaa30d.jpg"
    }
   ],
   "criadoEm": "2026-12-11T21:57:51.304Z",
-  "atualizadoEm": "2026-12-11T21:57:51.304Z",
-  "codigo": "HVG-0051"
+  "atualizadoEm": "2026-12-15T15:18:57.409Z"
  },
  {
   "categoria": "guitarras",
