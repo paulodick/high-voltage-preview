@@ -9666,7 +9666,7 @@
   "sub": "Marrom Bigsby",
   "ano": "",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 72000,
   "linhas": [
    "Made in U.S.A."
   ],
@@ -9731,20 +9731,20 @@
     "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_5_9b610a6e3677.jpg"
    },
    {
-    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_3_3bb65bfa2f68.jpg",
-    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_3_3bb65bfa2f68.jpg"
-   },
-   {
-    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_4_27becd6dab78.jpg",
-    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_4_27becd6dab78.jpg"
-   },
-   {
     "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_7_36a55b3002d4.jpg",
     "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_7_36a55b3002d4.jpg"
    },
    {
+    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_3_3bb65bfa2f68.jpg",
+    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_3_3bb65bfa2f68.jpg"
+   },
+   {
     "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_1_63c5bf515e83.jpg",
     "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_1_63c5bf515e83.jpg"
+   },
+   {
+    "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_4_27becd6dab78.jpg",
+    "m": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_4_27becd6dab78.jpg"
    },
    {
     "p": "gretsch_chet_atkins_country_gentleman_marrom_bigsby_2_c81a866449ef.jpg",
@@ -9752,7 +9752,7 @@
    }
   ],
   "criadoEm": "2026-12-11T21:57:50.304Z",
-  "atualizadoEm": "2026-12-15T15:15:29.271Z"
+  "atualizadoEm": "2026-12-15T16:42:25.245Z"
  },
  {
   "categoria": "guitarras",
