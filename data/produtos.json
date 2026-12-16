@@ -7595,11 +7595,11 @@
  {
   "categoria": "guitarras",
   "marca": "Gibson",
-  "modelo": "Les Paul 59 Reissue",
-  "sub": "Sunburst Flame Maple",
+  "modelo": "Custom Shop Les Paul 59 Reissue",
+  "sub": "Iced Tea Burst",
   "ano": "",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 65000,
   "linhas": [
    "Custom Shop",
    "Reissue"
@@ -7647,10 +7647,10 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Gibson Les Paul 59 Reissue Sunburst Flame Maple",
+  "nomeCompleto": "Gibson Custom Shop Les Paul 59 Reissue Iced Tea Burst",
+  "codigo": "HVG-0037",
   "slug": "gibson-les-paul-59-reissue-sunburst-flame-maple",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_1_93058e9eca5d.jpg",
@@ -7678,8 +7678,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0037"
+  "atualizadoEm": "2026-12-16T16:44:08.467Z"
  },
  {
   "categoria": "pedais",
