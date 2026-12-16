@@ -7432,11 +7432,11 @@
  {
   "categoria": "guitarras",
   "marca": "Fender",
-  "modelo": "Custom Shop Stratocaster John Cruz Relic",
-  "sub": "Shell Pink",
+  "modelo": "Custom Shop Masterbuilt John Cruz Relic Dealer Select Widewood 10",
+  "sub": "Shell Pink Over Sunburst",
   "ano": "",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 130000,
   "linhas": [
    "Custom Shop",
    "Masterbuilt John Cruz",
@@ -7485,10 +7485,10 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Fender Custom Shop Stratocaster John Cruz Relic Shell Pink",
+  "nomeCompleto": "Fender Custom Shop Masterbuilt John Cruz Relic Dealer Select Widewood 10 Shell Pink Over Sunburst",
+  "codigo": "HVG-0035",
   "slug": "fender-custom-shop-stratocaster-john-cruz-relic-shell-pink",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_1_ba7820e16a15.jpg",
@@ -7516,8 +7516,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0035"
+  "atualizadoEm": "2026-12-16T17:03:42.976Z"
  },
  {
   "categoria": "guitarras",
