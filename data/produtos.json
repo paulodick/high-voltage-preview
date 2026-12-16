@@ -7258,7 +7258,7 @@
   "sub": "Quilt Maple",
   "ano": "2008",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 42500,
   "linhas": [
    "Singlecut",
    "Edição 1957/2008"
@@ -7303,9 +7303,9 @@
   ],
   "specs": [],
   "nomeCompleto": "PRS Singlecut 1957/2008 Quilt Maple 2008",
+  "codigo": "HVG-0033",
   "slug": "prs-singlecut-1957-2008-quilt-maple-2008",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "prs_singlecut_1957_2008_quilt_maple_2008_1_64e007d1d1e4.jpg",
@@ -7333,8 +7333,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0033"
+  "atualizadoEm": "2026-12-16T17:16:14.220Z"
  },
  {
   "categoria": "guitarras",
