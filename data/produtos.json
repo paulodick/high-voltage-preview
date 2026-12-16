@@ -7339,11 +7339,11 @@
  {
   "categoria": "guitarras",
   "marca": "Gibson",
-  "modelo": "Les Paul 57 Reissue Goldtop",
+  "modelo": "Les Paul 57 Standard Reissue Goldtop Heavy Aged 2022",
   "sub": "Wildwood Spec",
   "ano": "",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 130000,
   "linhas": [
    "Custom Shop",
    "Wildwood Spec",
@@ -7396,7 +7396,7 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Gibson Les Paul 57 Reissue Goldtop Wildwood Spec",
+  "nomeCompleto": "Gibson Les Paul 57 Standard Reissue Goldtop Heavy Aged 2022 Wildwood Spec",
   "codigo": "HVG-0034",
   "slug": "gibson-les-paul-57-reissue-goldtop-wildwood-spec",
   "status": "ativo",
@@ -7427,7 +7427,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-15T22:08:05.099Z"
+  "atualizadoEm": "2026-12-16T17:11:20.348Z"
  },
  {
   "categoria": "guitarras",
