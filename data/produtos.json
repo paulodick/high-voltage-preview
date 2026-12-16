@@ -6637,7 +6637,7 @@
   "sub": "Vermelha Flame Maple",
   "ano": "",
   "origem": "Indonésia",
-  "preco": 0,
+  "preco": 9600,
   "linhas": [
    "7 cordas"
   ],
@@ -6677,9 +6677,9 @@
   ],
   "specs": [],
   "nomeCompleto": "PRS SE SVN Vermelha Flame Maple",
+  "codigo": "HVG-0026",
   "slug": "prs-se-svn-vermelha-flame-maple",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "prs_se_svn_vermelha_flame_maple_1_bb00566db50f.jpg",
@@ -6707,8 +6707,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:30:24.634Z",
-  "atualizadoEm": "2026-12-11T15:30:24.634Z",
-  "codigo": "HVG-0026"
+  "atualizadoEm": "2026-12-16T17:39:53.621Z"
  },
  {
   "categoria": "guitarras",
