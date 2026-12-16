@@ -9793,8 +9793,8 @@
  {
   "categoria": "guitarras",
   "marca": "Vigier",
-  "modelo": "Excalibur",
-  "sub": "Cinza Metálico 7 Cordas HSH",
+  "modelo": "Excalibur Supra 7",
+  "sub": "Urban Metal",
   "ano": "",
   "origem": "França",
   "preco": 32000,
@@ -9850,7 +9850,7 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Vigier Excalibur Cinza Metálico 7 Cordas HSH",
+  "nomeCompleto": "Vigier Excalibur Supra 7 Urban Metal",
   "codigo": "HVG-0052",
   "slug": "vigier-excalibur-cinza-metalico-7-cordas-hsh",
   "status": "ativo",
@@ -9885,6 +9885,6 @@
    }
   ],
   "criadoEm": "2026-12-11T21:57:52.304Z",
-  "atualizadoEm": "2026-12-15T19:26:01.843Z"
+  "atualizadoEm": "2026-12-16T18:14:59.493Z"
  }
 ]
