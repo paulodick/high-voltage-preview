@@ -7074,7 +7074,7 @@
   "sub": "Nocaster Blonde",
   "ano": "2010",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 52500,
   "linhas": [
    "Custom Shop",
    "Heavy Relic",
@@ -7128,9 +7128,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Fender Custom Shop 52 Telecaster Relic Nocaster Blonde 2010",
+  "codigo": "HVG-0031",
   "slug": "fender-custom-shop-52-telecaster-relic-nocaster-blonde-2010",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_1_d85d50d5da5f.jpg",
@@ -7166,8 +7166,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:49:09.299Z",
-  "atualizadoEm": "2026-12-11T15:49:09.299Z",
-  "codigo": "HVG-0031"
+  "atualizadoEm": "2026-12-16T17:24:57.494Z"
  },
  {
   "categoria": "guitarras",
