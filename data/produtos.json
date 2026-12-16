@@ -6473,7 +6473,7 @@
   "sub": "Vermelha Flame Maple",
   "ano": "1996",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 18000,
   "linhas": [
    "Made in USA"
   ],
@@ -6517,9 +6517,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Fender Stratocaster Ultra Vermelha Flame Maple 1996",
+  "codigo": "HVG-0024",
   "slug": "fender-stratocaster-ultra-vermelha-flame-maple-1996",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "fender_stratocaster_ultra_vermelha_flame_maple_1996_1_ef65daceab6e.jpg",
@@ -6547,8 +6547,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:30:24.634Z",
-  "atualizadoEm": "2026-12-11T15:30:24.634Z",
-  "codigo": "HVG-0024"
+  "atualizadoEm": "2026-12-16T17:43:46.743Z"
  },
  {
   "categoria": "guitarras",
