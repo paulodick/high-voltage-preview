@@ -5229,7 +5229,7 @@
   "sub": "Fiesta Red Relic",
   "ano": "",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 45000,
   "linhas": [
    "Custom Shop",
    "Relic"
@@ -5274,6 +5274,7 @@
   ],
   "specs": [],
   "nomeCompleto": "Fender Custom Shop Stratocaster Fiesta Red Relic",
+  "codigo": "HVG-0023",
   "slug": "fender-custom-shop-stratocaster-fiesta-red-relic",
   "status": "ativo",
   "fotos": [
@@ -5302,10 +5303,8 @@
     "m": "fender_custom_shop_stratocaster_fiesta_red_relic_6_fe0aad2efe3b.jpg"
    }
   ],
-  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "criadoEm": "2026-12-08T17:38:23.700Z",
-  "atualizadoEm": "2026-12-08T17:38:23.700Z",
-  "codigo": "HVG-0023"
+  "atualizadoEm": "2026-12-16T17:54:59.889Z"
  },
  {
   "categoria": "pedais",
