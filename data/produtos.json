@@ -6896,7 +6896,7 @@
   "sub": "Branca Bigsby",
   "ano": "",
   "origem": "Coreia do Sul",
-  "preco": 0,
+  "preco": 12800,
   "linhas": [
    "Hollow body",
    "Made in Korea"
@@ -6945,9 +6945,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Gretsch Electromatic Hollow Body Branca Bigsby",
+  "codigo": "HVG-0029",
   "slug": "gretsch-electromatic-hollow-body-branca-bigsby",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "gretsch_electromatic_hollow_body_branca_bigsby_1_43e80a8d7eda.jpg",
@@ -6987,8 +6987,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:42:49.269Z",
-  "atualizadoEm": "2026-12-11T15:42:49.269Z",
-  "codigo": "HVG-0029"
+  "atualizadoEm": "2026-12-16T17:27:05.888Z"
  },
  {
   "categoria": "guitarras",
