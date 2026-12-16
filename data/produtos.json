@@ -7171,12 +7171,12 @@
  },
  {
   "categoria": "guitarras",
-  "marca": "N. Zagarin",
-  "modelo": "Single Cut",
+  "marca": "N. Zaganin",
+  "modelo": "Les Paul",
   "sub": "Vinho",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 15200,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -7217,10 +7217,10 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "N. Zagarin Single Cut Vinho",
+  "nomeCompleto": "N. Zaganin Les Paul Vinho",
+  "codigo": "HVG-0032",
   "slug": "n-zagarin-single-cut-vinho",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "n_zagarin_single_cut_vinho_1_7366732d81ca.jpg",
@@ -7248,8 +7248,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0032"
+  "atualizadoEm": "2026-12-16T17:23:42.392Z"
  },
  {
   "categoria": "guitarras",
