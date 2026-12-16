@@ -6717,7 +6717,7 @@
   "sub": "Vermelha Metálica",
   "ano": "",
   "origem": "México",
-  "preco": 0,
+  "preco": 9000,
   "linhas": [
    "Made in Mexico"
   ],
@@ -6757,14 +6757,10 @@
   ],
   "specs": [],
   "nomeCompleto": "Fender Telecaster Vermelha Metálica",
+  "codigo": "HVG-0027",
   "slug": "fender-telecaster-vermelha-metalica",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
-   {
-    "p": "fender_telecaster_vermelha_metalica_1_a42d40208f89.jpg",
-    "m": "fender_telecaster_vermelha_metalica_1_a42d40208f89.jpg"
-   },
    {
     "p": "fender_telecaster_vermelha_metalica_2_bc405cb8150d.jpg",
     "m": "fender_telecaster_vermelha_metalica_2_bc405cb8150d.jpg"
@@ -6774,12 +6770,12 @@
     "m": "fender_telecaster_vermelha_metalica_3_6ab02355a43f.jpg"
    },
    {
-    "p": "fender_telecaster_vermelha_metalica_4_28b6a25db984.jpg",
-    "m": "fender_telecaster_vermelha_metalica_4_28b6a25db984.jpg"
-   },
-   {
     "p": "fender_telecaster_vermelha_metalica_5_0e376b02b2bf.jpg",
     "m": "fender_telecaster_vermelha_metalica_5_0e376b02b2bf.jpg"
+   },
+   {
+    "p": "fender_telecaster_vermelha_metalica_1_a42d40208f89.jpg",
+    "m": "fender_telecaster_vermelha_metalica_1_a42d40208f89.jpg"
    },
    {
     "p": "fender_telecaster_vermelha_metalica_6_e213bd2a40ee.jpg",
@@ -6795,8 +6791,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:32:32.406Z",
-  "atualizadoEm": "2026-12-11T15:32:32.406Z",
-  "codigo": "HVG-0027"
+  "atualizadoEm": "2026-12-16T17:37:42.251Z"
  },
  {
   "categoria": "guitarras",
