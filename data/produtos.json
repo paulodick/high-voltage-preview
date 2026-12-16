@@ -9596,13 +9596,16 @@
  {
   "categoria": "guitarras",
   "marca": "Gretsch",
-  "modelo": "Chet Atkins Country Gentleman",
-  "sub": "Marrom Bigsby",
-  "ano": "",
+  "modelo": "Signature Chet Atkins Country Gentleman",
+  "sub": "Walnut",
+  "ano": "1968",
   "origem": "Estados Unidos",
   "preco": 72000,
   "linhas": [
-   "Made in U.S.A."
+   "Made in U.S.A.",
+   "Signature",
+   "Seminova",
+   "Vintage"
   ],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9655,7 +9658,7 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Gretsch Chet Atkins Country Gentleman Marrom Bigsby",
+  "nomeCompleto": "Gretsch Signature Chet Atkins Country Gentleman Walnut 1968",
   "codigo": "HVG-0050",
   "slug": "gretsch-chet-atkins-country-gentleman-marrom-bigsby",
   "status": "ativo",
@@ -9686,7 +9689,7 @@
    }
   ],
   "criadoEm": "2026-12-11T21:57:50.304Z",
-  "atualizadoEm": "2026-12-15T16:42:25.245Z"
+  "atualizadoEm": "2026-12-16T18:12:57.408Z"
  },
  {
   "categoria": "guitarras",
