@@ -9692,8 +9692,8 @@
   "categoria": "guitarras",
   "marca": "Gibson",
   "modelo": "Firebird 50th Anniversary",
-  "sub": "Dourada",
-  "ano": "",
+  "sub": "All Gold",
+  "ano": "2013",
   "origem": "Estados Unidos",
   "preco": 48000,
   "linhas": [
@@ -9746,7 +9746,7 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Gibson Firebird 50th Anniversary Dourada",
+  "nomeCompleto": "Gibson Firebird 50th Anniversary All Gold 2013",
   "codigo": "HVG-0051",
   "slug": "gibson-firebird-50th-anniversary-dourada",
   "status": "ativo",
@@ -9785,7 +9785,7 @@
    }
   ],
   "criadoEm": "2026-12-11T21:57:51.304Z",
-  "atualizadoEm": "2026-12-15T16:12:17.458Z"
+  "atualizadoEm": "2026-12-16T18:08:12.071Z"
  },
  {
   "categoria": "guitarras",
