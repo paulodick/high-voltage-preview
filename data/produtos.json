@@ -7508,14 +7508,16 @@
  {
   "categoria": "guitarras",
   "marca": "Ibanez",
-  "modelo": "RG Prestige",
-  "sub": "Azul Burst",
-  "ano": "",
+  "modelo": "Prestige RG652HM",
+  "sub": "Nebula Green Burst",
+  "ano": "2022",
   "origem": "Japão",
-  "preco": 0,
+  "preco": 22500,
   "linhas": [
    "Prestige",
-   "Floyd Rose"
+   "Floyd Rose",
+   "Made in Japan",
+   "Seminova"
   ],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -7556,10 +7558,10 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Ibanez RG Prestige Azul Burst",
+  "nomeCompleto": "Ibanez Prestige RG652HM Nebula Green Burst 2022",
+  "codigo": "HVG-0036",
   "slug": "ibanez-rg-prestige-azul-burst",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "ibanez_rg_prestige_azul_burst_1_53b4652d7e3e.jpg",
@@ -7575,8 +7577,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0036"
+  "atualizadoEm": "2026-12-16T18:07:23.172Z"
  },
  {
   "categoria": "guitarras",
