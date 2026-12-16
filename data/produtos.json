@@ -6557,7 +6557,7 @@
   "sub": "Natural Seymour Duncan",
   "ano": "",
   "origem": "Brasil",
-  "preco": 0,
+  "preco": 25000,
   "linhas": [
    "Luthieria brasileira"
   ],
@@ -6597,9 +6597,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Carrozza Floyd Rose Flame Maple Natural Seymour Duncan",
+  "codigo": "HVG-0025",
   "slug": "carrozza-floyd-rose-flame-maple-natural-seymour-duncan",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_1_397a8363dbbe.jpg",
@@ -6627,8 +6627,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:30:24.634Z",
-  "atualizadoEm": "2026-12-11T15:30:24.634Z",
-  "codigo": "HVG-0025"
+  "atualizadoEm": "2026-12-16T17:40:53.510Z"
  },
  {
   "categoria": "guitarras",
