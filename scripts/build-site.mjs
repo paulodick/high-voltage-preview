@@ -16,6 +16,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { atribuirCodigos } from './sku.mjs';
+import { acabamento } from './seo.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const WHATSAPP = '5511994735899';
@@ -355,7 +356,7 @@ function secaoRaiox(p, raiz) {
   const itens = itensFicha(p).slice(0, 6);
   const pontos = itens.map((_, i) => `      <span class="raiox__ponto" style="left:${PONTOS_X[i]}%;top:${FAIXAS_RAIOX[i][2]}%" data-fx-opacidade="0,1" data-fx-faixa="${FAIXAS_RAIOX[i][0]},${FAIXAS_RAIOX[i][1]}" aria-hidden="true"></span>`).join('\n');
   const notas = itens.map(([k, v, g], i) => `        <div class="raiox__nota" style="top:${FAIXAS_RAIOX[i][2]}%" data-fx-opacidade="0,1" data-fx-x="-14,0" data-fx-faixa="${FAIXAS_RAIOX[i][0]},${FAIXAS_RAIOX[i][1]}"><dt class="rotulo">${String(i + 1).padStart(2, '0')} · ${esc(g && g !== k ? g : k)}</dt><dd style="margin:0"><strong>${esc(recorta(v, 60))}</strong>${g && g !== k ? `<small>${esc(k)}</small>` : ''}</dd></div>`).join('\n');
-  return `<section class="raiox" data-fx-fundo="#070706" data-fx-tinta="#ECE6D8" data-fx-fixa data-fx-altura="5" data-pico aria-labelledby="t-raiox">
+  return `<section class="raiox" data-fx-fundo="#070706" data-fx-tinta="#ECE6D8" data-fx-fixa data-fx-altura="3" data-pico aria-labelledby="t-raiox">
   <div class="fx-palco">
     <div class="raiox__texto">
       <span class="rotulo rotulo--verm">Raio-X da guitarra</span>
@@ -519,6 +520,8 @@ export function construir(raiz) {
   }
   const registro = JSON.stringify({ arquivos: [...esperados].sort() }, null, 1) + '\n';
   if (esperados.size || fs.existsSync(R('data', 'gerados.json'))) gravar(R('data', 'gerados.json'), registro);
+
+  for (const x of acabamento(raiz)) if (!mudou.includes(x)) mudou.push(x);
 
   return { total, ativos: ativos.length, mudou };
 }

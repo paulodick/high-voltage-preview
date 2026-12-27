@@ -58,6 +58,8 @@ export function criarApp(cfg) {
   const gh = cfg.github || criarGithub({ api: cfg.githubApi, token: cfg.githubToken, repo: cfg.repo, branch: cfg.branch });
   const app = express();
   app.disable('x-powered-by');
+  app.set('trust proxy', 1); // no Render, faz o limite de tentativas valer por visitante
+  app.use((_q, r, next) => { r.set({ 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'no-referrer', 'Strict-Transport-Security': 'max-age=31536000' }); next(); });
   app.use(cors({ origin: cfg.origens.length ? cfg.origens : true }));
   app.use(express.json({ limit: '60mb' }));
 
@@ -71,9 +73,11 @@ export function criarApp(cfg) {
     const { usuario, senha } = q.body || {};
     if (igual(usuario ?? '', cfg.usuario) && igual(senha ?? '', cfg.senha)) {
       falhas.delete(q.ip);
+      console.log(`[acesso] login ok · ip ${q.ip} · ${new Date().toISOString()}`);
       return r.json({ token: jwt.sign({ u: cfg.usuario }, cfg.segredo, { expiresIn: '12h' }) });
     }
     const f = falhas.get(q.ip) || { n: 0, t: 0 }; f.n += 1; f.t = Date.now(); falhas.set(q.ip, f);
+    console.log(`[acesso] login recusado (${f.n}) · ip ${q.ip} · ${new Date().toISOString()}`);
     r.status(401).json({ erro: 'Usuário ou senha incorretos.' });
   });
 

@@ -4,6 +4,43 @@
   var doc = document, raiz = doc.documentElement;
   var reduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  /* endereço único da home */
+  if (/\/index\.html$/.test(location.pathname)) history.replaceState(null, "", location.pathname.replace(/index\.html$/, "") + location.search + location.hash);
+
+  /* ---------- medição (GA4) ----------
+     Cole o ID abaixo (formato G-XXXXXXXXXX). Vazio = nada é carregado. Só carrega se o visitante aceitar. */
+  var GA4 = "";
+  if (GA4) {
+    var lembrar = function (v) { try { if (v) localStorage.setItem("hv-medicao", v); return localStorage.getItem("hv-medicao"); } catch (e) { return null; } };
+    var ligar = function () {
+      var s = doc.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA4; doc.head.appendChild(s);
+      window.dataLayer = window.dataLayer || []; window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag("js", new Date()); window.gtag("config", GA4);
+      doc.addEventListener("click", function (e) { if (e.target.closest && e.target.closest('a[href*="wa.me"]')) window.gtag("event", "contato_whatsapp", { pagina: location.pathname }); });
+    };
+    if (lembrar() === "sim") ligar();
+    else if (!lembrar()) {
+      var aviso = doc.createElement("div"); aviso.className = "consentimento";
+      aviso.innerHTML = '<p>Podemos medir as visitas (Google Analytics) para melhorar o site?</p><button type="button" data-v="sim">Aceitar</button><button type="button" data-v="nao">Recusar</button>';
+      aviso.addEventListener("click", function (e) { var v = e.target.getAttribute("data-v"); if (!v) return; lembrar(v); if (v === "sim") ligar(); aviso.remove(); });
+      doc.body.appendChild(aviso);
+    }
+  }
+
+  /* pausa o letreiro fora da tela */
+  var faixa = doc.querySelector(".faixa");
+  if (faixa && window.IntersectionObserver) new IntersectionObserver(function (e) { faixa.classList.toggle("parada", !e[0].isIntersecting); }).observe(faixa);
+
+  /* formulário "Venda o seu": monta a mensagem do WhatsApp */
+  var venda = doc.getElementById("venda");
+  if (venda) venda.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var linhas = ["Olá, High Voltage! Quero vender ou consignar um instrumento."];
+    Array.prototype.forEach.call(venda.querySelectorAll("[data-rotulo]"), function (c) { if (c.value.trim()) linhas.push(c.getAttribute("data-rotulo") + ": " + c.value.trim()); });
+    linhas.push("Vou enviar as fotos aqui na conversa.");
+    location.href = "https://wa.me/5511994735899?text=" + encodeURIComponent(linhas.join("\n"));
+  });
+
   /* ---------- topo ---------- */
   var topo = doc.querySelector(".topo");
   if (topo) {
@@ -23,26 +60,22 @@
   var agulha = vu && vu.querySelector(".vu__agulha");
   var pico = doc.querySelector("[data-pico]");
   var scanRotulo = doc.querySelector("[data-scan-rotulo]");
-  if (vu && agulha) {
-    var ultimoY = window.scrollY, nivel = 0, alvo = 0;
+  if (vu && agulha && pico && window.IntersectionObserver) {
+    var ativo = false;
     var quadro = function () {
-      var y = window.scrollY, v = Math.abs(y - ultimoY); ultimoY = y;
-      alvo = Math.min(1, v / 70) * 0.75;
-      if (pico) {
-        var r = pico.getBoundingClientRect();
-        if (r.top < window.innerHeight * 0.5 && r.bottom > window.innerHeight * 0.5) {
-          var p = parseFloat(getComputedStyle(pico).getPropertyValue("--progresso")) || 0;
-          alvo = Math.max(alvo, 0.45 + p * 0.55);
-          if (scanRotulo) scanRotulo.textContent = String(Math.round(Math.min(1, Math.max(0, (p - 0.08) / 0.74)) * 100)).padStart(3, "0");
-        }
-      }
-      nivel += (alvo - nivel) * (alvo > nivel ? 0.35 : 0.06);
-      if (reduzido) nivel = alvo > 0.5 ? alvo : 0;
+      if (!ativo) return;
+      var p = parseFloat(getComputedStyle(pico).getPropertyValue("--progresso")) || 0;
+      if (scanRotulo) scanRotulo.textContent = String(Math.round(Math.min(1, Math.max(0, (p - 0.08) / 0.74)) * 100)).padStart(3, "0");
+      var nivel = 0.45 + p * 0.55;
       agulha.style.transform = "rotate(" + (-48 + nivel * 96).toFixed(2) + "deg)";
       vu.classList.toggle("pico", nivel > 0.8);
       requestAnimationFrame(quadro);
     };
-    requestAnimationFrame(quadro);
+    new IntersectionObserver(function (e) {
+      var era = ativo; ativo = e[0].isIntersecting;
+      vu.classList.toggle("visivel", ativo);
+      if (ativo && !era) requestAnimationFrame(quadro);
+    }, { rootMargin: "-50% 0px -50% 0px" }).observe(pico);
   }
 
   /* ---------- galeria do produto ---------- */
@@ -51,11 +84,29 @@
     var principal = galeria.querySelector(".galeria__principal img");
     galeria.querySelectorAll(".galeria__miniaturas button").forEach(function (b) {
       b.addEventListener("click", function () {
-        principal.src = b.dataset.src; principal.alt = b.dataset.alt || principal.alt;
+        principal.removeAttribute("srcset"); principal.src = b.dataset.src; principal.alt = b.dataset.alt || principal.alt;
         galeria.querySelectorAll(".galeria__miniaturas button").forEach(function (x) { x.removeAttribute("aria-current"); });
         b.setAttribute("aria-current", "true");
       });
     });
+  }
+
+  /* ---------- zoom da foto ---------- */
+  if (galeria && window.HTMLDialogElement) {
+    var foto = galeria.querySelector(".galeria__principal img");
+    var janela = doc.createElement("dialog"); janela.className = "zoom";
+    janela.innerHTML = '<button type="button" class="zoom__fechar" aria-label="Fechar">×</button><div class="zoom__area"><img alt=""></div>';
+    doc.body.appendChild(janela);
+    var grande = janela.querySelector("img"), area = janela.querySelector(".zoom__area");
+    var abrir = function () { grande.src = foto.src; grande.alt = foto.alt; janela.classList.remove("perto"); janela.showModal(); };
+    foto.tabIndex = 0; foto.setAttribute("role", "button"); foto.title = "Ampliar foto";
+    foto.addEventListener("click", abrir);
+    foto.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abrir(); } });
+    grande.addEventListener("click", function (e) {
+      var r = grande.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      if (janela.classList.toggle("perto")) { area.scrollLeft = grande.offsetWidth * x - area.clientWidth / 2; area.scrollTop = grande.offsetHeight * y - area.clientHeight / 2; }
+    });
+    janela.querySelector("button").addEventListener("click", function () { janela.close(); });
   }
 
   /* ---------- catálogo: filtros ---------- */
@@ -67,6 +118,10 @@
     var vazio = doc.querySelector(".catalogo__vazio");
     var ordem = doc.getElementById("ordem");
     var grupos = ["cat", "marca", "faixa", "decada", "origem", "linha"];
+    var POR_VEZ = 24, limite = POR_VEZ;
+    var mais = doc.createElement("button"); mais.type = "button"; mais.className = "btn btn--fio mostrar-mais"; mais.textContent = "Mostrar mais peças";
+    cat.parentNode.insertBefore(mais, cat.nextSibling);
+    mais.addEventListener("click", function () { limite += POR_VEZ; aplica(false); });
 
     var leURL = function () {
       var q = new URLSearchParams(location.search);
@@ -104,6 +159,9 @@
         if (o === "antigos") return (A.ano || 9999) - (B.ano || 9999);
         return A.pos - B.pos;
       }).forEach(function (c) { lista.appendChild(c.parentElement); });
+      var vistos = 0;
+      Array.prototype.forEach.call(cat.children, function (li) { if (!li.hidden && ++vistos > limite) li.hidden = true; });
+      mais.hidden = n <= limite;
       contador.textContent = n + (n === 1 ? " peça" : " peças");
       vazio.hidden = n > 0;
       // contagem de chips ativos
@@ -119,9 +177,9 @@
       }
     };
     leURL(); aplica(false);
-    form.addEventListener("input", function () { aplica(true); });
+    form.addEventListener("input", function () { limite = POR_VEZ; aplica(true); });
     form.addEventListener("submit", function (e) { e.preventDefault(); });
-    ordem.addEventListener("change", function () { aplica(true); });
+    ordem.addEventListener("change", function () { limite = POR_VEZ; aplica(true); });
     doc.querySelectorAll("[data-limpar]").forEach(function (b) {
       b.addEventListener("click", function () { form.reset(); ordem.value = "destaque"; aplica(true); });
     });
