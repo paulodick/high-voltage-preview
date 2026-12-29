@@ -19,6 +19,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - run: npm install --no-save --no-package-lock sharp@0.34
+      - run: node scripts/webp.mjs
       - run: node scripts/build-site.mjs
       - name: Salvar o que foi gerado
         run: |

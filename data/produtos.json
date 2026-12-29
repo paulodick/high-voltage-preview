@@ -3169,161 +3169,6 @@
   "atualizadoEm": "2026-12-15T15:38:39.887Z"
  },
  {
-  "categoria": "guitarras",
-  "marca": "Gibson",
-  "modelo": "Explorer Sammy Hagar",
-  "sub": "Red Rocker · 1 de 250",
-  "ano": "2011",
-  "origem": "EUA",
-  "preco": 58000,
-  "linhas": [
-   "Signature",
-   "Edição limitada"
-  ],
-  "acabamento": "",
-  "acabamentoRotulo": "",
-  "prazoDias": 1,
-  "lojaUrl": "https://www.highvoltageguitarshop.com/guitarra/gibson/gibson-explorer-sammy-hagar-signature-red-rocker-limited-edition-2011-1-of-250",
-  "historia": "Uma guitarra icônica, feita para um ícone!\n\nA Explorer Sammy Hagar Signature foi uma edição limitada em apenas 250 peças lançada em 2011. Trazendo o icônico visual e pegada da Explorer, temos algumas características a pedido de Sammy para que o modelo já consagrado tivesse mais a sua cara.\n\nO modelo de Sammy Hagar é baseado na Explorer de 1976, possuindo corpo e braço em Mogno, shape de braço “Slim Taper” e captadores com saída mais alta para timbres mais voltados para o Rock n Roll como o Gibson ‘57 Classic no braço e o Burstbucker 3 na ponte.\n\nO que mais chama a atenção nesse modelo é a combinação da cor “Red Rocker” exclusivo do modelo, frisos laterais pelo corpo e braço, escudo creme e os captadores zebrados resultando em uma combinação matadora.\n\nNa parte traseira do corpo foi adicionado uma “Ghost Image” do logo da banda de Sammy, o Chickenfoot.\n\nSe você assim como nós é fã de guitarras raras e colecionáveis não deixe essa peça rara desaparecer. Atualmente só existem duas unidades disponíveis em todo o mundo, e uma dela está aqui pronta para balançar a sua coleção.\n\nA guitarra está toda original e possui pequenos detalhes naturais de uso, não possui quebras ou reparos.",
-  "geral": [
-   {
-    "k": "Ano",
-    "v": "2011"
-   },
-   {
-    "k": "Origem",
-    "v": "EUA"
-   },
-   {
-    "k": "Cor",
-    "v": "Red Rocker"
-   },
-   {
-    "k": "Acabamento",
-    "v": "Gloss Nitrocellulose"
-   }
-  ],
-  "specs": [
-   {
-    "grupo": "Corpo",
-    "itens": [
-     {
-      "k": "Madeira do corpo",
-      "v": "Mogno"
-     }
-    ]
-   },
-   {
-    "grupo": "Braço",
-    "itens": [
-     {
-      "k": "Madeira do braço",
-      "v": "Mogno"
-     },
-     {
-      "k": "Perfil do braço",
-      "v": "Slim Taper"
-     },
-     {
-      "k": "Escala",
-      "v": "Rosewood 24,75”"
-     },
-     {
-      "k": "Raio",
-      "v": "12”"
-     },
-     {
-      "k": "Trastes",
-      "v": "22 Medium Jumbo originais"
-     }
-    ]
-   },
-   {
-    "grupo": "Eletrônica",
-    "itens": [
-     {
-      "k": "Captadores",
-      "v": "Gibson ‘57 Classic (braço) e Burstbucker 3 (ponte)"
-     },
-     {
-      "k": "Controles",
-      "v": "2x Volume, Tone e chave 3 posições"
-     }
-    ]
-   },
-   {
-    "grupo": "Hardware",
-    "itens": [
-     {
-      "k": "Tarraxas",
-      "v": "Grover Mini Rotomatic"
-     },
-     {
-      "k": "Ponte",
-      "v": "Gibson Tune-o-Matic e Stopbar"
-     }
-    ]
-   },
-   {
-    "grupo": "Inclui",
-    "itens": [
-     {
-      "k": "Acompanha",
-      "v": "Hardshell Case original"
-     }
-    ]
-   }
-  ],
-  "nomeCompleto": "Gibson Explorer Sammy Hagar Red Rocker · 1 de 250 2011",
-  "codigo": "HVG-0005",
-  "slug": "gibson-explorer-sammy-hagar-signature-red-rocker-limited-edition-2011-1-of-250",
-  "status": "ativo",
-  "fotos": [
-   {
-    "p": "gibson_explorer_sammy_hagar_signature_red_rocker_l_2_20260929153011_a4b70160df79.jpg",
-    "m": "gibson_explorer_sammy_hagar_signature_red_rocker_l_2_20260929153011_a4b70160df79.jpg"
-   },
-   {
-    "p": "gibson_explorer_sammy_hagar_signature_red_rocker_l_1_20260929153011_c5510d4ea074.jpg",
-    "m": "gibson_explorer_sammy_hagar_signature_red_rocker_l_1_20260929153011_c5510d4ea074.jpg"
-   },
-   {
-    "p": "gibson_explorer_sammy_hagar_signature_red_rocker_l_3_20260929153011_b8f07b83d9c9.jpeg",
-    "m": "gibson_explorer_sammy_hagar_signature_red_rocker_l_3_20260929153011_b8f07b83d9c9.jpg"
-   },
-   {
-    "p": "gibson_explorer_sammy_hagar_signature_red_rocker_l_4_20260929153011_9b8a38152b56.jpg",
-    "m": "gibson_explorer_sammy_hagar_signature_red_rocker_l_4_20260929153011_9b8a38152b56.jpg"
-   },
-   {
-    "p": "gibson_explorer_sammy_hagar_signature_red_rocker_l_5_20260929153011_bf1fee8fdc7f.jpg",
-    "m": "gibson_explorer_sammy_hagar_signature_red_rocker_l_5_20260929153011_bf1fee8fdc7f.jpg"
-   },
-   {
-    "p": "gibson_explorer_sammy_hagar_signature_red_rocker_l_6_20260929153011_49ffcb7f031b.jpg",
-    "m": "gibson_explorer_sammy_hagar_signature_red_rocker_l_6_20260929153011_49ffcb7f031b.jpg"
-   },
-   {
-    "p": "gibson_explorer_sammy_hagar_signature_red_rocker_l_7_20260929153011_e5336a654af7.jpg",
-    "m": "gibson_explorer_sammy_hagar_signature_red_rocker_l_7_20260929153011_e5336a654af7.jpg"
-   },
-   {
-    "p": "gibson_explorer_sammy_hagar_signature_red_rocker_l_8_20260929153011_39eefc3d63ed.jpg",
-    "m": "gibson_explorer_sammy_hagar_signature_red_rocker_l_8_20260929153011_39eefc3d63ed.jpg"
-   },
-   {
-    "p": "gibson_explorer_sammy_hagar_signature_red_rocker_l_9_20260929153011_ad530ea481c5.jpg",
-    "m": "gibson_explorer_sammy_hagar_signature_red_rocker_l_9_20260929153011_ad530ea481c5.jpg"
-   },
-   {
-    "p": "gibson_explorer_sammy_hagar_signature_red_rocker_l_10_20260929153011_c9f5b8a11e58.jpg",
-    "m": "gibson_explorer_sammy_hagar_signature_red_rocker_l_10_20260929153011_c9f5b8a11e58.jpg"
-   }
-  ],
-  "criadoEm": "099993",
-  "atualizadoEm": "2026-12-15T15:38:12.195Z"
- },
- {
   "slug": "fender-custom-shop-custom-deluxe-telecaster-cherry-sunburst-2012",
   "status": "vendido",
   "categoria": "guitarras",
@@ -3674,309 +3519,6 @@
   "origemMigracao": true,
   "atualizadoEm": "2026-12-08T18:03:45.301Z",
   "codigo": "HVG-0006"
- },
- {
-  "categoria": "guitarras",
-  "marca": "Gibson",
-  "modelo": "Les Paul '57 Goldtop",
-  "sub": "Murphy Lab · Wildwood Spec · Heavy Aged",
-  "ano": "2022",
-  "origem": "EUA",
-  "preco": 120000,
-  "linhas": [
-   "Custom Shop",
-   "Murphy Lab",
-   "Relic / Aged"
-  ],
-  "acabamento": "",
-  "acabamentoRotulo": "",
-  "prazoDias": 1,
-  "lojaUrl": "https://www.highvoltageguitarshop.com/guitarra/gibson/gibson-murphy-lab-wildwood-specs-1957-les-paul-standard-reissue-goldtop-heavy-aged-2022",
-  "historia": "A já conhecida maestria de Tom Murphy somada as especificações de uma das maiores lojas de guitarras do mundo, a Wildwood Guitars.\n\nA Wildwood Spec 1957 Les Paul Reissue Goldtop possui um shape de braço um pouco mais gordinho na região das primeiras casas, começando com a medida de .900 ao invés de .890 da True Historic.\n\nOs captadores Wildwood Spec Custombucker recebem um tratamento um pouco diferente dos tradicionais Custombucker Alnico III, entregando mais articulação, dinâmica e clareza.\n\nPara quem já conhece os níveis dentro da Murphy Lab sabe que conforme o Aged vai ficando mais pesado, as guitarras são mais leves e ressonantes, mas calma, o que faz isso não é o Aged, mas sim madeiras extremamente bem selecionadas para entregar o nível máximo para os colecionadores e fanáticos por Gibson.",
-  "geral": [
-   {
-    "k": "Fabricante",
-    "v": "Gibson Custom Shop, Nashville (Tennessee)"
-   },
-   {
-    "k": "Ano",
-    "v": "2022"
-   },
-   {
-    "k": "Origem",
-    "v": "EUA"
-   },
-   {
-    "k": "Cor",
-    "v": "Goldtop e Natural Back"
-   },
-   {
-    "k": "Acabamento",
-    "v": "Heavy Aged Nitrocellulose Lacquer"
-   }
-  ],
-  "specs": [
-   {
-    "grupo": "Corpo",
-    "itens": [
-     {
-      "k": "Madeira do corpo",
-      "v": "1pc Lightweight Mahogany"
-     },
-     {
-      "k": "Tampo",
-      "v": "2pc Plain Maple"
-     }
-    ]
-   },
-   {
-    "grupo": "Braço",
-    "itens": [
-     {
-      "k": "Madeira do braço",
-      "v": "Mogno"
-     },
-     {
-      "k": "Perfil do braço",
-      "v": "Chunky C Profile (.900 1st - 1.010 12st)"
-     },
-     {
-      "k": "Escala",
-      "v": "Indian Rosewood 24.75”"
-     },
-     {
-      "k": "Raio",
-      "v": "12”"
-     },
-     {
-      "k": "Trastes",
-      "v": "22 Historic Narrow Tall"
-     }
-    ]
-   },
-   {
-    "grupo": "Eletrônica",
-    "itens": [
-     {
-      "k": "Captadores",
-      "v": "Gibson Custombucker Wildwood Spec"
-     },
-     {
-      "k": "Controles",
-      "v": "2x Volume, 2x Tone e chave 3 posições"
-     }
-    ]
-   },
-   {
-    "grupo": "Hardware",
-    "itens": [
-     {
-      "k": "Tarraxas",
-      "v": "Kluson Single-Ring Single-Line"
-     },
-     {
-      "k": "Ponte",
-      "v": "Gibson ABR-1 Heavy Aged Nickel e Lightweight Aluminum Stopbar"
-     }
-    ]
-   },
-   {
-    "grupo": "Inclui",
-    "itens": [
-     {
-      "k": "Acompanha",
-      "v": "Hardcase original, certificado de autenticidade (COA) e tags"
-     }
-    ]
-   }
-  ],
-  "nomeCompleto": "Gibson Les Paul '57 Goldtop Murphy Lab · Wildwood Spec · Heavy Aged 2022",
-  "codigo": "HVG-0007",
-  "slug": "gibson-murphy-lab-wildwood-specs-1957-les-paul-standard-reissue-goldtop-heavy-aged-2022",
-  "status": "ativo",
-  "fotos": [
-   {
-    "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_1_20260929161001_10bb49f9c702.jpg",
-    "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_1_20260929161001_10bb49f9c702.jpg"
-   },
-   {
-    "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_2_20260929161001_01b73dc93fd7.jpg",
-    "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_2_20260929161001_01b73dc93fd7.jpg"
-   },
-   {
-    "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_3_20260929161211_bae420e1c4a4.jpg",
-    "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_3_20260929161211_bae420e1c4a4.jpg"
-   },
-   {
-    "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_4_20260929161211_c2984ee4a1e5.jpg",
-    "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_4_20260929161211_c2984ee4a1e5.jpg"
-   },
-   {
-    "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_5_20260929161211_e6c4fa8718d0.jpg",
-    "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_5_20260929161211_e6c4fa8718d0.jpg"
-   },
-   {
-    "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_6_20260929161211_d1db9aefaf55.jpg",
-    "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_6_20260929161211_d1db9aefaf55.jpg"
-   },
-   {
-    "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_7_20260929161211_ae18821ac7df.jpg",
-    "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_7_20260929161211_ae18821ac7df.jpg"
-   },
-   {
-    "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_8_20260929161211_58ac58783666.jpg",
-    "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_8_20260929161211_58ac58783666.jpg"
-   },
-   {
-    "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_9_20260929161211_90f15b942272.jpg",
-    "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_9_20260929161211_90f15b942272.jpg"
-   },
-   {
-    "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_10_20260929161211_2e1645650947.jpg",
-    "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_10_20260929161211_2e1645650947.jpg"
-   }
-  ],
-  "criadoEm": "099996",
-  "atualizadoEm": "2026-12-15T22:08:26.018Z"
- },
- {
-  "slug": "stratocaster-60-john-cruz",
-  "status": "ativo",
-  "categoria": "guitarras",
-  "marca": "Fender",
-  "modelo": "Stratocaster '60",
-  "sub": "John Cruz · Heavy Relic",
-  "nomeCompleto": "Fender Stratocaster 60 John Cruz",
-  "ano": "",
-  "origem": "EUA",
-  "linhas": [
-   "Custom Shop",
-   "Masterbuilt",
-   "Relic / Aged"
-  ],
-  "preco": 160000,
-  "prazoDias": 1,
-  "lojaUrl": "https://www.highvoltageguitarshop.com/guitarra/fender/stratocaster-60-john-cruz",
-  "geral": [
-   {
-    "k": "Fabricante",
-    "v": "Fender Custom Shop, Corona (Califórnia)",
-    "fab": true
-   },
-   {
-    "k": "Origem",
-    "v": "EUA"
-   },
-   {
-    "k": "Acabamento",
-    "v": "Heavy relic - black over daphne blue"
-   }
-  ],
-  "geralCompleto": true,
-  "specs": [
-   {
-    "grupo": "Corpo",
-    "itens": [
-     {
-      "k": "Madeira do corpo",
-      "v": "Alder"
-     }
-    ]
-   },
-   {
-    "grupo": "Braço",
-    "itens": [
-     {
-      "k": "Madeira do braço",
-      "v": "Plain maple"
-     },
-     {
-      "k": "Escala",
-      "v": "Rosewood AAA"
-     },
-     {
-      "k": "Raio",
-      "v": "10,5”"
-     },
-     {
-      "k": "Trastes",
-      "v": "médio-jumbo"
-     },
-     {
-      "k": "Comprimento da escala",
-      "v": "25,5\"",
-      "fab": true
-     }
-    ]
-   },
-   {
-    "grupo": "Eletrônica",
-    "itens": [
-     {
-      "k": "Captadores",
-      "v": "Fender hand-wound Red Hot strat relic"
-     }
-    ]
-   }
-  ],
-  "historia": "É um dos instrumentos mais lendários, cobiçados e valiosos do mercado mundial de guitarras de boutique.\n\nComo ele foi demitido da fender em 2020, as peças construídas por suas mãos viraram verdadeiros itens de colecionador, com preços que frequentemente ultrapassam a casa dos milhares de dólares.\n\nEssa guitarra foi projetada para capturar com extrema fidelidade a “ era de ouro “ da fender do início dos anos 60, mas combinando pequenas melhorias modernas de tocabilidade.",
-  "nota": "◆ Especificação de fábrica do modelo, não detalhada no anúncio. Confirme com a loja.",
-  "anoVerm": false,
-  "notaAntes": true,
-  "seo": {
-   "meta": "Fender Stratocaster 60 John Cruz. R$ 160.000 ou R$ 140.800 no Pix. Ficha técnica completa, fotos reais e procedência.",
-   "jsonld": "É um dos instrumentos mais lendários, cobiçados e valiosos do mercado mundial de guitarras de boutique."
-  },
-  "fotos": [
-   {
-    "p": "stratocaster_60_john_cruz_1_20260929164741_fc4c40e1d149.jpg",
-    "m": "stratocaster_60_john_cruz_1_20260929164741_fc4c40e1d149.jpg"
-   },
-   {
-    "p": "stratocaster_60_john_cruz_2_20260929164741_cdcc870ad6fa.jpg",
-    "m": "stratocaster_60_john_cruz_2_20260929164741_cdcc870ad6fa.jpg"
-   },
-   {
-    "p": "stratocaster_60_john_cruz_3_20260929164741_0384e64b54cc.jpg",
-    "m": "stratocaster_60_john_cruz_3_20260929164741_0384e64b54cc.jpg"
-   },
-   {
-    "p": "stratocaster_60_john_cruz_4_20260929164741_a7da3e6f48db.jpg",
-    "m": "stratocaster_60_john_cruz_4_20260929164741_a7da3e6f48db.jpg"
-   },
-   {
-    "p": "stratocaster_60_john_cruz_5_20260929164741_5323cb702907.jpg",
-    "m": "stratocaster_60_john_cruz_5_20260929164741_5323cb702907.jpg"
-   }
-  ],
-  "card": {
-   "raioX": [
-    [
-     "corpo",
-     "Alder"
-    ],
-    [
-     "braço",
-     "Plain maple"
-    ],
-    [
-     "Escala",
-     "Rosewood AAA"
-    ],
-    [
-     "Captadores",
-     "Fender hand-wound Red Hot strat …"
-    ]
-   ],
-   "tag": "Masterbuilt",
-   "sub": "John Cruz · Heavy Relic — EUA",
-   "busca": "fender stratocaster 60 john cruz john cruz · heavy relic fender ",
-   "semAno": true,
-   "pos": 3
-  },
-  "criadoEm": "099997",
-  "origemMigracao": true,
-  "codigo": "HVG-0008"
  },
  {
   "slug": "fender-mustang-1978-mocha-brown",
@@ -4772,7 +4314,7 @@
   "sub": "Quilted Maple",
   "ano": "",
   "origem": "Indonésia",
-  "preco": 7000,
+  "preco": 9500,
   "linhas": [
    "Made in Indonesia"
   ],
@@ -4792,6 +4334,7 @@
   ],
   "specs": [],
   "nomeCompleto": "Sterling by Music Man Axis Quilted Maple",
+  "codigo": "HVG-0016",
   "slug": "sterling-by-music-man-axis-quilted-maple",
   "status": "ativo",
   "fotos": [
@@ -4820,10 +4363,8 @@
     "m": "sterling_by_music_man_axis_quilted_maple_6_56506d5a40f2.jpg"
    }
   ],
-  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "criadoEm": "2026-12-07T21:33:56.714Z",
-  "atualizadoEm": "2026-12-07T22:03:33.922Z",
-  "codigo": "HVG-0016"
+  "atualizadoEm": "2026-12-22T18:38:49.269Z"
  },
  {
   "categoria": "guitarras",
@@ -6838,7 +6379,7 @@
   "nomeCompleto": "Fender Telecaster Nashville Branca Seymour Duncan",
   "codigo": "HVG-0028",
   "slug": "fender-telecaster-branca-seymour-duncan",
-  "status": "ativo",
+  "status": "vendido",
   "fotos": [
    {
     "p": "fender_telecaster_branca_seymour_duncan_2_cd2cf9d63cbc.jpg",
@@ -6878,7 +6419,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:32:32.406Z",
-  "atualizadoEm": "2026-12-16T17:31:17.104Z"
+  "atualizadoEm": "2026-12-29T12:42:05.702Z"
  },
  {
   "categoria": "guitarras",
@@ -7322,188 +6863,6 @@
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
   "atualizadoEm": "2026-12-16T17:16:14.220Z"
- },
- {
-  "categoria": "guitarras",
-  "marca": "Gibson",
-  "modelo": "Les Paul 57 Standard Reissue Goldtop Heavy Aged",
-  "sub": "Gold Top",
-  "ano": "2022",
-  "origem": "Estados Unidos",
-  "preco": 130000,
-  "linhas": [
-   "Custom Shop",
-   "Wildwood Spec",
-   "Envelhecida"
-  ],
-  "acabamento": "",
-  "acabamentoRotulo": "",
-  "prazoDias": 0,
-  "historia": "A Les Paul foi lançada pela Gibson em 1952 com tampo dourado, e o Goldtop é o acabamento original do modelo. As reedições da Gibson Custom Shop reproduzem o desenho dos instrumentos dos anos 1950, com captadores humbucker, ponte tune-o-matic e braço em mogno.\n\nEsta unidade tem acabamento envelhecido, ferragens niqueladas com aparência de uso e a tampa de cavidade Wildwood Spec.",
-  "geral": [
-   {
-    "k": "Cor",
-    "v": "Goldtop envelhecida, com craquelado na laca e desgaste nas bordas"
-   },
-   {
-    "k": "Corpo",
-    "v": "Single cutaway, fundo em mogno com laca craquelada"
-   },
-   {
-    "k": "Braço",
-    "v": "Escala escura com marcadores trapezoidais"
-   },
-   {
-    "k": "Captadores",
-    "v": "2 humbuckers estilo PAF, com capas niqueladas envelhecidas"
-   },
-   {
-    "k": "Escudo",
-    "v": "Creme"
-   },
-   {
-    "k": "Ponte",
-    "v": "Tune-o-matic e stop tailpiece niquelados"
-   },
-   {
-    "k": "Afinadores",
-    "v": "Estilo Kluson, com botões amarelados"
-   },
-   {
-    "k": "Controles",
-    "v": "2 volumes, 2 tones e chave seletora"
-   },
-   {
-    "k": "Cavity cover",
-    "v": "Wildwood Spec"
-   },
-   {
-    "k": "Nº de série",
-    "v": "7 2544 (carimbado atrás da paleta)"
-   }
-  ],
-  "specs": [],
-  "nomeCompleto": "Gibson Les Paul 57 Standard Reissue Goldtop Heavy Aged Gold Top 2022",
-  "codigo": "HVG-0034",
-  "slug": "gibson-les-paul-57-reissue-goldtop-wildwood-spec",
-  "status": "ativo",
-  "fotos": [
-   {
-    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_1_3c243b85edf9.jpg",
-    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_1_3c243b85edf9.jpg"
-   },
-   {
-    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_2_eeba8a9aea71.jpg",
-    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_2_eeba8a9aea71.jpg"
-   },
-   {
-    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_3_54058f8b40a3.jpg",
-    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_3_54058f8b40a3.jpg"
-   },
-   {
-    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_4_4580b7b114eb.jpg",
-    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_4_4580b7b114eb.jpg"
-   },
-   {
-    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_5_f12a81a7fce5.jpg",
-    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_5_f12a81a7fce5.jpg"
-   },
-   {
-    "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_6_e4ddf67cf69e.jpg",
-    "m": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_6_e4ddf67cf69e.jpg"
-   }
-  ],
-  "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-16T18:09:27.206Z"
- },
- {
-  "categoria": "guitarras",
-  "marca": "Fender",
-  "modelo": "Custom Shop Masterbuild John Cruz Relic Dealer Select Widewood 10",
-  "sub": "Shell Pink Over Sunburst",
-  "ano": "",
-  "origem": "Estados Unidos",
-  "preco": 130000,
-  "linhas": [
-   "Custom Shop",
-   "Masterbuilt John Cruz",
-   "Relic"
-  ],
-  "acabamento": "",
-  "acabamentoRotulo": "",
-  "prazoDias": 0,
-  "historia": "A Stratocaster foi lançada pela Fender em 1954 e virou a guitarra elétrica mais copiada do mundo, com três single coils, tremolo sincronizado e corpo de contornos anatômicos.\n\nEsta é uma Fender Custom Shop com assinatura John Cruz na parte de trás da paleta, em acabamento Shell Pink envelhecido à mão, com desgaste que revela o sunburst por baixo.",
-  "geral": [
-   {
-    "k": "Cor",
-    "v": "Shell Pink envelhecida, deixando aparecer o sunburst por baixo nos desgastes"
-   },
-   {
-    "k": "Corpo",
-    "v": "Stratocaster, acabamento relic"
-   },
-   {
-    "k": "Braço",
-    "v": "Maple, escala de rosewood com marcadores de argila"
-   },
-   {
-    "k": "Captadores",
-    "v": "3 single coils com capas envelhecidas"
-   },
-   {
-    "k": "Escudo",
-    "v": "Verde menta, 3 camadas"
-   },
-   {
-    "k": "Ponte",
-    "v": "Tremolo sincronizado"
-   },
-   {
-    "k": "Afinadores",
-    "v": "Estilo Kluson, envelhecidos"
-   },
-   {
-    "k": "Decal",
-    "v": "Original Contour Body"
-   },
-   {
-    "k": "Código de série",
-    "v": "JC2136 (atrás da paleta, com assinatura John Cruz)"
-   }
-  ],
-  "specs": [],
-  "nomeCompleto": "Fender Custom Shop Masterbuild John Cruz Relic Dealer Select Widewood 10 Shell Pink Over Sunburst",
-  "codigo": "HVG-0035",
-  "slug": "fender-custom-shop-stratocaster-john-cruz-relic-shell-pink",
-  "status": "ativo",
-  "fotos": [
-   {
-    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_1_ba7820e16a15.jpg",
-    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_1_ba7820e16a15.jpg"
-   },
-   {
-    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_2_9fc6a88a46a4.jpg",
-    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_2_9fc6a88a46a4.jpg"
-   },
-   {
-    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_3_9f1e3d8ea05c.jpg",
-    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_3_9f1e3d8ea05c.jpg"
-   },
-   {
-    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_4_304e148866ae.jpg",
-    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_4_304e148866ae.jpg"
-   },
-   {
-    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_5_ab0aa7147b40.jpg",
-    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_5_ab0aa7147b40.jpg"
-   },
-   {
-    "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_6_5c6442ab0653.jpg",
-    "m": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_6_5c6442ab0653.jpg"
-   }
-  ],
-  "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-16T17:05:45.032Z"
  },
  {
   "categoria": "guitarras",
@@ -8298,7 +7657,7 @@
   "specs": [],
   "nomeCompleto": "Pedal dourado",
   "slug": "pedal-dourado",
-  "status": "ativo",
+  "status": "vendido",
   "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
@@ -8307,7 +7666,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:09.899Z",
-  "atualizadoEm": "2026-12-11T16:33:09.899Z",
+  "atualizadoEm": "2026-12-19T15:54:30.790Z",
   "codigo": "HVP-0049"
  },
  {
