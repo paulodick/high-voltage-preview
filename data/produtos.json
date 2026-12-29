@@ -6379,7 +6379,7 @@
   "nomeCompleto": "Fender Telecaster Nashville Branca Seymour Duncan",
   "codigo": "HVG-0028",
   "slug": "fender-telecaster-branca-seymour-duncan",
-  "status": "ativo",
+  "status": "vendido",
   "fotos": [
    {
     "p": "fender_telecaster_branca_seymour_duncan_2_cd2cf9d63cbc.jpg",
@@ -6419,7 +6419,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:32:32.406Z",
-  "atualizadoEm": "2026-12-16T17:31:17.104Z"
+  "atualizadoEm": "2026-12-29T12:42:05.702Z"
  },
  {
   "categoria": "guitarras",
