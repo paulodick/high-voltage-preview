@@ -3676,28 +3676,27 @@
   "codigo": "HVG-0006"
  },
  {
-  "slug": "gibson-murphy-lab-wildwood-specs-1957-les-paul-standard-reissue-goldtop-heavy-aged-2022",
-  "status": "ativo",
   "categoria": "guitarras",
   "marca": "Gibson",
   "modelo": "Les Paul '57 Goldtop",
   "sub": "Murphy Lab · Wildwood Spec · Heavy Aged",
-  "nomeCompleto": "Gibson Murphy Lab Wildwood Specs 1957 Les Paul Standard Reissue Goldtop Heavy Aged 2022",
   "ano": "2022",
   "origem": "EUA",
+  "preco": 120000,
   "linhas": [
    "Custom Shop",
    "Murphy Lab",
    "Relic / Aged"
   ],
-  "preco": 180000,
+  "acabamento": "",
+  "acabamentoRotulo": "",
   "prazoDias": 1,
   "lojaUrl": "https://www.highvoltageguitarshop.com/guitarra/gibson/gibson-murphy-lab-wildwood-specs-1957-les-paul-standard-reissue-goldtop-heavy-aged-2022",
+  "historia": "A já conhecida maestria de Tom Murphy somada as especificações de uma das maiores lojas de guitarras do mundo, a Wildwood Guitars.\n\nA Wildwood Spec 1957 Les Paul Reissue Goldtop possui um shape de braço um pouco mais gordinho na região das primeiras casas, começando com a medida de .900 ao invés de .890 da True Historic.\n\nOs captadores Wildwood Spec Custombucker recebem um tratamento um pouco diferente dos tradicionais Custombucker Alnico III, entregando mais articulação, dinâmica e clareza.\n\nPara quem já conhece os níveis dentro da Murphy Lab sabe que conforme o Aged vai ficando mais pesado, as guitarras são mais leves e ressonantes, mas calma, o que faz isso não é o Aged, mas sim madeiras extremamente bem selecionadas para entregar o nível máximo para os colecionadores e fanáticos por Gibson.",
   "geral": [
    {
     "k": "Fabricante",
-    "v": "Gibson Custom Shop, Nashville (Tennessee)",
-    "fab": true
+    "v": "Gibson Custom Shop, Nashville (Tennessee)"
    },
    {
     "k": "Ano",
@@ -3716,7 +3715,6 @@
     "v": "Heavy Aged Nitrocellulose Lacquer"
    }
   ],
-  "geralCompleto": true,
   "specs": [
    {
     "grupo": "Corpo",
@@ -3792,14 +3790,10 @@
     ]
    }
   ],
-  "historia": "A já conhecida maestria de Tom Murphy somada as especificações de uma das maiores lojas de guitarras do mundo, a Wildwood Guitars.\n\nA Wildwood Spec 1957 Les Paul Reissue Goldtop possui um shape de braço um pouco mais gordinho na região das primeiras casas, começando com a medida de .900 ao invés de .890 da True Historic.\n\nOs captadores Wildwood Spec Custombucker recebem um tratamento um pouco diferente dos tradicionais Custombucker Alnico III, entregando mais articulação, dinâmica e clareza.\n\nPara quem já conhece os níveis dentro da Murphy Lab sabe que conforme o Aged vai ficando mais pesado, as guitarras são mais leves e ressonantes, mas calma, o que faz isso não é o Aged, mas sim madeiras extremamente bem selecionadas para entregar o nível máximo para os colecionadores e fanáticos por Gibson.",
-  "nota": "◆ Especificação de fábrica do modelo, não detalhada no anúncio. Confirme com a loja.",
-  "anoVerm": false,
-  "notaAntes": true,
-  "seo": {
-   "meta": "Gibson Murphy Lab Wildwood Specs 1957 Les Paul Standard Reissue Goldtop Heavy Aged 2022. R$ 180.000 ou R$ 158.400 no Pix. Ficha técnica completa, fotos reais e procedência.",
-   "jsonld": "A já conhecida maestria de Tom Murphy somada as especificações de uma das maiores lojas de guitarras do mundo, a Wildwood Guitars."
-  },
+  "nomeCompleto": "Gibson Les Paul '57 Goldtop Murphy Lab · Wildwood Spec · Heavy Aged 2022",
+  "codigo": "HVG-0007",
+  "slug": "gibson-murphy-lab-wildwood-specs-1957-les-paul-standard-reissue-goldtop-heavy-aged-2022",
+  "status": "ativo",
   "fotos": [
    {
     "p": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_1_20260929161001_10bb49f9c702.jpg",
@@ -3842,34 +3836,8 @@
     "m": "gibson_murphy_lab_wildwood_specs_1957_les_paul_sta_10_20260929161211_2e1645650947.jpg"
    }
   ],
-  "card": {
-   "raioX": [
-    [
-     "corpo",
-     "1pc Lightweight Mahogany"
-    ],
-    [
-     "braço",
-     "Mogno"
-    ],
-    [
-     "Escala",
-     "Indian Rosewood 24.75”"
-    ],
-    [
-     "Captadores",
-     "Gibson Custombucker Wildwood Spec"
-    ]
-   ],
-   "tag": "Murphy Lab",
-   "sub": "Murphy Lab · Wildwood Spec · Heavy Aged — 2022 · EUA",
-   "busca": "gibson murphy lab wildwood specs 1957 les paul standard reissue goldtop heavy aged 2022 murphy lab · wildwood spec · heavy aged gibson 2022",
-   "semAno": false,
-   "pos": 4
-  },
   "criadoEm": "099996",
-  "origemMigracao": true,
-  "codigo": "HVG-0007"
+  "atualizadoEm": "2026-12-15T22:08:26.018Z"
  },
  {
   "slug": "stratocaster-60-john-cruz",
@@ -4950,7 +4918,7 @@
   "specs": [],
   "nomeCompleto": "Ibanez Hollow Body Brown Sunburst",
   "slug": "ibanez-hollow-body-brown-sunburst",
-  "status": "ativo",
+  "status": "vendido",
   "fotos": [
    {
     "p": "ibanez_hollow_body_brown_sunburst_1_1da3651ecfad.jpg",
@@ -4975,7 +4943,7 @@
   ],
   "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "criadoEm": "2026-12-07T21:33:56.714Z",
-  "atualizadoEm": "2026-12-07T22:03:33.922Z",
+  "atualizadoEm": "2026-12-16T17:55:14.418Z",
   "codigo": "HVG-0018"
  },
  {
@@ -5150,7 +5118,7 @@
   "specs": [],
   "nomeCompleto": "Epiphone Les Paul Standard Goldtop 2010",
   "slug": "epiphone-les-paul-standard-goldtop-2010",
-  "status": "ativo",
+  "status": "vendido",
   "fotos": [
    {
     "p": "epiphone_les_paul_standard_goldtop_2010_1_f28c34b44a46.jpg",
@@ -5175,7 +5143,7 @@
   ],
   "nota": "Peça cadastrada a partir das fotos e do número de série. O decalque do headstock indica Limited Edition Custom Shop. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "criadoEm": "2026-12-07T21:45:17.745Z",
-  "atualizadoEm": "2026-12-07T21:45:17.745Z",
+  "atualizadoEm": "2026-12-16T17:55:56.985Z",
   "codigo": "HVG-0021"
  },
  {
@@ -5261,7 +5229,7 @@
   "sub": "Fiesta Red Relic",
   "ano": "",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 45000,
   "linhas": [
    "Custom Shop",
    "Relic"
@@ -5306,6 +5274,7 @@
   ],
   "specs": [],
   "nomeCompleto": "Fender Custom Shop Stratocaster Fiesta Red Relic",
+  "codigo": "HVG-0023",
   "slug": "fender-custom-shop-stratocaster-fiesta-red-relic",
   "status": "ativo",
   "fotos": [
@@ -5334,10 +5303,8 @@
     "m": "fender_custom_shop_stratocaster_fiesta_red_relic_6_fe0aad2efe3b.jpg"
    }
   ],
-  "nota": "Peça cadastrada a partir das fotos e do número de série. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "criadoEm": "2026-12-08T17:38:23.700Z",
-  "atualizadoEm": "2026-12-08T17:38:23.700Z",
-  "codigo": "HVG-0023"
+  "atualizadoEm": "2026-12-16T17:54:59.889Z"
  },
  {
   "categoria": "pedais",
@@ -6505,7 +6472,7 @@
   "sub": "Vermelha Flame Maple",
   "ano": "1996",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 18000,
   "linhas": [
    "Made in USA"
   ],
@@ -6549,9 +6516,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Fender Stratocaster Ultra Vermelha Flame Maple 1996",
+  "codigo": "HVG-0024",
   "slug": "fender-stratocaster-ultra-vermelha-flame-maple-1996",
-  "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
+  "status": "vendido",
   "fotos": [
    {
     "p": "fender_stratocaster_ultra_vermelha_flame_maple_1996_1_ef65daceab6e.jpg",
@@ -6579,8 +6546,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:30:24.634Z",
-  "atualizadoEm": "2026-12-11T15:30:24.634Z",
-  "codigo": "HVG-0024"
+  "atualizadoEm": "2026-12-16T17:44:02.901Z"
  },
  {
   "categoria": "guitarras",
@@ -6589,7 +6555,7 @@
   "sub": "Natural Seymour Duncan",
   "ano": "",
   "origem": "Brasil",
-  "preco": 0,
+  "preco": 25000,
   "linhas": [
    "Luthieria brasileira"
   ],
@@ -6629,9 +6595,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Carrozza Floyd Rose Flame Maple Natural Seymour Duncan",
+  "codigo": "HVG-0025",
   "slug": "carrozza-floyd-rose-flame-maple-natural-seymour-duncan",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "carrozza_floyd_rose_flame_maple_natural_seymour_duncan_1_397a8363dbbe.jpg",
@@ -6659,8 +6625,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:30:24.634Z",
-  "atualizadoEm": "2026-12-11T15:30:24.634Z",
-  "codigo": "HVG-0025"
+  "atualizadoEm": "2026-12-16T17:40:53.510Z"
  },
  {
   "categoria": "guitarras",
@@ -6669,7 +6634,7 @@
   "sub": "Vermelha Flame Maple",
   "ano": "",
   "origem": "Indonésia",
-  "preco": 0,
+  "preco": 9600,
   "linhas": [
    "7 cordas"
   ],
@@ -6709,9 +6674,9 @@
   ],
   "specs": [],
   "nomeCompleto": "PRS SE SVN Vermelha Flame Maple",
+  "codigo": "HVG-0026",
   "slug": "prs-se-svn-vermelha-flame-maple",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "prs_se_svn_vermelha_flame_maple_1_bb00566db50f.jpg",
@@ -6739,8 +6704,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:30:24.634Z",
-  "atualizadoEm": "2026-12-11T15:30:24.634Z",
-  "codigo": "HVG-0026"
+  "atualizadoEm": "2026-12-16T17:39:53.621Z"
  },
  {
   "categoria": "guitarras",
@@ -6749,7 +6713,7 @@
   "sub": "Vermelha Metálica",
   "ano": "",
   "origem": "México",
-  "preco": 0,
+  "preco": 9000,
   "linhas": [
    "Made in Mexico"
   ],
@@ -6789,14 +6753,10 @@
   ],
   "specs": [],
   "nomeCompleto": "Fender Telecaster Vermelha Metálica",
+  "codigo": "HVG-0027",
   "slug": "fender-telecaster-vermelha-metalica",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
-   {
-    "p": "fender_telecaster_vermelha_metalica_1_a42d40208f89.jpg",
-    "m": "fender_telecaster_vermelha_metalica_1_a42d40208f89.jpg"
-   },
    {
     "p": "fender_telecaster_vermelha_metalica_2_bc405cb8150d.jpg",
     "m": "fender_telecaster_vermelha_metalica_2_bc405cb8150d.jpg"
@@ -6806,12 +6766,12 @@
     "m": "fender_telecaster_vermelha_metalica_3_6ab02355a43f.jpg"
    },
    {
-    "p": "fender_telecaster_vermelha_metalica_4_28b6a25db984.jpg",
-    "m": "fender_telecaster_vermelha_metalica_4_28b6a25db984.jpg"
-   },
-   {
     "p": "fender_telecaster_vermelha_metalica_5_0e376b02b2bf.jpg",
     "m": "fender_telecaster_vermelha_metalica_5_0e376b02b2bf.jpg"
+   },
+   {
+    "p": "fender_telecaster_vermelha_metalica_1_a42d40208f89.jpg",
+    "m": "fender_telecaster_vermelha_metalica_1_a42d40208f89.jpg"
    },
    {
     "p": "fender_telecaster_vermelha_metalica_6_e213bd2a40ee.jpg",
@@ -6827,17 +6787,16 @@
    }
   ],
   "criadoEm": "2026-12-11T15:32:32.406Z",
-  "atualizadoEm": "2026-12-11T15:32:32.406Z",
-  "codigo": "HVG-0027"
+  "atualizadoEm": "2026-12-16T17:37:42.251Z"
  },
  {
   "categoria": "guitarras",
   "marca": "Fender",
-  "modelo": "Telecaster",
+  "modelo": "Telecaster Nashville",
   "sub": "Branca Seymour Duncan",
   "ano": "",
   "origem": "México",
-  "preco": 0,
+  "preco": 9600,
   "linhas": [
    "Made in Mexico"
   ],
@@ -6876,7 +6835,7 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Fender Telecaster Branca Seymour Duncan",
+  "nomeCompleto": "Fender Telecaster Nashville Branca Seymour Duncan",
   "codigo": "HVG-0028",
   "slug": "fender-telecaster-branca-seymour-duncan",
   "status": "ativo",
@@ -6890,28 +6849,28 @@
     "m": "fender_telecaster_branca_seymour_duncan_3_1af966c68c34.jpg"
    },
    {
-    "p": "fender_telecaster_branca_seymour_duncan_1_65351c69e138.jpg",
-    "m": "fender_telecaster_branca_seymour_duncan_1_65351c69e138.jpg"
+    "p": "fender_telecaster_branca_seymour_duncan_5_30d99d2a8472.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_5_30d99d2a8472.jpg"
    },
    {
     "p": "fender_telecaster_branca_seymour_duncan_4_2f70b6339996.jpg",
     "m": "fender_telecaster_branca_seymour_duncan_4_2f70b6339996.jpg"
    },
    {
-    "p": "fender_telecaster_branca_seymour_duncan_5_30d99d2a8472.jpg",
-    "m": "fender_telecaster_branca_seymour_duncan_5_30d99d2a8472.jpg"
-   },
-   {
     "p": "fender_telecaster_branca_seymour_duncan_6_adca9056e263.jpg",
     "m": "fender_telecaster_branca_seymour_duncan_6_adca9056e263.jpg"
    },
    {
-    "p": "fender_telecaster_branca_seymour_duncan_7_257c46826d6b.jpg",
-    "m": "fender_telecaster_branca_seymour_duncan_7_257c46826d6b.jpg"
+    "p": "fender_telecaster_branca_seymour_duncan_1_65351c69e138.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_1_65351c69e138.jpg"
    },
    {
     "p": "fender_telecaster_branca_seymour_duncan_8_b6f6e40fd176.jpg",
     "m": "fender_telecaster_branca_seymour_duncan_8_b6f6e40fd176.jpg"
+   },
+   {
+    "p": "fender_telecaster_branca_seymour_duncan_7_257c46826d6b.jpg",
+    "m": "fender_telecaster_branca_seymour_duncan_7_257c46826d6b.jpg"
    },
    {
     "p": "fender_telecaster_branca_seymour_duncan_9_8b6362b98647.jpg",
@@ -6919,7 +6878,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:32:32.406Z",
-  "atualizadoEm": "2026-12-15T15:37:42.228Z"
+  "atualizadoEm": "2026-12-16T17:31:17.104Z"
  },
  {
   "categoria": "guitarras",
@@ -6928,7 +6887,7 @@
   "sub": "Branca Bigsby",
   "ano": "",
   "origem": "Coreia do Sul",
-  "preco": 0,
+  "preco": 12800,
   "linhas": [
    "Hollow body",
    "Made in Korea"
@@ -6977,9 +6936,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Gretsch Electromatic Hollow Body Branca Bigsby",
+  "codigo": "HVG-0029",
   "slug": "gretsch-electromatic-hollow-body-branca-bigsby",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "gretsch_electromatic_hollow_body_branca_bigsby_1_43e80a8d7eda.jpg",
@@ -6994,12 +6953,16 @@
     "m": "gretsch_electromatic_hollow_body_branca_bigsby_3_96a9a6ac4f33.jpg"
    },
    {
-    "p": "gretsch_electromatic_hollow_body_branca_bigsby_4_f87eea7e08d0.jpg",
-    "m": "gretsch_electromatic_hollow_body_branca_bigsby_4_f87eea7e08d0.jpg"
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_8_e7a8593eda18.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_8_e7a8593eda18.jpg"
    },
    {
-    "p": "gretsch_electromatic_hollow_body_branca_bigsby_5_36246807ece0.jpg",
-    "m": "gretsch_electromatic_hollow_body_branca_bigsby_5_36246807ece0.jpg"
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_9_3d0649142682.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_9_3d0649142682.jpg"
+   },
+   {
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_4_f87eea7e08d0.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_4_f87eea7e08d0.jpg"
    },
    {
     "p": "gretsch_electromatic_hollow_body_branca_bigsby_6_782e204b3479.jpg",
@@ -7010,17 +6973,12 @@
     "m": "gretsch_electromatic_hollow_body_branca_bigsby_7_a62c6c31a39b.jpg"
    },
    {
-    "p": "gretsch_electromatic_hollow_body_branca_bigsby_8_e7a8593eda18.jpg",
-    "m": "gretsch_electromatic_hollow_body_branca_bigsby_8_e7a8593eda18.jpg"
-   },
-   {
-    "p": "gretsch_electromatic_hollow_body_branca_bigsby_9_3d0649142682.jpg",
-    "m": "gretsch_electromatic_hollow_body_branca_bigsby_9_3d0649142682.jpg"
+    "p": "gretsch_electromatic_hollow_body_branca_bigsby_5_36246807ece0.jpg",
+    "m": "gretsch_electromatic_hollow_body_branca_bigsby_5_36246807ece0.jpg"
    }
   ],
   "criadoEm": "2026-12-11T15:42:49.269Z",
-  "atualizadoEm": "2026-12-11T15:42:49.269Z",
-  "codigo": "HVG-0029"
+  "atualizadoEm": "2026-12-16T17:27:52.611Z"
  },
  {
   "categoria": "guitarras",
@@ -7106,7 +7064,7 @@
   "sub": "Nocaster Blonde",
   "ano": "2010",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 52500,
   "linhas": [
    "Custom Shop",
    "Heavy Relic",
@@ -7160,9 +7118,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Fender Custom Shop 52 Telecaster Relic Nocaster Blonde 2010",
+  "codigo": "HVG-0031",
   "slug": "fender-custom-shop-52-telecaster-relic-nocaster-blonde-2010",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "fender_custom_shop_52_telecaster_relic_nocaster_blonde_2010_1_d85d50d5da5f.jpg",
@@ -7198,17 +7156,16 @@
    }
   ],
   "criadoEm": "2026-12-11T15:49:09.299Z",
-  "atualizadoEm": "2026-12-11T15:49:09.299Z",
-  "codigo": "HVG-0031"
+  "atualizadoEm": "2026-12-16T18:10:32.226Z"
  },
  {
   "categoria": "guitarras",
-  "marca": "N. Zagarin",
-  "modelo": "Single Cut",
-  "sub": "Vinho",
+  "marca": "N. Zaganin",
+  "modelo": "Les Paul",
+  "sub": "Wine Red",
   "ano": "",
-  "origem": "",
-  "preco": 0,
+  "origem": "Brasil",
+  "preco": 15200,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -7249,10 +7206,10 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "N. Zagarin Single Cut Vinho",
+  "nomeCompleto": "N. Zaganin Les Paul Wine Red",
+  "codigo": "HVG-0032",
   "slug": "n-zagarin-single-cut-vinho",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "n_zagarin_single_cut_vinho_1_7366732d81ca.jpg",
@@ -7280,8 +7237,7 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0032"
+  "atualizadoEm": "2026-12-16T18:10:12.725Z"
  },
  {
   "categoria": "guitarras",
@@ -7290,7 +7246,7 @@
   "sub": "Quilt Maple",
   "ano": "2008",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 42500,
   "linhas": [
    "Singlecut",
    "Edição 1957/2008"
@@ -7335,9 +7291,9 @@
   ],
   "specs": [],
   "nomeCompleto": "PRS Singlecut 1957/2008 Quilt Maple 2008",
+  "codigo": "HVG-0033",
   "slug": "prs-singlecut-1957-2008-quilt-maple-2008",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "prs_singlecut_1957_2008_quilt_maple_2008_1_64e007d1d1e4.jpg",
@@ -7365,17 +7321,16 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0033"
+  "atualizadoEm": "2026-12-16T17:16:14.220Z"
  },
  {
   "categoria": "guitarras",
   "marca": "Gibson",
-  "modelo": "Les Paul 57 Reissue Goldtop",
-  "sub": "Wildwood Spec",
-  "ano": "",
+  "modelo": "Les Paul 57 Standard Reissue Goldtop Heavy Aged",
+  "sub": "Gold Top",
+  "ano": "2022",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 130000,
   "linhas": [
    "Custom Shop",
    "Wildwood Spec",
@@ -7428,10 +7383,10 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Gibson Les Paul 57 Reissue Goldtop Wildwood Spec",
+  "nomeCompleto": "Gibson Les Paul 57 Standard Reissue Goldtop Heavy Aged Gold Top 2022",
+  "codigo": "HVG-0034",
   "slug": "gibson-les-paul-57-reissue-goldtop-wildwood-spec",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "gibson_les_paul_57_reissue_goldtop_wildwood_spec_1_3c243b85edf9.jpg",
@@ -7459,17 +7414,16 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0034"
+  "atualizadoEm": "2026-12-16T18:09:27.206Z"
  },
  {
   "categoria": "guitarras",
   "marca": "Fender",
-  "modelo": "Custom Shop Stratocaster John Cruz Relic",
-  "sub": "Shell Pink",
+  "modelo": "Custom Shop Masterbuild John Cruz Relic Dealer Select Widewood 10",
+  "sub": "Shell Pink Over Sunburst",
   "ano": "",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 130000,
   "linhas": [
    "Custom Shop",
    "Masterbuilt John Cruz",
@@ -7518,10 +7472,10 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Fender Custom Shop Stratocaster John Cruz Relic Shell Pink",
+  "nomeCompleto": "Fender Custom Shop Masterbuild John Cruz Relic Dealer Select Widewood 10 Shell Pink Over Sunburst",
+  "codigo": "HVG-0035",
   "slug": "fender-custom-shop-stratocaster-john-cruz-relic-shell-pink",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "fender_custom_shop_stratocaster_john_cruz_relic_shell_pink_1_ba7820e16a15.jpg",
@@ -7549,20 +7503,21 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0035"
+  "atualizadoEm": "2026-12-16T17:05:45.032Z"
  },
  {
   "categoria": "guitarras",
   "marca": "Ibanez",
-  "modelo": "RG Prestige",
-  "sub": "Azul Burst",
-  "ano": "",
+  "modelo": "Prestige RG652HM",
+  "sub": "Nebula Green Burst",
+  "ano": "2022",
   "origem": "Japão",
-  "preco": 0,
+  "preco": 22500,
   "linhas": [
    "Prestige",
-   "Floyd Rose"
+   "Floyd Rose",
+   "Made in Japan",
+   "Seminova"
   ],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -7603,10 +7558,10 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Ibanez RG Prestige Azul Burst",
+  "nomeCompleto": "Ibanez Prestige RG652HM Nebula Green Burst 2022",
+  "codigo": "HVG-0036",
   "slug": "ibanez-rg-prestige-azul-burst",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "ibanez_rg_prestige_azul_burst_1_53b4652d7e3e.jpg",
@@ -7622,17 +7577,16 @@
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0036"
+  "atualizadoEm": "2026-12-16T18:07:23.172Z"
  },
  {
   "categoria": "guitarras",
   "marca": "Gibson",
-  "modelo": "Les Paul 59 Reissue",
-  "sub": "Sunburst Flame Maple",
+  "modelo": "Custom Shop Les Paul 59 Reissue",
+  "sub": "Iced Tea Burst",
   "ano": "",
   "origem": "Estados Unidos",
-  "preco": 0,
+  "preco": 65000,
   "linhas": [
    "Custom Shop",
    "Reissue"
@@ -7680,39 +7634,50 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Gibson Les Paul 59 Reissue Sunburst Flame Maple",
+  "nomeCompleto": "Gibson Custom Shop Les Paul 59 Reissue Iced Tea Burst",
+  "codigo": "HVG-0037",
   "slug": "gibson-les-paul-59-reissue-sunburst-flame-maple",
   "status": "ativo",
-  "nota": "Peça cadastrada a partir das fotos e das etiquetas do instrumento. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
-    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_1_93058e9eca5d.jpg",
-    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_1_93058e9eca5d.jpg"
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_1_71896f191ed1.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_1_71896f191ed1.jpg"
    },
    {
-    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_2_c2ae7b691a88.jpg",
-    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_2_c2ae7b691a88.jpg"
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_2_35559734a36f.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_2_35559734a36f.jpg"
    },
    {
-    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_3_fb9089b3d7c4.jpg",
-    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_3_fb9089b3d7c4.jpg"
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_3_4fae231c04b1.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_3_4fae231c04b1.jpg"
    },
    {
-    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_4_0d7d8f957d98.jpg",
-    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_4_0d7d8f957d98.jpg"
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_4_39d322e2b656.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_4_39d322e2b656.jpg"
    },
    {
-    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_5_ce1bcacc0238.jpg",
-    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_5_ce1bcacc0238.jpg"
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_5_d9612f9cca3b.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_5_d9612f9cca3b.jpg"
    },
    {
-    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_6_e0f221b17fc1.jpg",
-    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_6_e0f221b17fc1.jpg"
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_6_b9035bdc59cc.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_6_b9035bdc59cc.jpg"
+   },
+   {
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_7_3a15dbdbbe92.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_7_3a15dbdbbe92.jpg"
+   },
+   {
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_8_d8a933489163.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_8_d8a933489163.jpg"
+   },
+   {
+    "p": "gibson_les_paul_59_reissue_sunburst_flame_maple_9_96cf8d8448b3.jpg",
+    "m": "gibson_les_paul_59_reissue_sunburst_flame_maple_9_96cf8d8448b3.jpg"
    }
   ],
   "criadoEm": "2026-12-11T15:52:39.917Z",
-  "atualizadoEm": "2026-12-11T15:52:39.917Z",
-  "codigo": "HVG-0037"
+  "atualizadoEm": "2026-12-16T16:52:35.424Z"
  },
  {
   "categoria": "pedais",
@@ -8643,7 +8608,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 1300,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -8657,9 +8622,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Voodoo Lab Sparkle Drive MOD",
+  "codigo": "HVP-0059",
   "slug": "voodoo-lab-sparkle-drive-mod",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "voodoo_lab_sparkle_drive_mod_1_77cc5fd39864.jpg",
@@ -8667,8 +8632,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:19.899Z",
-  "atualizadoEm": "2026-12-11T16:33:19.899Z",
-  "codigo": "HVP-0059"
+  "atualizadoEm": "2026-12-15T22:28:03.077Z"
  },
  {
   "categoria": "pedais",
@@ -8677,7 +8641,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 1800,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -8691,9 +8655,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Wampler Dual Fusion",
+  "codigo": "HVP-0060",
   "slug": "wampler-dual-fusion",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "wampler_dual_fusion_1_f028c46d4dbf.jpg",
@@ -8701,8 +8665,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:20.899Z",
-  "atualizadoEm": "2026-12-11T16:33:20.899Z",
-  "codigo": "HVP-0060"
+  "atualizadoEm": "2026-12-15T22:27:09.403Z"
  },
  {
   "categoria": "pedais",
@@ -8711,7 +8674,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 1400,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -8725,9 +8688,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Xotic SP Compressor",
+  "codigo": "HVP-0061",
   "slug": "xotic-sp-compressor",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "xotic_sp_compressor_1_916db5172663.jpg",
@@ -8735,17 +8698,16 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:21.899Z",
-  "atualizadoEm": "2026-12-11T16:33:21.899Z",
-  "codigo": "HVP-0061"
+  "atualizadoEm": "2026-12-15T22:26:50.864Z"
  },
  {
   "categoria": "pedais",
-  "marca": "",
-  "modelo": "Pedal verde-limão pequeno",
+  "marca": "Nobels",
+  "modelo": "ODR-Mini 2",
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 960,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -8753,10 +8715,10 @@
   "historia": "",
   "geral": [],
   "specs": [],
-  "nomeCompleto": "Pedal verde-limão pequeno",
+  "nomeCompleto": "Nobels ODR-Mini 2",
+  "codigo": "HVP-0062",
   "slug": "pedal-verde-limao-pequeno",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "pedal_verde_limao_pequeno_1_5748f65d7840.jpg",
@@ -8764,8 +8726,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:22.899Z",
-  "atualizadoEm": "2026-12-11T16:33:22.899Z",
-  "codigo": "HVP-0062"
+  "atualizadoEm": "2026-12-15T22:26:01.960Z"
  },
  {
   "categoria": "pedais",
@@ -8832,7 +8793,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 1500,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -8846,9 +8807,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Fender Bubbler Chorus",
+  "codigo": "HVP-0065",
   "slug": "fender-bubbler-chorus",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "fender_bubbler_chorus_1_52dd9a6f7047.jpg",
@@ -8856,17 +8817,16 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:25.899Z",
-  "atualizadoEm": "2026-12-11T16:33:25.899Z",
-  "codigo": "HVP-0065"
+  "atualizadoEm": "2026-12-15T22:24:01.825Z"
  },
  {
   "categoria": "pedais",
   "marca": "T-Rex",
-  "modelo": "Pedal com estrela (assinado)",
+  "modelo": "Signature Michael Angelo Batio - Overdrive",
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 1800,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -8874,10 +8834,10 @@
   "historia": "",
   "geral": [],
   "specs": [],
-  "nomeCompleto": "T-Rex Pedal com estrela (assinado)",
+  "nomeCompleto": "T-Rex Signature Michael Angelo Batio - Overdrive",
+  "codigo": "HVP-0066",
   "slug": "t-rex-pedal-com-estrela-assinado",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "t_rex_pedal_com_estrela_assinado_1_39e2dda612ce.jpg",
@@ -8885,8 +8845,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:26.899Z",
-  "atualizadoEm": "2026-12-11T16:33:26.899Z",
-  "codigo": "HVP-0066"
+  "atualizadoEm": "2026-12-15T22:22:57.994Z"
  },
  {
   "categoria": "pedais",
@@ -8895,7 +8854,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 1600,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -8909,9 +8868,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Vertex Ultraphonix",
+  "codigo": "HVP-0067",
   "slug": "vertex-ultraphonix",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "vertex_ultraphonix_1_7489896c0d1e.jpg",
@@ -8919,8 +8878,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:27.899Z",
-  "atualizadoEm": "2026-12-11T16:33:27.899Z",
-  "codigo": "HVP-0067"
+  "atualizadoEm": "2026-12-15T22:20:32.845Z"
  },
  {
   "categoria": "pedais",
@@ -8929,7 +8887,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 2000,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -8943,9 +8901,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Strymon Ola",
+  "codigo": "HVP-0068",
   "slug": "strymon-ola",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "strymon_ola_1_9ca3effce0d8.jpg",
@@ -8953,8 +8911,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:28.899Z",
-  "atualizadoEm": "2026-12-11T16:33:28.899Z",
-  "codigo": "HVP-0068"
+  "atualizadoEm": "2026-12-15T22:19:24.521Z"
  },
  {
   "categoria": "pedais",
@@ -8963,7 +8920,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 3000,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -8977,9 +8934,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Strymon TimeLine",
+  "codigo": "HVP-0069",
   "slug": "strymon-timeline",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "strymon_timeline_1_9ac2d34bbb27.jpg",
@@ -8987,8 +8944,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:29.899Z",
-  "atualizadoEm": "2026-12-11T16:33:29.899Z",
-  "codigo": "HVP-0069"
+  "atualizadoEm": "2026-12-15T22:18:50.592Z"
  },
  {
   "categoria": "pedais",
@@ -8997,7 +8953,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 1500,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9011,9 +8967,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Positive Grid BIAS Distortion",
+  "codigo": "HVP-0070",
   "slug": "positive-grid-bias-distortion",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "positive_grid_bias_distortion_1_a97860f707e4.jpg",
@@ -9021,8 +8977,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:30.899Z",
-  "atualizadoEm": "2026-12-11T16:33:30.899Z",
-  "codigo": "HVP-0070"
+  "atualizadoEm": "2026-12-15T22:17:55.422Z"
  },
  {
   "categoria": "pedais",
@@ -9031,7 +8986,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 1280,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9045,9 +9000,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Warm Audio Foxy Tone Box",
+  "codigo": "HVP-0071",
   "slug": "warm-audio-foxy-tone-box",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "warm_audio_foxy_tone_box_1_404bd125f925.jpg",
@@ -9055,17 +9010,16 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:31.899Z",
-  "atualizadoEm": "2026-12-11T16:33:31.899Z",
-  "codigo": "HVP-0071"
+  "atualizadoEm": "2026-12-15T22:16:10.663Z"
  },
  {
   "categoria": "pedais",
-  "marca": "",
-  "modelo": "Toxic Twins",
+  "marca": "Toxic Twins",
+  "modelo": "Kasleder",
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 3000,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9073,10 +9027,10 @@
   "historia": "",
   "geral": [],
   "specs": [],
-  "nomeCompleto": "Toxic Twins",
+  "nomeCompleto": "Toxic Twins Kasleder",
+  "codigo": "HVP-0072",
   "slug": "toxic-twins",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "toxic_twins_1_a6522564b100.jpg",
@@ -9084,17 +9038,16 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:32.899Z",
-  "atualizadoEm": "2026-12-11T16:33:32.899Z",
-  "codigo": "HVP-0072"
+  "atualizadoEm": "2026-12-15T22:15:12.968Z"
  },
  {
   "categoria": "pedais",
-  "marca": "",
-  "modelo": "Pedal verde-limão com trevo",
+  "marca": "JHS",
+  "modelo": "The Clover",
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 2000,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9102,10 +9055,10 @@
   "historia": "",
   "geral": [],
   "specs": [],
-  "nomeCompleto": "Pedal verde-limão com trevo",
+  "nomeCompleto": "JHS The Clover",
+  "codigo": "HVP-0073",
   "slug": "pedal-verde-limao-com-trevo",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "pedal_verde_limao_com_trevo_1_40b4c13c773d.jpg",
@@ -9113,8 +9066,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:33.899Z",
-  "atualizadoEm": "2026-12-11T16:33:33.899Z",
-  "codigo": "HVP-0073"
+  "atualizadoEm": "2026-12-15T22:11:45.904Z"
  },
  {
   "categoria": "pedais",
@@ -9123,7 +9075,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 4500,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9137,9 +9089,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Boss CE-2 Chorus",
+  "codigo": "HVP-0074",
   "slug": "boss-ce-2-chorus",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "boss_ce_2_chorus_1_8cdde2e9814f.jpg",
@@ -9147,8 +9099,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:34.899Z",
-  "atualizadoEm": "2026-12-11T16:33:34.899Z",
-  "codigo": "HVP-0074"
+  "atualizadoEm": "2026-12-15T22:09:28.301Z"
  },
  {
   "categoria": "pedais",
@@ -9157,7 +9108,7 @@
   "sub": "",
   "ano": "",
   "origem": "",
-  "preco": 0,
+  "preco": 1900,
   "linhas": [],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9171,9 +9122,9 @@
   ],
   "specs": [],
   "nomeCompleto": "Line 6 DL4 Delay Modeler",
+  "codigo": "HVP-0075",
   "slug": "line-6-dl4-delay-modeler",
   "status": "ativo",
-  "nota": "Foto de referência, recortada de uma foto geral; as fotos individuais do pedal serão feitas em seguida. Os campos em branco não foram confirmados; peça os detalhes no WhatsApp.",
   "fotos": [
    {
     "p": "line_6_dl4_delay_modeler_1_d1964d3c88f6.jpg",
@@ -9181,8 +9132,7 @@
    }
   ],
   "criadoEm": "2026-12-11T16:33:35.899Z",
-  "atualizadoEm": "2026-12-11T16:33:35.899Z",
-  "codigo": "HVP-0075"
+  "atualizadoEm": "2026-12-15T22:09:05.776Z"
  },
  {
   "categoria": "guitarras",
@@ -9646,13 +9596,16 @@
  {
   "categoria": "guitarras",
   "marca": "Gretsch",
-  "modelo": "Chet Atkins Country Gentleman",
-  "sub": "Marrom Bigsby",
-  "ano": "",
+  "modelo": "Signature Chet Atkins Country Gentleman",
+  "sub": "Walnut",
+  "ano": "1968",
   "origem": "Estados Unidos",
   "preco": 72000,
   "linhas": [
-   "Made in U.S.A."
+   "Made in U.S.A.",
+   "Signature",
+   "Seminova",
+   "Vintage"
   ],
   "acabamento": "",
   "acabamentoRotulo": "",
@@ -9705,7 +9658,7 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Gretsch Chet Atkins Country Gentleman Marrom Bigsby",
+  "nomeCompleto": "Gretsch Signature Chet Atkins Country Gentleman Walnut 1968",
   "codigo": "HVG-0050",
   "slug": "gretsch-chet-atkins-country-gentleman-marrom-bigsby",
   "status": "ativo",
@@ -9736,14 +9689,14 @@
    }
   ],
   "criadoEm": "2026-12-11T21:57:50.304Z",
-  "atualizadoEm": "2026-12-15T16:42:25.245Z"
+  "atualizadoEm": "2026-12-16T18:12:57.408Z"
  },
  {
   "categoria": "guitarras",
   "marca": "Gibson",
   "modelo": "Firebird 50th Anniversary",
-  "sub": "Dourada",
-  "ano": "",
+  "sub": "All Gold",
+  "ano": "2013",
   "origem": "Estados Unidos",
   "preco": 48000,
   "linhas": [
@@ -9796,7 +9749,7 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Gibson Firebird 50th Anniversary Dourada",
+  "nomeCompleto": "Gibson Firebird 50th Anniversary All Gold 2013",
   "codigo": "HVG-0051",
   "slug": "gibson-firebird-50th-anniversary-dourada",
   "status": "ativo",
@@ -9835,13 +9788,13 @@
    }
   ],
   "criadoEm": "2026-12-11T21:57:51.304Z",
-  "atualizadoEm": "2026-12-15T16:12:17.458Z"
+  "atualizadoEm": "2026-12-16T18:08:12.071Z"
  },
  {
   "categoria": "guitarras",
   "marca": "Vigier",
-  "modelo": "Excalibur",
-  "sub": "Cinza Metálico 7 Cordas HSH",
+  "modelo": "Excalibur Supra 7",
+  "sub": "Urban Metal",
   "ano": "",
   "origem": "França",
   "preco": 32000,
@@ -9897,7 +9850,7 @@
    }
   ],
   "specs": [],
-  "nomeCompleto": "Vigier Excalibur Cinza Metálico 7 Cordas HSH",
+  "nomeCompleto": "Vigier Excalibur Supra 7 Urban Metal",
   "codigo": "HVG-0052",
   "slug": "vigier-excalibur-cinza-metalico-7-cordas-hsh",
   "status": "ativo",
@@ -9932,6 +9885,6 @@
    }
   ],
   "criadoEm": "2026-12-11T21:57:52.304Z",
-  "atualizadoEm": "2026-12-15T19:26:01.843Z"
+  "atualizadoEm": "2026-12-16T18:14:59.493Z"
  }
 ]
